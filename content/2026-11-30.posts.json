@@ -19,7 +19,7 @@
  },
  {
   "id": "czw",
-  "date": "2026-12-03T10:00:00",
+  "date": "2026-12-03T18:00:00",
   "topic": "Mit: hosting to hosting, biorę najtańszy",
   "format": "karuzela 4 (problem, portret p_wzruszenie)",
   "hook": "Hosting wybiera się raz, a potem przez lata nikt o nim nie myśli. Aż do dnia, w którym strona nie wstaje.",
@@ -34,7 +34,7 @@
  },
  {
   "id": "czw2",
-  "date": "2026-12-03T18:00:00",
+  "date": "2026-12-04T18:00:00",
   "topic": "Przed i po: „kompleksowe usługi” kontra konkretna karta usługi (przykład, wymyślony elektryk)",
   "format": "karuzela 4 (versus + zrzuty Playwright, telefon)",
   "hook": "Każdy elektryk w Warszawie oferuje „kompleksowe usługi”. Dlatego to zdanie nie pomaga Ci wygrać z żadnym z nich.",
@@ -49,7 +49,7 @@
  },
  {
   "id": "pt",
-  "date": "2026-12-04T10:00:00",
+  "date": "2026-12-05T18:00:00",
   "topic": "Dowód: jedna osoba, trzy różne marki (Murii, KADA, krzyzu.studio)",
   "format": "karuzela 5 (realizacja, laptopy i telefon ze zrzutami, bez cen)",
   "hook": "Gdyby te trzy strony stały obok siebie bez logo, nie zgadłbyś, że zrobiła je jedna osoba.",
@@ -65,7 +65,7 @@
  },
  {
   "id": "pt2",
-  "date": "2026-12-04T17:00:00",
+  "date": "2026-12-06T18:00:00",
   "topic": "Kulisy: strona gotowa, i co dalej? (przekazanie strony)",
   "format": "karuzela 4 (kulisy, portret p_pisze)",
   "hook": "Najgorszy moment współpracy przy stronie często przychodzi dzień po jej oddaniu.",
@@ -80,7 +80,7 @@
  },
  {
   "id": "sob",
-  "date": "2026-12-05T10:00:00",
+  "date": "2026-12-07T18:00:00",
   "topic": "Opinia: klient nie wybiera najlepszego, wybiera tego, kogo zrozumiał",
   "format": "post (opinia, typografia + ikona żarówki)",
   "hook": "Najlepszy fachowiec w okolicy może przegrać z przeciętnym. Wystarczy, że jego strona mówi mniej.",
@@ -92,7 +92,7 @@
  },
  {
   "id": "nd",
-  "date": "2026-12-06T10:00:00",
+  "date": "2026-12-08T18:00:00",
   "topic": "Pytanie: grudzień to u Ciebie szczyt czy cisza?",
   "format": "post (pytanie, portret p_mysli)",
   "hook": "Grudzień w małej firmie zwykle wygląda na jeden z dwóch sposobów: telefon dzwoni bez przerwy albo nie dzwoni wcale.",

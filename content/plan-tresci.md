@@ -3,6 +3,8 @@
 Rytm: 7 postów w tygodniu. Plan na cały tydzień przychodzi w poniedziałek około 9:00, po akceptacji posty idą do Metricool.
 
 ## Uwagi dla zadania poniedziałkowego
+- RYTM OD 2.12.2026 (Krzyżu): JEDEN post dziennie, KAŻDEGO dnia o 18:00 (także poniedziałek). Nigdy dwa posty jednego dnia; jeśli plan ruszy z opóźnieniem, posty przesuwaj na kolejne dni zamiast je upychać.
+- Tydzień 2026-11-30 zajmuje też pon 7.12 (opinia) i wt 8.12 (pytanie), oba 18:00. Plan na tydzień 2026-12-07 zaczyna się więc od środy 9.12 (5 postów: śr do nd) albo przesuń resztę dalej, żeby było 1 dziennie.
 - CENNIK WSTRZYMANY (Krzyżu, 16.11.2026): ceny są w trakcie zmiany, nie publikujemy żadnych cen na grafikach, w podpisach ani na zrzutach (np. chip „Strony od 3000 zł” na krzyzu.studio trzeba wyciąć). Zamiast cen: „wycena indywidualna po krótkiej rozmowie”. Obowiązuje do odwołania.
 - Tydzień 2026-10-26 (pon 26.10 do nd 1.11) jest JUŻ PRZYGOTOWANY w sesji z 24.10 (content/2026-10-26.*: spec, posts.json z podpisami, png.txt z URL-ami). Nie rób nowych postów: sprawdź w Metricool, czy są zaplanowane. Jeśli nie są, wyślij Krzyżu przypomnienie o akceptacji tego planu.
 - LIMIT METRICOOL (24.11.2026): darmowy plan publikuje maksymalnie 20 postów w miesiącu kalendarzowym (reset 1. dnia miesiąca). Po przekroczeniu posty kończą się błędem „You have reached your Metricool account limit”. Przed planowaniem policz posty opublikowane przez Metricool w danym miesiącu; nadwyżkę zapisuj jako szkic (draft) i przygotuj Krzyżu paczkę do ręcznej publikacji. Tydzień 2026-11-23 publikowany ręcznie.
@@ -35,7 +37,6 @@ Zasada: hook ma zatrzymać kciuk w pierwszej sekundzie, językiem właściciela 
 - Ładna strona. Zero telefonów.
 - Mam Instagrama, po co mi strona?
 - Domena, hosting, strona: za co płacisz
-- Tydzień 2026-11-30 ruszył w środę (zadanie odpalone 2.12): 7 postów w śr do nd, czw i pt po 2 posty.
 
 ## Bank tematów
 ### Poradniki
@@ -161,9 +162,9 @@ Zgoda KADA na liczby i kreacje: TAK (24.10). Nie pokazujemy spraw wewnętrznych 
 | 2026-11-28 10:00 | Opinia: -30% mówi, że wcześniej było za drogo (Black Friday) | post (opinia + %) |
 | 2026-11-29 10:00 | Pytanie: ile czekasz, zanim odpiszesz? | post (pytanie, p_kawa) |
 | 2026-12-02 15:00 | Poradnik: Zamykasz na święta? Google nie wie | karuzela 7 (poradnik, okładka p_gora) |
-| 2026-12-03 10:00 | Mit: hosting to hosting, biorę najtańszy | karuzela 4 (problem, p_wzruszenie) |
-| 2026-12-03 18:00 | Przed i po: „kompleksowe usługi” kontra konkret (przykład, wymyślony elektryk) | karuzela 4 (versus + zrzuty) |
-| 2026-12-04 10:00 | Realizacje: jedna osoba, trzy różne marki (bez cen) | karuzela 5 (realizacja, laptopy + telefon) |
-| 2026-12-04 17:00 | Kulisy: strona gotowa, i co dalej? | karuzela 4 (kulisy, p_pisze) |
-| 2026-12-05 10:00 | Opinia: klient wybiera tego, kogo zrozumiał | post (opinia + żarówka) |
-| 2026-12-06 10:00 | Pytanie: grudzień to szczyt czy cisza? | post (pytanie, p_mysli) |
+| 2026-12-03 18:00 | Mit: hosting to hosting, biorę najtańszy | karuzela 4 (problem, p_wzruszenie) |
+| 2026-12-04 18:00 | Przed i po: „kompleksowe usługi” kontra konkret (przykład, wymyślony elektryk) | karuzela 4 (versus + zrzuty) |
+| 2026-12-05 18:00 | Realizacje: jedna osoba, trzy różne marki (bez cen) | karuzela 5 (realizacja, laptopy + telefon) |
+| 2026-12-06 18:00 | Kulisy: strona gotowa, i co dalej? | karuzela 4 (kulisy, p_pisze) |
+| 2026-12-07 18:00 | Opinia: klient wybiera tego, kogo zrozumiał | post (opinia + żarówka) |
+| 2026-12-08 18:00 | Pytanie: grudzień to szczyt czy cisza? | post (pytanie, p_mysli) |
