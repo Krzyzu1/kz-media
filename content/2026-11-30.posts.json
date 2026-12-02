@@ -1,0 +1,105 @@
+[
+ {
+  "id": "sr",
+  "date": "2026-12-02T18:00:00",
+  "topic": "Poradnik: zamykasz na święta? Google nie wie (5 rzeczy)",
+  "format": "karuzela 7 (poradnik, okładka p_gora, p_wskazuje w punkcie, obiekty o_kalendarz, o_formularz)",
+  "hook": "24 grudnia ktoś stanie pod Twoimi drzwiami, bo Google powiedział mu, że jest otwarte.",
+  "text": "24 grudnia ktoś stanie pod Twoimi drzwiami, bo Google powiedział mu, że jest otwarte.\n\nMapy Google nie wiedzą o Twojej przerwie, dopóki im o niej nie powiesz. Pokazują godziny, które wpisałeś kiedyś, i tyle. Klient, który przyjedzie na darmo, nie zostawi Ci laurki. Częściej zostawi opinię z jedną gwiazdką.\n\nNajszybciej zrobisz punkt 1: Profil Firmy w Google, Godziny, Godziny specjalne. Pięć dat do wpisania i masz spokój do Trzech Króli.\n\nZapisz na później 🔖 Masz już ustawione godziny świąteczne? Napisz TAK albo NIE.",
+  "firstComment": "#stronainternetowa #profilfirmywgoogle #googlemaps #marketinglokalny #małafirma #święta #godzinyotwarcia #firmausługowa #krzyzustudio #warszawa",
+  "alt": [
+   "Okładka karuzeli: Krzyżu wskazuje palcem na napis Zamykasz na święta? Google nie wie. Podtytuł: 5 rzeczy do ustawienia, zanim klient pocałuje klamkę.",
+   "Punkt 01: Godziny świąteczne. Ustaw godziny specjalne w Profilu Firmy w Google na 24 do 26 grudnia, 1 i 6 stycznia. Ikona kalendarza.",
+   "Punkt 02: Pasek na stronie. Jedno zdanie na górze strony: kiedy nie pracujesz i kiedy wracasz. Krzyżu wskazuje na widza.",
+   "Punkt 03: Ostatni termin. Napisz, do kiedy przyjmujesz zlecenia z realizacją przed świętami. Ikona klepsydry.",
+   "Punkt 04: Odpowiedź z datą. Autoodpowiedź na maila i formularz z datą powrotu. Ikona formularza.",
+   "Punkt 05: Zbieraj na styczeń. Nie wyłączaj formularza na czas przerwy. Ikona koperty.",
+   "Zakończenie: Sprawdzę to za Ciebie. Wyślij link do strony, napisz ŚWIĘTA w wiadomości. Ikona prezentu."
+  ]
+ },
+ {
+  "id": "czw",
+  "date": "2026-12-03T10:00:00",
+  "topic": "Mit: hosting to hosting, biorę najtańszy",
+  "format": "karuzela 4 (problem, portret p_wzruszenie)",
+  "hook": "Hosting wybiera się raz, a potem przez lata nikt o nim nie myśli. Aż do dnia, w którym strona nie wstaje.",
+  "text": "Hosting wybiera się raz, a potem przez lata nikt o nim nie myśli. Aż do dnia, w którym strona nie wstaje.\n\nNajtańszy pakiet zwykle dobrze wygląda w pierwszym roku. Cena odnowienia bywa wyższa niż promocja na start, a o kopie zapasowe nikt nie pyta, dopóki nie są potrzebne. Wtedy okazuje się, że ostatnia jest sprzed miesiąca albo nie ma jej wcale.\n\nZanim kupisz albo przedłużysz, zadaj dostawcy 4 pytania z karuzeli. To kilka minut rozmowy, które mogą oszczędzić Ci dni bez strony i maili w spamie.\n\nWiesz, gdzie stoi Twoja strona? Napisz TAK albo NIE.",
+  "firstComment": "#hosting #stronainternetowa #stronywww #domena #kopiazapasowa #bezpieczeństwo #webdesign #małafirma #krzyzustudio #warszawa",
+  "alt": [
+   "Okładka: etykieta Mit, cytat Hosting to hosting. Biorę najtańszy. Krzyżu rozkłada ręce. Podtytuł: Różnicę widać dopiero wtedy, gdy coś padnie.",
+   "Slajd 2: Cena na pierwszy rok. Promocja na start, potem cennik regularny przy odnowieniu, przenosiny to osobny koszt. Ikona kalkulatora.",
+   "Slajd 3: Zanim kupisz, zapytaj o 4 rzeczy: kopie zapasowe, poczta bez spamu, szybkość strony, pomoc gdy strona nie działa.",
+   "Zakończenie: Sprawdzę Twoją pocztę. Napisz HOSTING w wiadomości. Ikona kłódki."
+  ]
+ },
+ {
+  "id": "czw2",
+  "date": "2026-12-03T18:00:00",
+  "topic": "Przed i po: „kompleksowe usługi” kontra konkretna karta usługi (przykład, wymyślony elektryk)",
+  "format": "karuzela 4 (versus + zrzuty Playwright, telefon)",
+  "hook": "Każdy elektryk w Warszawie oferuje „kompleksowe usługi”. Dlatego to zdanie nie pomaga Ci wygrać z żadnym z nich.",
+  "text": "Każdy elektryk w Warszawie oferuje „kompleksowe usługi”. Dlatego to zdanie nie pomaga Ci wygrać z żadnym z nich.\n\nZrobiłem przykład. Iskra Elektryk jest wymyślona na potrzeby posta, a pole z numerem to miejsce na Twoje dane. Po lewej opis, który pasuje do każdej firmy w Polsce. Po prawej jedna konkretna usługa: co dokładnie robisz, ile to trwa, w których dzielnicach i jak się umówić.\n\nKlient nie musi już dzwonić, żeby zapytać o podstawy. Dzwoni, bo wie, że trafił dobrze.\n\nIle Twoich usług ma na stronie taki opis? Napisz liczbę.",
+  "firstComment": "#przedipo #stronainternetowa #copywriting #ux #webdesign #elektryk #stronywww #małafirma #krzyzustudio #warszawa",
+  "alt": [
+   "Przed i po, przykład z wymyśloną firmą. Po lewej strona ISKRA-SERWIS z ogólnym tekstem o kompleksowych usługach. Po prawej strona Iskra Elektryk z usługą wymiany instalacji, czasem 3 do 5 dni, dzielnicami i przyciskiem Zadzwoń.",
+   "Slajd 2: Karta usługi odpowiada na 4 pytania klienta: co dokładnie zrobisz, ile to potrwa, czy dojeżdżasz do mnie, jak się umówić od razu.",
+   "Slajd 3: Konkret zamiast ogólnika. Zbliżenie strony Iskra Elektryk na telefonie.",
+   "Zakończenie: Przepiszę jedną kartę. Napisz USŁUGI w wiadomości. Ikona różdżki."
+  ]
+ },
+ {
+  "id": "pt",
+  "date": "2026-12-04T10:00:00",
+  "topic": "Dowód: jedna osoba, trzy różne marki (Murii, KADA, krzyzu.studio)",
+  "format": "karuzela 5 (realizacja, laptopy i telefon ze zrzutami, bez cen)",
+  "hook": "Gdyby te trzy strony stały obok siebie bez logo, nie zgadłbyś, że zrobiła je jedna osoba.",
+  "text": "Gdyby te trzy strony stały obok siebie bez logo, nie zgadłbyś, że zrobiła je jedna osoba.\n\nKADA buduje domy pod klucz, więc strona jest spokojna i ciepła: dom o zmierzchu i jedno zaproszenie na bezpłatną konsultację. Murii projektuje wnętrza i domy CLT, więc ekran dzieli się na dwa światy, każdy z własnym wejściem. Moja strona sprzedaje projekt i kod, więc wygląda jak edytor.\n\nKażdy projekt zaczynam od pytania, kto kupuje i co go przekonuje. Wygląd jest odpowiedzią na to pytanie. Wycenę robię indywidualnie, po krótkiej rozmowie.\n\nChcesz stronę, która wygląda jak Twoja firma? Napisz STRONA w wiadomości 📩",
+  "firstComment": "#realizacja #portfolio #webdesign #stronafirmowa #tworzeniestron #branding #domypodklucz #architektura #krzyzustudio #warszawa",
+  "alt": [
+   "Okładka: dwa laptopy ze stronami Murii i KADA oraz telefon ze stroną krzyzu.studio. Napis: Jedna osoba. Trzy różne marki.",
+   "Slajd 2: strona KADA na laptopie, dom o zmierzchu i nagłówek Twój dom. Od A do Z. Napis: Wieczór i ciepłe światło.",
+   "Slajd 3: strona Murii na laptopie, ekran podzielony na Wnętrza i Domy CLT. Napis: Dwa światy, jeden ekran.",
+   "Slajd 4: strona krzyzu.studio na telefonie, ciemne tło i gradient. Napis: Ciemno i trochę jak w kodzie.",
+   "Zakończenie: Jaki ma charakter Twoja firma? Napisz STRONA w wiadomości. Ikona palety."
+  ]
+ },
+ {
+  "id": "pt2",
+  "date": "2026-12-04T17:00:00",
+  "topic": "Kulisy: strona gotowa, i co dalej? (przekazanie strony)",
+  "format": "karuzela 4 (kulisy, portret p_pisze)",
+  "hook": "Najgorszy moment współpracy przy stronie często przychodzi dzień po jej oddaniu.",
+  "text": "Najgorszy moment współpracy przy stronie często przychodzi dzień po jej oddaniu. Chcesz zmienić jedno zdjęcie i nie wiesz, gdzie kliknąć.\n\nDlatego oddanie strony to u mnie osobny etap. Testuję formularz na żywo i sprawdzam stronę na telefonie. Dostajesz krótką instrukcję albo nagranie ekranu na Twojej własnej stronie i listę dostępów przekazaną bezpiecznie, nie zwykłym mailem. Przy WordPressie masz swoje konto, a ja swoje.\n\nJeśli wolisz się tym nie zajmować, mogę zostać przy stronie na stałe. Jeśli chcesz działać sam, poradzisz sobie bez dzwonienia do mnie po każdą literówkę.\n\nWolisz zmieniać stronę sam czy zlecać? Napisz SAM albo ZLECAM.",
+  "firstComment": "#kulisy #wordpress #opiekanadstroną #tworzeniestron #stronainternetowa #webdesign #małafirma #przedsiębiorca #krzyzustudio #warszawa",
+  "alt": [
+   "Okładka kulis: Strona gotowa. I co dalej? Krzyżu przy pracy, obok okno z listą: test formularza, sprawdzenie na telefonie, instrukcja, lista dostępów, Twoje konto w panelu.",
+   "Slajd 2: Zmienisz sam. Instrukcja PDF albo nagranie ekranu na Twojej stronie. Ikona żarówki.",
+   "Slajd 3: Klucze u Ciebie. Lista dostępów przekazana bezpiecznie, osobne konta. Ikona domu.",
+   "Zakończenie: Mogę zostać na dłużej. Opieka po oddaniu strony. Napisz OPIEKA w wiadomości. Ikona uścisku dłoni."
+  ]
+ },
+ {
+  "id": "sob",
+  "date": "2026-12-05T10:00:00",
+  "topic": "Opinia: klient nie wybiera najlepszego, wybiera tego, kogo zrozumiał",
+  "format": "post (opinia, typografia + ikona żarówki)",
+  "hook": "Najlepszy fachowiec w okolicy może przegrać z przeciętnym. Wystarczy, że jego strona mówi mniej.",
+  "text": "Najlepszy fachowiec w okolicy może przegrać z przeciętnym. Wystarczy, że jego strona mówi mniej.\n\nKlient porównuje kilka firm w kilka minut, często na telefonie, między jednym a drugim zajęciem. Nie ma jak sprawdzić, kto jest naprawdę najlepszy. Wybiera tego, przy kim pierwszy raz pomyślał: rozumiem, co robią, i wiem, jak się z nimi umówić.\n\nJakość obroni się po pierwszym telefonie. Najpierw ktoś musi zadzwonić.\n\nZgadzasz się? Napisz TAK albo NIE.",
+  "firstComment": "#marketing #stronainternetowa #komunikacja #małafirma #przedsiębiorca #firmausługowa #biznes #sprzedaż #krzyzustudio #warszawa",
+  "alt": [
+   "Grafika z tekstem: Klient nie wybiera najlepszego. Wybiera tego, kogo zrozumiał. Pod spodem: Jeśli z Twojej strony trzeba się domyślać, co robisz, wygrywa ktoś słabszy, ale jaśniejszy. Ikona żarówki."
+  ]
+ },
+ {
+  "id": "nd",
+  "date": "2026-12-06T10:00:00",
+  "topic": "Pytanie: grudzień to u Ciebie szczyt czy cisza?",
+  "format": "post (pytanie, portret p_mysli)",
+  "hook": "Grudzień w małej firmie zwykle wygląda na jeden z dwóch sposobów: telefon dzwoni bez przerwy albo nie dzwoni wcale.",
+  "text": "Grudzień w małej firmie zwykle wygląda na jeden z dwóch sposobów: telefon dzwoni bez przerwy albo nie dzwoni wcale.\n\nPytam, bo od tego zależy, co warto robić teraz. Kto ma szczyt, powinien jasno pokazać ostatnie terminy przed świętami. Kto ma ciszę, ma dobry moment, żeby przygotować stronę i reklamy na styczeń, zanim wróci ruch.\n\nA jak jest u Ciebie? Napisz SZCZYT, CISZA albo RÓŻNIE.",
+  "firstComment": "#przedsiębiorca #małafirma #grudzień #biznes #firmausługowa #marketing #stronainternetowa #święta #krzyzustudio #warszawa",
+  "alt": [
+   "Krzyżu z dłonią przy brodzie, zamyślony. Napis: Grudzień to u Ciebie szczyt czy cisza? Trzy odpowiedzi: Szczyt, Cisza, Różnie."
+  ]
+ }
+]

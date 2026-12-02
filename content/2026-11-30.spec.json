@@ -1,0 +1,422 @@
+[
+ {
+  "id": "sr",
+  "slides": [
+   {
+    "type": "cover",
+    "eyebrow": "Poradnik · grudzień",
+    "h": "Zamykasz<br>na święta?<br><g>Google<br>nie wie.</g>",
+    "size": 104,
+    "top": 280,
+    "sub": "5 rzeczy do ustawienia, zanim klient pocałuje klamkę.",
+    "subw": 380,
+    "portrait": "p_gora.png"
+   },
+   {
+    "type": "point",
+    "eyebrow": "Przed świętami",
+    "num": "01",
+    "h": "Godziny<br><g>świąteczne</g>",
+    "size": 100,
+    "body": "W Profilu Firmy w Google ustaw godziny specjalne na 24 do 26 grudnia, 1 i 6 stycznia. Inaczej Mapy pokażą „otwarte” w dniu, w którym masz zamknięte.",
+    "pill": "Profil Firmy · Godziny specjalne",
+    "pillIcon": "pinezka",
+    "icon": "o_kalendarz",
+    "iconcss": "right:40px;top:130px;width:360px;transform:rotate(8deg)",
+    "bodyw": 620
+   },
+   {
+    "type": "point",
+    "eyebrow": "Przed świętami",
+    "num": "02",
+    "h": "Pasek<br><g>na stronie</g>",
+    "size": 100,
+    "body": "Jedno zdanie na samej górze: kiedy nie pracujesz i kiedy wracasz. Nikt nie szuka tej informacji w Aktualnościach.",
+    "pill": "Od kiedy i do kiedy",
+    "pillIcon": "kalendarz",
+    "portrait": "p_wskazuje.png",
+    "bodyw": 470,
+    "pleft": 560,
+    "ptop": 400,
+    "ph": 930
+   },
+   {
+    "type": "point",
+    "eyebrow": "Przed świętami",
+    "num": "03",
+    "h": "Ostatni<br><g>termin</g>",
+    "size": 100,
+    "body": "Napisz, do kiedy przyjmujesz zlecenia z realizacją przed świętami. Klient woli przeczytać „do 15 grudnia”, niż dzwonić i usłyszeć „już nie zdążymy”.",
+    "pill": "Jedna data, wprost",
+    "pillIcon": "stoper",
+    "icon": "klepsydra"
+   },
+   {
+    "type": "point",
+    "eyebrow": "Przed świętami",
+    "num": "04",
+    "h": "Odpowiedź<br><g>z datą</g>",
+    "size": 100,
+    "body": "Ustaw autoodpowiedź na maila i formularz: dostałem, wracam 7 stycznia, wtedy oddzwonię. Klient wie, że go nie zignorowałeś.",
+    "pill": "Dostałem, wracam, oddzwonię",
+    "pillIcon": "koperta",
+    "icon": "o_formularz",
+    "iconcss": "right:30px;top:170px;width:400px;transform:rotate(-6deg)"
+   },
+   {
+    "type": "point",
+    "eyebrow": "Przed świętami",
+    "num": "05",
+    "h": "Zbieraj<br><g>na styczeń</g>",
+    "size": 100,
+    "body": "Nie wyłączaj formularza na przerwę. W święta ludzie planują remonty, przeprowadzki i nowe projekty. Niech zapytania czekają w Twojej skrzynce, a nie u konkurencji.",
+    "pill": "Formularz zostaje włączony",
+    "pillIcon": "tarcza-ok",
+    "icon": "koperta"
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Nie masz na to wieczoru?",
+    "h": "Sprawdzę to<br><g>za Ciebie</g>",
+    "size": 92,
+    "body": "Wyślij link do strony i nazwę firmy. Odpiszę, które z 5 rzeczy już masz, a których brakuje.",
+    "btn": "Napisz „ŚWIĘTA” w DM",
+    "icon": "prezent",
+    "iconcss": "right:40px;top:90px;width:400px;transform:rotate(8deg)",
+    "top": 420
+   }
+  ]
+ },
+ {
+  "id": "czw",
+  "slides": [
+   {
+    "type": "problem",
+    "label": "Mit",
+    "h": "„Hosting<br>to hosting.<br><g>Biorę<br>najtańszy.”</g>",
+    "size": 90,
+    "top": 290,
+    "sub": "Różnicę widać dopiero wtedy, gdy coś padnie.",
+    "subw": 420,
+    "portrait": "p_wzruszenie.png",
+    "pleft": 480,
+    "ptop": 520,
+    "ph": 820
+   },
+   {
+    "type": "story",
+    "label": "Czego nie widać",
+    "step": "02",
+    "h": "Cena<br><g>na pierwszy rok</g>",
+    "size": 100,
+    "body": "Najtańsze pakiety kuszą promocją na start. Przy odnowieniu płacisz cennik regularny, a przeniesienie strony gdzie indziej to już osobna praca.",
+    "chips": [
+     [
+      "metka",
+      "Sprawdź cenę odnowienia"
+     ],
+     [
+      "kalendarz",
+      "Drugi rok kosztuje inaczej"
+     ],
+     [
+      "klucz",
+      "Przenosiny to osobny koszt"
+     ]
+    ],
+    "icon": "kalkulator"
+   },
+   {
+    "type": "list",
+    "eyebrow": "Zanim kupisz, zapytaj o",
+    "h": "4 rzeczy,<br><g>nie o cenę</g>",
+    "size": 100,
+    "icon": "chmura",
+    "items": [
+     [
+      "tarcza-ok",
+      "Kopie zapasowe i jak je przywrócić"
+     ],
+     [
+      "koperta",
+      "Pocztę, która nie wpada do spamu"
+     ],
+     [
+      "predkosciomierz",
+      "Szybkość strony, nie tylko miejsce na dysku"
+     ],
+     [
+      "dymek",
+      "Pomoc, gdy strona nie działa"
+     ]
+    ]
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Nie wiesz, co masz?",
+    "h": "Sprawdzę<br><g>Twoją pocztę</g>",
+    "size": 92,
+    "body": "Napisz, gdzie stoi Twoja strona. Odpiszę, czy poczta na Twojej domenie ma ustawione SPF i DKIM i o co zapytać dostawcę.",
+    "btn": "Napisz „HOSTING” w DM",
+    "icon": "klodka",
+    "iconcss": "right:40px;top:80px;width:380px;transform:rotate(8deg)"
+   }
+  ]
+ },
+ {
+  "id": "czw2",
+  "slides": [
+   {
+    "type": "versus",
+    "eyebrow": "Przed i po · przykład",
+    "h": "Ta sama usługa.<br><g>Inna rozmowa.</g>",
+    "size": 76,
+    "colstop": 380,
+    "sides": [
+     {
+      "label": "Przed",
+      "kind": "r",
+      "image": "isk_przed_c.png",
+      "result": "„Kompleksowo”, czyli?",
+      "rsize": 36,
+      "note": "Ogólnik, brak zakresu i terminu."
+     },
+     {
+      "label": "Po",
+      "kind": "b",
+      "image": "isk_po_c.png",
+      "result": "Wiesz, co dostaniesz.",
+      "rsize": 36,
+      "note": "Zakres, czas, dzielnice, przycisk."
+     }
+    ]
+   },
+   {
+    "type": "list",
+    "eyebrow": "Karta usługi odpowiada na",
+    "h": "4 pytania<br><g>klienta</g>",
+    "size": 100,
+    "icon": "kursor",
+    "items": [
+     [
+      "lupa",
+      "Co dokładnie zrobisz?"
+     ],
+     [
+      "stoper",
+      "Ile to potrwa?"
+     ],
+     [
+      "mapa",
+      "Czy dojeżdżasz do mnie?"
+     ],
+     [
+      "telefon",
+      "Jak się umówić od razu?"
+     ]
+    ]
+   },
+   {
+    "type": "phone",
+    "eyebrow": "Po · zbliżenie",
+    "h": "Konkret<br>zamiast<br><g>ogólnika</g>",
+    "size": 80,
+    "sub": "„3 do 5 dni, Bielany, Bemowo, Wola.” Klient w 5 sekund wie, czy to dla niego.",
+    "shot": "isk_po.png"
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Masz „kompleksowe usługi”?",
+    "h": "Przepiszę<br><g>jedną kartę</g>",
+    "size": 92,
+    "body": "Wyślij link do strony z usługami. Wybiorę jedną usługę i pokażę, jak ją opisać konkretnie.",
+    "btn": "Napisz „USŁUGI” w DM",
+    "icon": "rozdzka",
+    "iconcss": "right:40px;top:90px;width:400px;transform:rotate(8deg)"
+   }
+  ]
+ },
+ {
+  "id": "pt",
+  "slides": [
+   {
+    "type": "realizacja",
+    "label": "Realizacje",
+    "image": "collage.png",
+    "imgleft": 30,
+    "imgtop": 170,
+    "imgw": 1020,
+    "eyebrow": "Murii · KADA · krzyzu.studio",
+    "h": "Jedna osoba.<br><g>Trzy różne marki.</g>",
+    "size": 96,
+    "sub": "Nie mam szablonu, do którego wkładam każdego klienta."
+   },
+   {
+    "type": "device",
+    "image": "kada_laptop.png",
+    "imgleft": 60,
+    "imgtop": 560,
+    "imgw": 960,
+    "eyebrow": "KADA · domy pod klucz",
+    "h": "Wieczór<br><g>i ciepłe światło</g>",
+    "size": 88,
+    "sub": "Dom kupuje się raz w życiu. Dlatego zdjęcie domu o zmierzchu, szeryfowy nagłówek i jeden jasny przycisk: bezpłatna konsultacja."
+   },
+   {
+    "type": "device",
+    "image": "murii_laptop.png",
+    "imgleft": 60,
+    "imgtop": 560,
+    "imgw": 960,
+    "eyebrow": "Murii · architektura",
+    "h": "Dwa światy,<br><g>jeden ekran</g>",
+    "size": 88,
+    "sub": "Wnętrza i domy CLT to dwie różne usługi. Ekran dzielę na pół: szkic przechodzi w zdjęcie, a każda połowa ma własne wejście."
+   },
+   {
+    "type": "phone",
+    "eyebrow": "krzyzu.studio",
+    "h": "Ciemno<br>i trochę<br><g>jak w kodzie</g>",
+    "size": 80,
+    "sub": "Moja strona sprzedaje projekt i kod, więc wygląda jak edytor. U klientów tego nie powtarzam.",
+    "shot": "kz_m.png"
+   },
+   {
+    "type": "cta",
+    "eyebrow": "A Twoja firma?",
+    "h": "Jaki ma<br><g>charakter?</g>",
+    "size": 100,
+    "body": "Napisz, czym się zajmujesz i dla kogo. Odpiszę, w jakim kierunku poszedłbym z Twoją stroną. Wycenę robię indywidualnie, po krótkiej rozmowie.",
+    "btn": "Napisz „STRONA” w DM",
+    "icon": "paleta",
+    "iconcss": "right:40px;top:90px;width:380px;transform:rotate(-8deg)"
+   }
+  ]
+ },
+ {
+  "id": "pt2",
+  "slides": [
+   {
+    "type": "kulisy",
+    "h": "Strona gotowa.<br><g>I co dalej?</g>",
+    "size": 92,
+    "sub": "Co dostajesz w dniu oddania strony, żeby nie zostać z nią sam.",
+    "portrait": "p_pisze.png",
+    "lines": [
+     "test formularza na żywo",
+     "sprawdzenie na telefonie",
+     "instrukcja dla Ciebie",
+     "lista dostępów",
+     "Twoje konto w panelu"
+    ],
+    "termtop": 620,
+    "termw": 540,
+    "ptop": 500
+   },
+   {
+    "type": "story",
+    "label": "Instrukcja",
+    "step": "02",
+    "h": "Zmienisz<br><g>sam</g>",
+    "size": 100,
+    "body": "Krótka instrukcja albo nagranie ekranu na Twojej stronie: jak dodać wpis, jak podmienić zdjęcie, czego lepiej nie ruszać.",
+    "chips": [
+     [
+      "notes",
+      "PDF albo nagranie ekranu"
+     ],
+     [
+      "kamera",
+      "Pokazane na Twojej stronie"
+     ],
+     [
+      "ostrzezenie",
+      "Czego nie ruszać"
+     ]
+    ],
+    "icon": "zarowka"
+   },
+   {
+    "type": "story",
+    "label": "Dostępy",
+    "step": "03",
+    "h": "Klucze<br><g>u Ciebie</g>",
+    "size": 100,
+    "body": "Panel strony, hosting, domena: dostajesz listę dostępów, przekazaną bezpiecznie, a nie zwykłym mailem. Przy WordPressie masz swoje konto, ja swoje.",
+    "chips": [
+     [
+      "klodka",
+      "Nie w otwartym mailu"
+     ],
+     [
+      "klucz",
+      "Twoje konto w panelu"
+     ],
+     [
+      "tarcza-ok",
+      "Osobne konto studia"
+     ]
+    ],
+    "icon": "dom"
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Boisz się zostać sam?",
+    "h": "Mogę zostać<br><g>na dłużej</g>",
+    "size": 92,
+    "body": "Opieka po oddaniu: aktualizacje, kopie zapasowe, drobne zmiany. Napisz, a powiem, co obejmowałaby u Ciebie.",
+    "btn": "Napisz „OPIEKA” w DM",
+    "icon": "uscisk",
+    "iconcss": "right:40px;top:110px;width:400px;transform:rotate(-8deg)"
+   }
+  ]
+ },
+ {
+  "id": "sob",
+  "slides": [
+   {
+    "type": "opinia",
+    "eyebrow": "Opinia",
+    "h": "Klient nie<br>wybiera<br>najlepszego.<br><g>Wybiera tego,<br>kogo zrozumiał.</g>",
+    "size": 100,
+    "top": 240,
+    "sub": "Jeśli z Twojej strony trzeba się domyślać, co robisz, wygrywa ktoś słabszy, ale jaśniejszy.",
+    "subw": 840,
+    "icon": "zarowka",
+    "iconcss": "right:50px;top:60px;width:230px;transform:rotate(10deg)"
+   }
+  ]
+ },
+ {
+  "id": "nd",
+  "slides": [
+   {
+    "type": "single",
+    "eyebrow": "Pytanie",
+    "h": "Grudzień<br>to u Ciebie<br><g>szczyt<br>czy cisza?</g>",
+    "size": 92,
+    "top": 150,
+    "sub": "Jedni nie wyrabiają się przed świętami. Inni czekają na styczeń.",
+    "subw": 460,
+    "portrait": "p_mysli.png",
+    "pleft": 500,
+    "ptop": 300,
+    "ph": 1040,
+    "chips": [
+     [
+      "ogien",
+      "Szczyt"
+     ],
+     [
+      "kubek",
+      "Cisza"
+     ],
+     [
+      "wykres",
+      "Różnie"
+     ]
+    ]
+   }
+  ]
+ }
+]
