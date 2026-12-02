@@ -35,6 +35,7 @@ Zasada: hook ma zatrzymać kciuk w pierwszej sekundzie, językiem właściciela 
 - Ładna strona. Zero telefonów.
 - Mam Instagrama, po co mi strona?
 - Domena, hosting, strona: za co płacisz
+- Tydzień 2026-11-30 ruszył w środę (zadanie odpalone 2.12): 7 postów w śr do nd, czw i pt po 2 posty.
 
 ## Bank tematów
 ### Poradniki
@@ -46,6 +47,7 @@ Zasada: hook ma zatrzymać kciuk w pierwszej sekundzie, językiem właściciela 
 - [x] Jak przygotować zdjęcia na stronę telefonem (tydz. 2026-11-09)
 - [ ] Lokalny biznes w Warszawie: 3 rzeczy, które robią różnicę w Google
 - [x] 5 testów strony w 5 minut (tydz. 2026-11-23)
+- [x] Zamykasz na święta? Google nie wie: 5 rzeczy przed przerwą (tydz. 2026-11-30, sezonowy)
 ### Błędy i mity
 - [x] Formularz z 10 polami? Właśnie zgubiłeś klienta (tydz. 2026-10-12)
 - [x] Mit: „AI w Google zastąpi moją stronę” (tryb AI w Google) (tydz. 2026-10-19)
@@ -54,16 +56,18 @@ Zasada: hook ma zatrzymać kciuk w pierwszej sekundzie, językiem właściciela 
 - [x] Zdjęcia ze stocka zabijają zaufanie (tydz. 2026-11-23)
 - [x] Strona za 500 zł. Co dokładnie kupujesz? (tydz. 2026-11-02)
 - [x] Masz stronę z 2015 roku? 4 znaki, że czas na nową (tydz. 2026-11-23, przed i po, wymyślona stolarnia)
-- [ ] Hosting za grosze: różnica, której nie widać od razu
+- [x] Hosting za grosze: różnica, której nie widać od razu (tydz. 2026-11-30, mit „biorę najtańszy”)
 - [ ] Wolna strona: każda sekunda czekania to klient, który wraca do Google
 ### Przed i po / audyt
 - [x] Nagłówek, który w 3 sekundy mówi, co robisz (tydz. 2026-10-12)
 - [x] Post-audyt: wrzuć link w komentarzu, powiem, co poprawić (tydz. 2026-10-19)
 - [x] Ta sama strona na telefonie: przed i po (tydz. 2026-11-09)
+- [x] „Kompleksowe usługi” kontra konkretna karta usługi (tydz. 2026-11-30, wymyślony elektryk Iskra)
 ### Kulisy i AI
 - [x] Jak AI zmienia robienie stron (i czego nie zastąpi) (tydz. 2026-10-12)
 - [x] Mój stack: narzędzia, na których robię strony (tydz. 2026-11-02)
 - [ ] Dzień z życia jednoosobowego studia
+- [x] Strona gotowa. I co dalej? Przekazanie strony klientowi (tydz. 2026-11-30)
 - [x] Zanim narysuję piksel: 5 pytań na pierwszej rozmowie (tydz. 2026-11-23)
 - [x] Strona od zera: jak wygląda proces krok po kroku (tydz. 2026-10-19)
 - [x] Dlaczego biorę 50% z góry (tydz. 2026-11-09)
@@ -78,6 +82,7 @@ Zasada: hook ma zatrzymać kciuk w pierwszej sekundzie, językiem właściciela 
 - [ ] Opieka nad stroną: za co płacisz co miesiąc
 - [x] Statyczna czy WordPress: co wybrać (tydz. 2026-11-16, kulisy)
 - [x] Realizacje: telefon to nie mały laptop (KADA, Murii, krzyzu.studio na telefonie) (tydz. 2026-11-23)
+- [x] Jedna osoba, trzy różne marki (Murii, KADA, krzyzu.studio, bez cen) (tydz. 2026-11-30)
 ### Meta Ads (nowa usługa, dane: content/meta-ads/kada-kampania.md)
 Zgoda KADA na liczby i kreacje: TAK (24.10). Nie pokazujemy spraw wewnętrznych (piksel, ograniczenie konta, faktury). Liczby zawsze z datą („w pierwszych 4 dniach”), kontakty to nie sprzedaż.
 - [x] „Zostały 2 z 8” vs „Co dostajesz”: konkret w cenie wygrał z presją (opinia/edukacja)
@@ -93,6 +98,7 @@ Zgoda KADA na liczby i kreacje: TAK (24.10). Nie pokazujemy spraw wewnętrznych 
 - [x] Nie potrzebujesz nowej strony. Potrzebujesz telefonów (tydz. 2026-11-16)
 - [x] „-30%” mówi klientowi, że wcześniej było za drogo (Black Friday) (tydz. 2026-11-23)
 - [x] Najdroższa strona to ta, która nie dzwoni (tydz. 2026-10-12)
+- [x] Klient nie wybiera najlepszego. Wybiera tego, kogo zrozumiał (tydz. 2026-11-30)
 ### Pytania
 - [x] Co Cię najbardziej wkurza na stronach firm? (tydz. 2026-10-19)
 - [x] Strona czy Instagram: co daje Ci więcej klientów? (tydz. 2026-10-12)
@@ -100,6 +106,7 @@ Zgoda KADA na liczby i kreacje: TAK (24.10). Nie pokazujemy spraw wewnętrznych 
 - [x] Skąd przyszedł Twój ostatni klient? (tydz. 2026-11-16)
 - [x] Ile czekasz, zanim odpiszesz na zapytanie? (tydz. 2026-11-23)
 - [x] Gdybyś miał jutro nową stronę, co byś na niej zmienił? (tydz. 2026-11-02)
+- [x] Grudzień to u Ciebie szczyt czy cisza? (tydz. 2026-11-30)
 
 ## Opublikowane
 | Data | Temat | Format |
@@ -153,3 +160,10 @@ Zgoda KADA na liczby i kreacje: TAK (24.10). Nie pokazujemy spraw wewnętrznych 
 | 2026-11-27 10:00 | Realizacje: telefon to nie mały laptop (bez cen) | karuzela 5 (realizacja + telefony) |
 | 2026-11-28 10:00 | Opinia: -30% mówi, że wcześniej było za drogo (Black Friday) | post (opinia + %) |
 | 2026-11-29 10:00 | Pytanie: ile czekasz, zanim odpiszesz? | post (pytanie, p_kawa) |
+| 2026-12-02 15:00 | Poradnik: Zamykasz na święta? Google nie wie | karuzela 7 (poradnik, okładka p_gora) |
+| 2026-12-03 10:00 | Mit: hosting to hosting, biorę najtańszy | karuzela 4 (problem, p_wzruszenie) |
+| 2026-12-03 18:00 | Przed i po: „kompleksowe usługi” kontra konkret (przykład, wymyślony elektryk) | karuzela 4 (versus + zrzuty) |
+| 2026-12-04 10:00 | Realizacje: jedna osoba, trzy różne marki (bez cen) | karuzela 5 (realizacja, laptopy + telefon) |
+| 2026-12-04 17:00 | Kulisy: strona gotowa, i co dalej? | karuzela 4 (kulisy, p_pisze) |
+| 2026-12-05 10:00 | Opinia: klient wybiera tego, kogo zrozumiał | post (opinia + żarówka) |
+| 2026-12-06 10:00 | Pytanie: grudzień to szczyt czy cisza? | post (pytanie, p_mysli) |
