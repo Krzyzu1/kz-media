@@ -1,43 +1,449 @@
 [
-{"id":"sr","slides":[
-{"type":"cover","eyebrow":"Poradnik · zapytania","h":"Zapytanie<br>przyszło<br>o 21:14.<br><g>Odpisałeś<br>o 11:00.</g>","size":96,"top":250,"sub":"5 ustawień, żeby klient nie zdążył napisać do konkurencji.","subw":420,"portrait":"p_palec_gora.png"},
-{"type":"point","eyebrow":"Szybka odpowiedź","num":"01","h":"Powiadomienie<br><g>na telefon</g>","size":92,"body":"Wiadomość z formularza ma trafiać tam, gdzie naprawdę patrzysz. Skrzynka otwierana raz w tygodniu oznacza klienta, który czeka tydzień.","pill":"Formularz = powiadomienie","pillIcon":"koperta","icon":"o_dymki","iconcss":"right:30px;top:120px;width:380px;transform:rotate(6deg)","bodyw":620},
-{"type":"point","eyebrow":"Szybka odpowiedź","num":"02","h":"Odpowiedź<br><g>w minutę</g>","size":100,"body":"Ustaw automatyczną odpowiedź: dostałem, oddzwonię dziś do 17. Klient wie, że wiadomość nie poszła w próżnię, i przestaje szukać dalej.","pill":"Konkretna godzina, nie „wkrótce”","pillIcon":"stoper","icon":"klepsydra","bodyw":640},
-{"type":"point","eyebrow":"Szybka odpowiedź","num":"03","h":"Pole<br><g>na telefon</g>","size":100,"body":"Dodaj do formularza numer telefonu i pytanie: kiedy zadzwonić? Jedna rozmowa zamyka sprawę szybciej niż pięć maili.","pill":"Kiedy zadzwonić?","pillIcon":"telefon","portrait":"p_telefon.png","bodyw":470,"pleft":560,"ptop":400,"ph":930},
-{"type":"point","eyebrow":"Szybka odpowiedź","num":"04","h":"Gotowy<br><g>tekst</g>","size":100,"body":"Na pytania, które wracają co tydzień, miej zapisaną odpowiedź: zakres, termin, co dalej. Wklejasz, dopisujesz imię i jedno zdanie o jego sprawie.","pill":"Szablon + jedno zdanie od siebie","pillIcon":"notes","icon":"lista","bodyw":640},
-{"type":"point","eyebrow":"Szybka odpowiedź","num":"05","h":"Termin<br><g>w odpowiedzi</g>","size":100,"body":"Nie kończ na „zapraszam do kontaktu”. Zaproponuj dwa terminy rozmowy albo oględzin. Łatwiej wybrać, niż wymyślić.","pill":"Wtorek 10:00 czy czwartek 16:00?","pillIcon":"kalendarz","icon":"o_kalendarz","iconcss":"right:40px;top:130px;width:360px;transform:rotate(8deg)","bodyw":640},
-{"type":"cta","eyebrow":"Nie wiesz, gdzie giną zapytania?","h":"Sprawdzę<br><g>Twój formularz</g>","size":92,"body":"Wyślij link do strony. Wyślę testowe zapytanie i powiem, co widzi klient po kliknięciu „wyślij” i czy w ogóle dostaje odpowiedź.","btn":"Napisz „FORMULARZ” w DM","icon":"formularz","iconcss":"right:40px;top:90px;width:380px;transform:rotate(8deg)","top":420}
-]},
-{"id":"czw","slides":[
-{"type":"problem","label":"Mit","h":"„Strona<br>się ładuje?<br><g>Klient<br>poczeka.”</g>","size":90,"top":290,"sub":"Nie poczeka. W Google ma pod spodem kolejne firmy, jedna pod drugą.","subw":420,"portrait":"p_stop.png","pleft":480,"ptop":500,"ph":840},
-{"type":"story","label":"Co spowalnia","step":"02","h":"Zdjęcie<br><g>prosto z telefonu</g>","size":100,"body":"Zdjęcie z telefonu potrafi ważyć kilka megabajtów. Na stronie wystarczy kilkaset kilobajtów i wygląda tak samo. Klient na komórce poza Wi-Fi czuje każdy megabajt.","chips":[["aparat","Zmniejsz zdjęcia przed wgraniem"],["wtyczka","Każda wtyczka to dodatkowy kod"],["chmura","Najtańszy hosting bywa wolny"]],"icon":"predkosciomierz"},
-{"type":"list","eyebrow":"Sprawdź w 2 minuty","h":"Test<br><g>na telefonie</g>","size":100,"icon":"klepsydra","items":[["lupa","Wpisz adres w PageSpeed Insights"],["telefon","Patrz na wynik dla telefonu"],["stoper","Otwórz stronę na komórce poza Wi-Fi"],["aparat","Sprawdź wagę największego zdjęcia"]]},
-{"type":"cta","eyebrow":"Nie chcesz w to wchodzić?","h":"Zmierzę to<br><g>za Ciebie</g>","size":92,"body":"Wyślij link. Odpiszę, jak szybko Twoja strona wczytuje się na telefonie i co spowalnia ją najbardziej.","btn":"Napisz „SZYBKOŚĆ” w DM","icon":"rakieta","iconcss":"right:40px;top:90px;width:400px;transform:rotate(8deg)","top":420}
-]},
-{"id":"pt","slides":[
-{"type":"realizacja","label":"Realizacja","image":"kada_lap_d.png","imgleft":40,"imgtop":170,"imgw":1000,"eyebrow":"KADA · domy od A do Z","h":"4 rzeczy na stronie<br><g>firmy budowlanej</g>","size":84,"sub":"Na przykładzie KADA. Klient wydaje tu oszczędności życia, więc sprawdza dokładniej niż gdziekolwiek indziej."},
-{"type":"case","client":"KADA","num":"37","h":"domów<br><g>od 2020 roku</g>","size":76,"sub":"01 · Liczby na wejściu. Zaraz pod zdjęciem: ile domów, ile inwestycji, od kiedy. Przy takiej kwocie to mówi więcej niż slogan.","subw":600,"chips":[["dom","4 inwestycje, w tym 3 zakończone"],["mapa","Jachranka, Dosin, Nasielsk, Skierdy"]],"top":250},
-{"type":"device","image":"kada_lap_proces.png","imgleft":40,"imgtop":560,"imgw":1000,"eyebrow":"02 · Proces","h":"Przy każdym kroku<br><g>„Ty:”</g>","size":84,"sub":"6 etapów, od działki do kluczy. Pod każdym jedno zdanie o tym, co robi klient. Budowa przestaje być czarną skrzynką."},
-{"type":"device","image":"kada_lap_zakres.png","imgleft":40,"imgtop":560,"imgw":1000,"eyebrow":"03 · Zakres","h":"Wiesz,<br><g>co odbierasz</g>","size":88,"sub":"Stan surowy, deweloperski albo pod klucz, każdy z listą prac. Spór „myślałem, że to w cenie” zaczyna się od niejasnego zakresu."},
-{"type":"phone","eyebrow":"04 · Formularz","h":"Pyta<br><g>o działkę</g>","size":88,"sub":"Telefon, lokalizacja działki, czy jest projekt i kiedy oddzwonić. Firma dzwoni przygotowana, a klient sam wybiera porę.","shot":"kada_m_form.png"},
-{"type":"cta","eyebrow":"Budujesz, remontujesz, wykańczasz?","h":"Sprawdzę<br><g>Twoją stronę</g>","size":92,"body":"Wyślij link. Odpiszę, których z tych 4 rzeczy brakuje i od której zacząłbym u Ciebie. Wycenę robię indywidualnie, po krótkiej rozmowie.","btn":"Napisz „BUDOWA” w DM","icon":"budynek","iconcss":"right:40px;top:80px;width:380px;transform:rotate(-6deg)","top":420}
-]},
-{"id":"sob","slides":[
-{"type":"opinia","eyebrow":"Opinia","h":"Polecenia<br>to świetny<br>kanał.<br><g>I fatalny plan.</g>","size":118,"top":250,"sub":"Nie wiesz, kiedy przyjdzie następne. Strona i reklama są po to, żeby gorszy miesiąc nie zależał od tego, czy ktoś akurat o Tobie wspomniał.","subw":860,"icon":"uscisk","iconcss":"right:50px;top:70px;width:260px;transform:rotate(10deg)"}
-]},
-{"id":"nd","slides":[
-{"type":"single","eyebrow":"Pytanie","h":"O co klienci<br>pytają Cię<br><g>najczęściej<br>przez telefon?</g>","size":80,"top":150,"sub":"Odpowiedź na to pytanie powinna być na Twojej stronie.","subw":440,"portrait":"p_kawa.png","pleft":500,"ptop":320,"ph":1020,"chips":[["kalkulator","Cena"],["kalendarz","Termin"],["mapa","Dojazd"]]}
-]},
-{"id":"pon","slides":[
-{"type":"versus","eyebrow":"Przed i po · przykład","h":"Galeria<br><g>czy dowód?</g>","size":84,"colstop":420,"sides":[{"label":"Przed","kind":"r","image":"mk_przed_c.png","result":"24 kafelki. I co?","rsize":36,"note":"Bez opisu, bez miejsca, bez efektu."},{"label":"Po","kind":"b","image":"mk_po_c.png","result":"Widać, co dostanę.","rsize":36,"note":"Problem, zakres, miejsce, przycisk."}]},
-{"type":"list","eyebrow":"Każda realizacja","h":"Opis<br><g>w 4 linijkach</g>","size":100,"icon":"aparat","items":[["ostrzezenie","Problem: co było nie tak"],["mlotek","Co zrobiłeś, prostymi słowami"],["pinezka","Gdzie i ile to trwało"],["kursor","Przycisk: chcę podobne"]]},
-{"type":"phone","eyebrow":"Po · zbliżenie","h":"Klient<br>widzi<br><g>siebie</g>","size":88,"sub":"„Woda stała przy bramie garażu.” Ktoś z tym samym problemem czyta to i myśli: to o mnie.","shot":"mk_po.png"},
-{"type":"cta","eyebrow":"Masz galerię bez opisów?","h":"Opiszę<br><g>jedną realizację</g>","size":92,"body":"Wyślij link do galerii albo 3 zdjęcia z jednej pracy. Napiszę opis, który możesz od razu wkleić na stronę.","btn":"Napisz „GALERIA” w DM","icon":"puchar","iconcss":"right:40px;top:90px;width:380px;transform:rotate(8deg)","top":420}
-]},
-{"id":"wt","slides":[
-{"type":"kulisy","h":"Opieka<br>nad stroną.<br><g>Za co płacisz?</g>","size":92,"sub":"Co robię, kiedy strona już stoi, a Ty masz o niej nie myśleć.","portrait":"p_notes.png","lines":["aktualizacje WordPressa","kopie zapasowe poza serwerem","drobne zmiany treści","test strony po zmianach"],"termtop":640,"termw":560,"ptop":480},
-{"type":"story","label":"WordPress","step":"02","h":"Nie stoi<br><g>w miejscu</g>","size":100,"body":"WordPress i wtyczki regularnie dostają aktualizacje, często z poprawkami bezpieczeństwa. Strona, której nikt nie aktualizuje, z czasem staje się łatwym celem.","chips":[["zebatka","Aktualizacja po kopii zapasowej"],["klodka","Poprawki bezpieczeństwa"],["tarcza-ok","Test po każdej zmianie"]],"icon":"tarcza"},
-{"type":"story","label":"Strona statyczna","step":"03","h":"Potrzebuje<br><g>mniej</g>","size":100,"body":"Bez WordPressa nie ma wtyczek do aktualizowania. Opieka to wtedy głównie zmiany treści, które wprowadzam za Ciebie.","chips":[["notes","Nowa usługa, nowe zdjęcia"],["kalendarz","Zmiana godzin i terminów"],["dymek","Piszesz, ja wprowadzam"]],"icon":"kod"},
-{"type":"cta","eyebrow":"Nie wiesz, kto pilnuje Twojej strony?","h":"Powiem,<br><g>czego potrzebuje</g>","size":92,"body":"Wyślij link. Sprawdzę, na czym stoi Twoja strona i co wymaga regularnej opieki. Wycenę robię indywidualnie.","btn":"Napisz „SERWIS” w DM","icon":"klucz","iconcss":"right:40px;top:90px;width:380px;transform:rotate(8deg)","top":420}
-]}
+ {
+  "id": "sr",
+  "slides": [
+   {
+    "type": "cover",
+    "eyebrow": "Poradnik · zapytania",
+    "h": "Zapytanie<br>przyszło<br>o 21:14.<br><g>Odpisałeś<br>o 11:00.</g>",
+    "size": 96,
+    "top": 250,
+    "sub": "5 ustawień, żeby klient nie zdążył napisać do konkurencji.",
+    "subw": 420,
+    "portrait": "p_palec_gora.png"
+   },
+   {
+    "type": "point",
+    "eyebrow": "Szybka odpowiedź",
+    "num": "01",
+    "h": "Powiadomienie<br><g>na telefon</g>",
+    "size": 92,
+    "body": "Wiadomość z formularza ma trafiać tam, gdzie naprawdę patrzysz. Skrzynka otwierana raz w tygodniu oznacza klienta, który czeka tydzień.",
+    "pill": "Formularz = powiadomienie",
+    "pillIcon": "koperta",
+    "icon": "o_dymki",
+    "iconcss": "right:30px;top:120px;width:380px;transform:rotate(6deg)",
+    "bodyw": 620
+   },
+   {
+    "type": "point",
+    "eyebrow": "Szybka odpowiedź",
+    "num": "02",
+    "h": "Odpowiedź<br><g>w minutę</g>",
+    "size": 100,
+    "body": "Ustaw automatyczną odpowiedź: dostałem, oddzwonię dziś do 17. Klient wie, że wiadomość nie poszła w próżnię, i przestaje szukać dalej.",
+    "pill": "Konkretna godzina, nie „wkrótce”",
+    "pillIcon": "stoper",
+    "icon": "klepsydra",
+    "bodyw": 640
+   },
+   {
+    "type": "point",
+    "eyebrow": "Szybka odpowiedź",
+    "num": "03",
+    "h": "Pole<br><g>na telefon</g>",
+    "size": 100,
+    "body": "Dodaj do formularza numer telefonu i pytanie: kiedy zadzwonić? Jedna rozmowa zamyka sprawę szybciej niż pięć maili.",
+    "pill": "Kiedy zadzwonić?",
+    "pillIcon": "telefon",
+    "portrait": "p_telefon.png",
+    "bodyw": 470,
+    "pleft": 560,
+    "ptop": 400,
+    "ph": 930
+   },
+   {
+    "type": "point",
+    "eyebrow": "Szybka odpowiedź",
+    "num": "04",
+    "h": "Gotowy<br><g>tekst</g>",
+    "size": 100,
+    "body": "Na pytania, które wracają co tydzień, miej zapisaną odpowiedź: zakres, termin, co dalej. Wklejasz, dopisujesz imię i jedno zdanie o jego sprawie.",
+    "pill": "Szablon + jedno zdanie od siebie",
+    "pillIcon": "notes",
+    "icon": "lista",
+    "bodyw": 640
+   },
+   {
+    "type": "point",
+    "eyebrow": "Szybka odpowiedź",
+    "num": "05",
+    "h": "Termin<br><g>w odpowiedzi</g>",
+    "size": 100,
+    "body": "Nie kończ na „zapraszam do kontaktu”. Zaproponuj dwa terminy rozmowy albo oględzin. Łatwiej wybrać, niż wymyślić.",
+    "pill": "Wtorek 10:00 czy czwartek 16:00?",
+    "pillIcon": "kalendarz",
+    "icon": "o_kalendarz",
+    "iconcss": "right:40px;top:130px;width:360px;transform:rotate(8deg)",
+    "bodyw": 640
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Nie wiesz, gdzie giną zapytania?",
+    "h": "Sprawdzę<br><g>Twój formularz</g>",
+    "size": 92,
+    "body": "Wyślij link do strony. Wyślę testowe zapytanie i powiem, co widzi klient po kliknięciu „wyślij” i czy w ogóle dostaje odpowiedź.",
+    "btn": "Napisz „FORMULARZ” w DM",
+    "icon": "formularz",
+    "iconcss": "right:50px;top:40px;width:330px;transform:rotate(8deg)",
+    "top": 420
+   }
+  ]
+ },
+ {
+  "id": "czw",
+  "slides": [
+   {
+    "type": "problem",
+    "label": "Mit",
+    "h": "„Strona<br>się ładuje?<br><g>Klient<br>poczeka.”</g>",
+    "size": 90,
+    "top": 290,
+    "sub": "Nie poczeka. W Google ma pod spodem kolejne firmy, jedna pod drugą.",
+    "subw": 420,
+    "portrait": "p_stop.png",
+    "pleft": 480,
+    "ptop": 500,
+    "ph": 840
+   },
+   {
+    "type": "story",
+    "label": "Co spowalnia",
+    "step": "02",
+    "h": "Zdjęcie<br><g>prosto z telefonu</g>",
+    "size": 100,
+    "body": "Zdjęcie z telefonu potrafi ważyć kilka megabajtów. Na stronie wystarczy kilkaset kilobajtów i wygląda tak samo. Klient na komórce poza Wi-Fi czuje każdy megabajt.",
+    "chips": [
+     [
+      "aparat",
+      "Zmniejsz zdjęcia przed wgraniem"
+     ],
+     [
+      "wtyczka",
+      "Każda wtyczka to dodatkowy kod"
+     ],
+     [
+      "chmura",
+      "Najtańszy hosting bywa wolny"
+     ]
+    ],
+    "icon": "predkosciomierz"
+   },
+   {
+    "type": "list",
+    "eyebrow": "Sprawdź w 2 minuty",
+    "h": "Test<br><g>na telefonie</g>",
+    "size": 100,
+    "icon": "klepsydra",
+    "items": [
+     [
+      "lupa",
+      "Wpisz adres w PageSpeed Insights"
+     ],
+     [
+      "telefon",
+      "Patrz na wynik dla telefonu"
+     ],
+     [
+      "stoper",
+      "Otwórz stronę na komórce poza Wi-Fi"
+     ],
+     [
+      "aparat",
+      "Sprawdź wagę największego zdjęcia"
+     ]
+    ]
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Nie chcesz w to wchodzić?",
+    "h": "Zmierzę to<br><g>za Ciebie</g>",
+    "size": 92,
+    "body": "Wyślij link. Odpiszę, jak szybko Twoja strona wczytuje się na telefonie i co spowalnia ją najbardziej.",
+    "btn": "Napisz „SZYBKOŚĆ” w DM",
+    "icon": "rakieta",
+    "iconcss": "right:40px;top:90px;width:400px;transform:rotate(8deg)",
+    "top": 420
+   }
+  ]
+ },
+ {
+  "id": "pt",
+  "slides": [
+   {
+    "type": "realizacja",
+    "label": "Realizacja",
+    "image": "kada_lap_d.png",
+    "imgleft": 60,
+    "imgtop": 150,
+    "imgw": 960,
+    "eyebrow": "KADA · domy od A do Z",
+    "h": "4 rzeczy na stronie<br><g>firmy budowlanej</g>",
+    "size": 84,
+    "sub": "Na przykładzie KADA. Klient wydaje tu oszczędności życia, więc sprawdza dokładniej niż gdziekolwiek indziej."
+   },
+   {
+    "type": "case",
+    "client": "KADA",
+    "num": "37",
+    "h": "domów<br><g>od 2020 roku</g>",
+    "size": 76,
+    "sub": "01 · Liczby na wejściu. Zaraz pod zdjęciem: ile domów, ile inwestycji, od kiedy. Przy takiej kwocie to mówi więcej niż slogan.",
+    "subw": 600,
+    "chips": [
+     [
+      "dom",
+      "4 inwestycje, w tym 3 zakończone"
+     ],
+     [
+      "mapa",
+      "Jachranka, Dosin, Nasielsk, Skierdy"
+     ]
+    ],
+    "top": 250
+   },
+   {
+    "type": "device",
+    "image": "kada_lap_proces.png",
+    "imgleft": 40,
+    "imgtop": 560,
+    "imgw": 1000,
+    "eyebrow": "02 · Proces",
+    "h": "Przy każdym kroku<br><g>„Ty:”</g>",
+    "size": 84,
+    "sub": "6 etapów, od działki do kluczy. Pod każdym jedno zdanie o tym, co robi klient. Budowa przestaje być czarną skrzynką."
+   },
+   {
+    "type": "device",
+    "image": "kada_lap_zakres.png",
+    "imgleft": 40,
+    "imgtop": 560,
+    "imgw": 1000,
+    "eyebrow": "03 · Zakres",
+    "h": "Wiesz,<br><g>co odbierasz</g>",
+    "size": 88,
+    "sub": "Stan surowy, deweloperski albo pod klucz, każdy z listą prac. Spór „myślałem, że to w cenie” zaczyna się od niejasnego zakresu."
+   },
+   {
+    "type": "phone",
+    "eyebrow": "04 · Formularz",
+    "h": "Pyta<br><g>o działkę</g>",
+    "size": 88,
+    "sub": "Telefon, lokalizacja działki, czy jest projekt i kiedy oddzwonić. Firma dzwoni przygotowana, a klient sam wybiera porę.",
+    "shot": "kada_m_form.png"
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Budujesz, remontujesz, wykańczasz?",
+    "h": "Sprawdzę<br><g>Twoją stronę</g>",
+    "size": 92,
+    "body": "Wyślij link. Odpiszę, których z tych 4 rzeczy brakuje i od której zacząłbym u Ciebie. Wycenę robię indywidualnie, po krótkiej rozmowie.",
+    "btn": "Napisz „BUDOWA” w DM",
+    "icon": "budynek",
+    "iconcss": "right:50px;top:40px;width:330px;transform:rotate(-6deg)",
+    "top": 420
+   }
+  ]
+ },
+ {
+  "id": "sob",
+  "slides": [
+   {
+    "type": "opinia",
+    "eyebrow": "Opinia",
+    "h": "Polecenia<br>to świetny<br>kanał.<br><g>I fatalny plan.</g>",
+    "size": 118,
+    "top": 250,
+    "sub": "Nie wiesz, kiedy przyjdzie następne. Strona i reklama są po to, żeby gorszy miesiąc nie zależał od tego, czy ktoś akurat o Tobie wspomniał.",
+    "subw": 860,
+    "icon": "uscisk",
+    "iconcss": "right:50px;top:70px;width:260px;transform:rotate(10deg)"
+   }
+  ]
+ },
+ {
+  "id": "nd",
+  "slides": [
+   {
+    "type": "single",
+    "eyebrow": "Pytanie",
+    "h": "O co klienci<br>pytają Cię<br><g>najczęściej<br>przez telefon?</g>",
+    "size": 80,
+    "top": 150,
+    "sub": "Odpowiedź na to pytanie powinna być na Twojej stronie.",
+    "subw": 440,
+    "portrait": "p_kawa.png",
+    "pleft": 500,
+    "ptop": 320,
+    "ph": 1020,
+    "chips": [
+     [
+      "kalkulator",
+      "Cena"
+     ],
+     [
+      "kalendarz",
+      "Termin"
+     ],
+     [
+      "mapa",
+      "Dojazd"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pon",
+  "slides": [
+   {
+    "type": "versus",
+    "eyebrow": "Przed i po · przykład",
+    "h": "Galeria<br><g>czy dowód?</g>",
+    "size": 84,
+    "colstop": 380,
+    "sides": [
+     {
+      "label": "Przed",
+      "kind": "r",
+      "image": "mk_przed_c.png",
+      "result": "24 kafelki. I co?",
+      "rsize": 36,
+      "note": "Bez opisu, bez miejsca, bez efektu."
+     },
+     {
+      "label": "Po",
+      "kind": "b",
+      "image": "mk_po_c.png",
+      "result": "Widać, co dostanę.",
+      "rsize": 36,
+      "note": "Problem, zakres, miejsce, przycisk."
+     }
+    ]
+   },
+   {
+    "type": "list",
+    "eyebrow": "Każda realizacja",
+    "h": "Opis<br><g>w 4 linijkach</g>",
+    "size": 100,
+    "icon": "aparat",
+    "items": [
+     [
+      "ostrzezenie",
+      "Problem: co było nie tak"
+     ],
+     [
+      "mlotek",
+      "Co zrobiłeś, prostymi słowami"
+     ],
+     [
+      "pinezka",
+      "Gdzie i ile to trwało"
+     ],
+     [
+      "kursor",
+      "Przycisk: chcę podobne"
+     ]
+    ]
+   },
+   {
+    "type": "phone",
+    "eyebrow": "Po · zbliżenie",
+    "h": "Klient<br>widzi<br><g>siebie</g>",
+    "size": 88,
+    "sub": "„Woda stała przy bramie garażu.” Ktoś z tym samym problemem czyta to i myśli: to o mnie.",
+    "shot": "mk_po.png"
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Masz galerię bez opisów?",
+    "h": "Opiszę<br><g>jedną realizację</g>",
+    "size": 92,
+    "body": "Wyślij link do galerii albo 3 zdjęcia z jednej pracy. Napiszę opis, który możesz od razu wkleić na stronę.",
+    "btn": "Napisz „GALERIA” w DM",
+    "icon": "puchar",
+    "iconcss": "right:40px;top:90px;width:380px;transform:rotate(8deg)",
+    "top": 420
+   }
+  ]
+ },
+ {
+  "id": "wt",
+  "slides": [
+   {
+    "type": "kulisy",
+    "h": "Opieka<br>nad stroną.<br><g>Za co płacisz?</g>",
+    "size": 92,
+    "sub": "Co robię, kiedy strona już stoi.",
+    "portrait": "p_notes.png",
+    "lines": [
+     "aktualizacje WordPressa",
+     "kopie zapasowe poza serwerem",
+     "drobne zmiany treści",
+     "test strony po zmianach"
+    ],
+    "termtop": 640,
+    "termw": 560,
+    "ptop": 520,
+    "ph": 800
+   },
+   {
+    "type": "story",
+    "label": "WordPress",
+    "step": "02",
+    "h": "Nie stoi<br><g>w miejscu</g>",
+    "size": 100,
+    "body": "WordPress i wtyczki regularnie dostają aktualizacje, często z poprawkami bezpieczeństwa. Strona, której nikt nie aktualizuje, z czasem staje się łatwym celem.",
+    "chips": [
+     [
+      "zebatka",
+      "Aktualizacja po kopii zapasowej"
+     ],
+     [
+      "klodka",
+      "Poprawki bezpieczeństwa"
+     ],
+     [
+      "tarcza-ok",
+      "Test po każdej zmianie"
+     ]
+    ],
+    "icon": "klodka"
+   },
+   {
+    "type": "story",
+    "label": "Strona statyczna",
+    "step": "03",
+    "h": "Potrzebuje<br><g>mniej</g>",
+    "size": 100,
+    "body": "Bez WordPressa nie ma wtyczek do aktualizowania. Opieka to wtedy głównie zmiany treści, które wprowadzam za Ciebie.",
+    "chips": [
+     [
+      "notes",
+      "Nowa usługa, nowe zdjęcia"
+     ],
+     [
+      "kalendarz",
+      "Zmiana godzin i terminów"
+     ],
+     [
+      "dymek",
+      "Piszesz, ja wprowadzam"
+     ]
+    ],
+    "icon": "kod"
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Nie wiesz, kto pilnuje Twojej strony?",
+    "h": "Powiem,<br><g>czego potrzebuje</g>",
+    "size": 92,
+    "body": "Wyślij link. Sprawdzę, na czym stoi Twoja strona i co wymaga regularnej opieki. Wycenę robię indywidualnie.",
+    "btn": "Napisz „SERWIS” w DM",
+    "icon": "klucz",
+    "iconcss": "right:40px;top:90px;width:380px;transform:rotate(8deg)",
+    "top": 420
+   }
+  ]
+ }
 ]
