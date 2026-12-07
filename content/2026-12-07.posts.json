@@ -1,7 +1,7 @@
 [
  {
   "id": "sr",
-  "date": "2026-12-09T18:00:00",
+  "date": "2026-12-09T20:00:00",
   "day": "ŚR 9.12",
   "topic": "Poradnik: zapytanie, które stygnie (5 ustawień)",
   "format": "karuzela 7 (poradnik, okładka p_palec_gora, p_telefon w punkcie, o_dymki, o_kalendarz)",
@@ -25,11 +25,12 @@
    "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/3d5d0479-741c-4a52-ac8f-289428a5fd87.png",
    "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/8c3a9f8d-af41-453c-921a-dfd001c37a1e.png",
    "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/78fd2858-45ca-43e6-8fe8-3bfa83d43667.png"
-  ]
+  ],
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7342252&openWithPostUuid=9222305956494527673"
  },
  {
   "id": "czw",
-  "date": "2026-12-10T18:00:00",
+  "date": "2026-12-10T20:00:00",
   "day": "CZW 10.12",
   "topic": "Mit: strona się ładuje, klient poczeka",
   "format": "karuzela 4 (problem, p_stop, predkosciomierz, lista)",
@@ -47,11 +48,12 @@
    "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/3bffbd40-ce83-46a8-b157-b5010317870a.png",
    "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/b3c1e562-5647-4621-866c-54246c5984f7.png",
    "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/41b02913-1860-4bf1-b7ef-66a6a121ad78.png"
-  ]
+  ],
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7342252&openWithPostUuid=-3460220077744700551"
  },
  {
   "id": "pt",
-  "date": "2026-12-11T18:00:00",
+  "date": "2026-12-11T20:00:00",
   "day": "PT 11.12",
   "topic": "Dowód: 4 rzeczy na stronie firmy budowlanej (KADA)",
   "format": "karuzela 6 (realizacja, laptopy z zrzutami kada-a-z.pl, telefon z formularzem, case 37)",
@@ -73,11 +75,12 @@
    "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/759e551a-981b-4a91-9a5d-527b170c7c43.png",
    "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/5bf0440b-cb44-4290-92e2-cfa3c0df07a2.png",
    "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/5368e2c5-6ca5-4ffc-bba7-0d72a365ba8d.png"
-  ]
+  ],
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7342252&openWithPostUuid=2754493071662792911"
  },
  {
   "id": "sob",
-  "date": "2026-12-12T18:00:00",
+  "date": "2026-12-12T20:00:00",
   "day": "SOB 12.12",
   "topic": "Opinia: polecenia to świetny kanał i fatalny plan",
   "format": "post (opinia + uścisk dłoni)",
@@ -89,11 +92,12 @@
   ],
   "media": [
    "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/102a7534-a5cb-47ad-ac00-ef19737eafaa.png"
-  ]
+  ],
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7342252&openWithPostUuid=-90308839033059693"
  },
  {
   "id": "nd",
-  "date": "2026-12-13T18:00:00",
+  "date": "2026-12-13T20:00:00",
   "day": "ND 13.12",
   "topic": "Pytanie: o co klienci pytają najczęściej przez telefon?",
   "format": "post (pytanie, p_kawa)",
@@ -105,11 +109,12 @@
   ],
   "media": [
    "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/de411af7-8130-4c65-8691-0c29b14e01ec.png"
-  ]
+  ],
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7342252&openWithPostUuid=-7309505940907864441"
  },
  {
   "id": "pon",
-  "date": "2026-12-14T18:00:00",
+  "date": "2026-12-14T20:00:00",
   "day": "PON 14.12",
   "topic": "Przed i po: galeria czy dowód (przykład, wymyślona firma Kostka & Ogród)",
   "format": "karuzela 4 (versus + zrzuty mobilne, lista, telefon)",
@@ -127,11 +132,12 @@
    "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/8c968674-7ca6-42cc-b21a-0bbc88ed0b14.png",
    "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/ea5f1fb0-9e17-4854-b27d-e8809949e3bf.png",
    "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/74ad7769-7ee8-49bb-b438-95512dc9c2ee.png"
-  ]
+  ],
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7342252&openWithPostUuid=5836338028644026930"
  },
  {
   "id": "wt",
-  "date": "2026-12-15T18:00:00",
+  "date": "2026-12-15T20:00:00",
   "day": "WT 15.12",
   "topic": "Kulisy: opieka nad stroną, za co płacisz",
   "format": "karuzela 4 (kulisy, p_notes, kłódka, kod, klucz)",
@@ -149,6 +155,7 @@
    "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/0a557001-c1da-486f-8af2-ceb4c3a3e395.png",
    "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/ef678b89-8f1e-46cf-a20d-0bca516a41ce.png",
    "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/39c379e9-51b2-4a1e-baf6-4182c5dc70d0.png"
-  ]
+  ],
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7342252&openWithPostUuid=-4889856131500979370"
  }
 ]

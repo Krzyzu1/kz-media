@@ -3,8 +3,9 @@
 Rytm: 7 postów w tygodniu. Plan na cały tydzień przychodzi w poniedziałek około 9:00, po akceptacji posty idą do Metricool.
 
 ## Uwagi dla zadania poniedziałkowego
+- GODZINA OD 7.12.2026 (Krzyżu, przy akceptacji tygodnia 2026-12-07): posty z tego tygodnia o 20:00 zamiast 18:00. Czy 20:00 ma obowiązywać na stałe, Krzyżu jeszcze nie potwierdził.
 - RYTM OD 2.12.2026 (Krzyżu): JEDEN post dziennie, KAŻDEGO dnia o 18:00 (także poniedziałek). Nigdy dwa posty jednego dnia; jeśli plan ruszy z opóźnieniem, posty przesuwaj na kolejne dni zamiast je upychać.
-- Tydzień 2026-11-30 zajmuje też pon 7.12 (opinia) i wt 8.12 (pytanie), oba 18:00. Plan na tydzień 2026-12-07 zaczyna się więc od środy 9.12 (5 postów: śr do nd) albo przesuń resztę dalej, żeby było 1 dziennie.
+- Tydzień 2026-12-07 zajmuje śr 9.12 do wt 15.12 (20:00). Plan na tydzień 2026-12-14 zaczyna się od środy 16.12. LIMIT: w grudniu zaplanowane 14 z 20 publikacji, na resztę grudnia zostaje 6 (śr 16.12 do pon 21.12); od 22.12 szkice albo paczka do ręcznej publikacji.
 - CENNIK WSTRZYMANY (Krzyżu, 16.11.2026): ceny są w trakcie zmiany, nie publikujemy żadnych cen na grafikach, w podpisach ani na zrzutach (np. chip „Strony od 3000 zł” na krzyzu.studio trzeba wyciąć). Zamiast cen: „wycena indywidualna po krótkiej rozmowie”. Obowiązuje do odwołania.
 - Tydzień 2026-10-26 (pon 26.10 do nd 1.11) jest JUŻ PRZYGOTOWANY w sesji z 24.10 (content/2026-10-26.*: spec, posts.json z podpisami, png.txt z URL-ami). Nie rób nowych postów: sprawdź w Metricool, czy są zaplanowane. Jeśli nie są, wyślij Krzyżu przypomnienie o akceptacji tego planu.
 - LIMIT METRICOOL (24.11.2026): darmowy plan publikuje maksymalnie 20 postów w miesiącu kalendarzowym (reset 1. dnia miesiąca). Po przekroczeniu posty kończą się błędem „You have reached your Metricool account limit”. Przed planowaniem policz posty opublikowane przez Metricool w danym miesiącu; nadwyżkę zapisuj jako szkic (draft) i przygotuj Krzyżu paczkę do ręcznej publikacji. Tydzień 2026-11-23 publikowany ręcznie.
@@ -49,6 +50,7 @@ Zasada: hook ma zatrzymać kciuk w pierwszej sekundzie, językiem właściciela 
 - [ ] Lokalny biznes w Warszawie: 3 rzeczy, które robią różnicę w Google
 - [x] 5 testów strony w 5 minut (tydz. 2026-11-23)
 - [x] Zamykasz na święta? Google nie wie: 5 rzeczy przed przerwą (tydz. 2026-11-30, sezonowy)
+- [x] Zapytanie przyszło o 21:14, odpisałeś o 11:00: 5 ustawień szybkiej odpowiedzi (tydz. 2026-12-07, follow-up do pytania z 29.11)
 ### Błędy i mity
 - [x] Formularz z 10 polami? Właśnie zgubiłeś klienta (tydz. 2026-10-12)
 - [x] Mit: „AI w Google zastąpi moją stronę” (tryb AI w Google) (tydz. 2026-10-19)
@@ -58,12 +60,13 @@ Zasada: hook ma zatrzymać kciuk w pierwszej sekundzie, językiem właściciela 
 - [x] Strona za 500 zł. Co dokładnie kupujesz? (tydz. 2026-11-02)
 - [x] Masz stronę z 2015 roku? 4 znaki, że czas na nową (tydz. 2026-11-23, przed i po, wymyślona stolarnia)
 - [x] Hosting za grosze: różnica, której nie widać od razu (tydz. 2026-11-30, mit „biorę najtańszy”)
-- [ ] Wolna strona: każda sekunda czekania to klient, który wraca do Google
+- [x] Wolna strona: każda sekunda czekania to klient, który wraca do Google (tydz. 2026-12-07, mit „klient poczeka”)
 ### Przed i po / audyt
 - [x] Nagłówek, który w 3 sekundy mówi, co robisz (tydz. 2026-10-12)
 - [x] Post-audyt: wrzuć link w komentarzu, powiem, co poprawić (tydz. 2026-10-19)
 - [x] Ta sama strona na telefonie: przed i po (tydz. 2026-11-09)
 - [x] „Kompleksowe usługi” kontra konkretna karta usługi (tydz. 2026-11-30, wymyślony elektryk Iskra)
+- [x] Galeria czy dowód: realizacje z opisem (tydz. 2026-12-07, wymyślona firma Kostka & Ogród)
 ### Kulisy i AI
 - [x] Jak AI zmienia robienie stron (i czego nie zastąpi) (tydz. 2026-10-12)
 - [x] Mój stack: narzędzia, na których robię strony (tydz. 2026-11-02)
@@ -78,9 +81,9 @@ Zasada: hook ma zatrzymać kciuk w pierwszej sekundzie, językiem właściciela 
 - [x] Case KADA: domy pod klucz, co zrobiłem i dlaczego (tydz. 2026-10-12)
 - [x] Realizacja KADA: co jest w stronie firmowej + ceny „od” (tydz. 2026-11-09)
 - [x] Realizacje obok siebie: Murii, KADA, krzyzu.studio, bez cennika (tydz. 2026-11-16)
-- [ ] Strona dla dewelopera: co musi mieć
+- [x] Strona dla dewelopera: co musi mieć (tydz. 2026-12-07, 4 rzeczy na stronie firmy budowlanej, KADA)
 - [ ] Strona dla architekta: portfolio, które sprzedaje
-- [ ] Opieka nad stroną: za co płacisz co miesiąc
+- [x] Opieka nad stroną: za co płacisz co miesiąc (tydz. 2026-12-07, kulisy)
 - [x] Statyczna czy WordPress: co wybrać (tydz. 2026-11-16, kulisy)
 - [x] Realizacje: telefon to nie mały laptop (KADA, Murii, krzyzu.studio na telefonie) (tydz. 2026-11-23)
 - [x] Jedna osoba, trzy różne marki (Murii, KADA, krzyzu.studio, bez cen) (tydz. 2026-11-30)
@@ -100,6 +103,7 @@ Zgoda KADA na liczby i kreacje: TAK (24.10). Nie pokazujemy spraw wewnętrznych 
 - [x] „-30%” mówi klientowi, że wcześniej było za drogo (Black Friday) (tydz. 2026-11-23)
 - [x] Najdroższa strona to ta, która nie dzwoni (tydz. 2026-10-12)
 - [x] Klient nie wybiera najlepszego. Wybiera tego, kogo zrozumiał (tydz. 2026-11-30)
+- [x] Polecenia to świetny kanał. I fatalny plan (tydz. 2026-12-07)
 ### Pytania
 - [x] Co Cię najbardziej wkurza na stronach firm? (tydz. 2026-10-19)
 - [x] Strona czy Instagram: co daje Ci więcej klientów? (tydz. 2026-10-12)
@@ -108,6 +112,7 @@ Zgoda KADA na liczby i kreacje: TAK (24.10). Nie pokazujemy spraw wewnętrznych 
 - [x] Ile czekasz, zanim odpiszesz na zapytanie? (tydz. 2026-11-23)
 - [x] Gdybyś miał jutro nową stronę, co byś na niej zmienił? (tydz. 2026-11-02)
 - [x] Grudzień to u Ciebie szczyt czy cisza? (tydz. 2026-11-30)
+- [x] O co klienci pytają Cię najczęściej przez telefon? (tydz. 2026-12-07)
 
 ## Opublikowane
 | Data | Temat | Format |
@@ -168,3 +173,10 @@ Zgoda KADA na liczby i kreacje: TAK (24.10). Nie pokazujemy spraw wewnętrznych 
 | 2026-12-06 18:00 | Kulisy: strona gotowa, i co dalej? | karuzela 4 (kulisy, p_pisze) |
 | 2026-12-07 18:00 | Opinia: klient wybiera tego, kogo zrozumiał | post (opinia + żarówka) |
 | 2026-12-08 18:00 | Pytanie: grudzień to szczyt czy cisza? | post (pytanie, p_mysli) |
+| 2026-12-09 20:00 | Poradnik: zapytanie przyszło o 21:14, 5 ustawień | karuzela 7 (poradnik, okładka p_palec_gora) |
+| 2026-12-10 20:00 | Mit: strona się ładuje? klient poczeka | karuzela 4 (problem, p_stop) |
+| 2026-12-11 20:00 | Dowód: 4 rzeczy na stronie firmy budowlanej (KADA) | karuzela 6 (realizacja, laptopy + telefon, case 37) |
+| 2026-12-12 20:00 | Opinia: polecenia to świetny kanał i fatalny plan | post (opinia + uścisk) |
+| 2026-12-13 20:00 | Pytanie: o co klienci pytają przez telefon? | post (pytanie, p_kawa) |
+| 2026-12-14 20:00 | Przed i po: galeria czy dowód (przykład, wymyślona firma Kostka & Ogród) | karuzela 4 (versus + zrzuty mobilne) |
+| 2026-12-15 20:00 | Kulisy: opieka nad stroną, za co płacisz | karuzela 4 (kulisy, p_notes) |
