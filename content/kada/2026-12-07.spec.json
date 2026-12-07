@@ -1,0 +1,215 @@
+[
+ {
+  "id": "k1208",
+  "slides": [
+   {
+    "type": "cover",
+    "obj": "ikony/termometr.png",
+    "objcss": "left:420px;top:130px;width:250px;transform:rotate(-8deg)",
+    "tag": "KUPUJESZ DOM?",
+    "eyebrow": "Oglądanie domu · poradnik",
+    "h": "Zimą dom<br><g>nie ma gdzie się schować</g>",
+    "size": 108,
+    "sub": "7 rzeczy, które najlepiej sprawdzić teraz, kiedy na zewnątrz jest zimno.",
+    "foot": "Zapisz przed oglądaniem"
+   },
+   {
+    "type": "features",
+    "eyebrow": "W środku",
+    "h": "Dotknij,<br><g>zanim zapytasz</g>",
+    "items": [
+     [
+      "termometr",
+      "Temperatura w pokojach",
+      "czy wszędzie jest podobnie ciepło, także przy oknach"
+     ],
+     [
+      "okno",
+      "Szyby i narożniki okien",
+      "rosa albo szron od środka to powód, żeby dopytać"
+     ],
+     [
+      "podlogowka",
+      "Podłoga",
+      "przy podłogówce ciepła w całym pokoju, nie tylko pasami"
+     ],
+     [
+      "lupa",
+      "Narożniki i sufity",
+      "ciemne plamy przy ścianach zewnętrznych mogą oznaczać wilgoć"
+     ]
+    ],
+    "foot": "KADA House · kada-bud.pl"
+   },
+   {
+    "type": "steps",
+    "start": 5,
+    "eyebrow": "Na zewnątrz",
+    "h": "Spójrz<br><g>na dach i drogę</g>",
+    "obj": "ikony/kompas.png",
+    "objcss": "right:90px;top:280px;width:240px;transform:rotate(8deg)",
+    "items": [
+     [
+      "Śnieg na dachu",
+      "jeśli topnieje płatami albo dużo szybciej niż u sąsiadów, zapytaj o ocieplenie"
+     ],
+     [
+      "Woda z roztopów",
+      "dokąd spływa i czy nie stoi przy ścianach domu"
+     ],
+     [
+      "Dojazd",
+      "czy droga do domu jest zimą przejezdna i kto ją odśnieża"
+     ]
+    ],
+    "sub": "Latem tego nie zobaczysz. Zimą widać to w kwadrans.",
+    "subw": 860,
+    "foot": "KADA House · kada-bud.pl",
+    "top": 300
+   },
+   {
+    "type": "list",
+    "eyebrow": "Osiedle Jachranka",
+    "h": "Co zastaniesz<br><g>u nas</g>",
+    "items": [
+     [
+      "Ogrzewanie",
+      "pompa ciepła + podłogówka"
+     ],
+     [
+      "Internet",
+      "światłowód w każdym pokoju"
+     ],
+     [
+      "Wokół domu",
+      "kostka i ogrodzenie w cenie"
+     ],
+     [
+      "Do Zalewu Zegrzyńskiego",
+      "7 minut"
+     ]
+    ],
+    "sub": "Zapytaj nas o każdy punkt z tej listy. Odpowiemy na miejscu.",
+    "subw": 860,
+    "foot": "KADA House · kada-bud.pl",
+    "top": 330
+   },
+   {
+    "type": "cta",
+    "top": 625,
+    "eyebrow": "Spotkanie w Jachrance",
+    "h": "Sprawdź to <g>na miejscu</g>",
+    "size": 88,
+    "sub": "Umów się z nami, weź tę listę i zadaj każde pytanie przy domu, a nie przez telefon.",
+    "subw": 912,
+    "btn": "Zadzwoń: 798 840 959",
+    "contact": "Osiedle Jachranka · gm. Serock · Ceny jawne na kada-bud.pl",
+    "nosave": true,
+    "obj": "o_blizniak.png",
+    "objcss": "left:90px;top:170px;width:900px"
+   }
+  ]
+ },
+ {
+  "id": "k1211",
+  "slides": [
+   {
+    "type": "photo",
+    "img": "foto/dosin.jpg",
+    "pos": "center",
+    "tag": "A → Z",
+    "eyebrow": "Budowa na Twojej działce",
+    "h": "Masz działkę.<br><g>Co dalej?</g>",
+    "size": 128,
+    "sub": "4 sprawy, które warto mieć ogarnięte przed pierwszą rozmową o budowie.",
+    "foot": "KADA A→Z · Dosin"
+   },
+   {
+    "type": "steps",
+    "eyebrow": "Najpierw działka",
+    "h": "Co wolno<br><g>tu postawić?</g>",
+    "obj": "ikony/pinezka.png",
+    "objcss": "right:80px;top:270px;width:230px;transform:rotate(-6deg)",
+    "items": [
+     [
+      "Numer działki i księga wieczysta",
+      "potwierdzają, gdzie dokładnie leży działka i do kogo należy"
+     ],
+     [
+      "Plan miejscowy albo warunki zabudowy",
+      "mówią, jaki dom wolno postawić: wysokość, dach, powierzchnię zabudowy"
+     ]
+    ],
+    "sub": "Od tych dwóch rzeczy zależy, czy Twój wymarzony dom w ogóle zmieści się na tej działce.",
+    "subw": 620,
+    "foot": "KADA A→Z · kada-a-z.pl",
+    "top": 320,
+    "size": 112
+   },
+   {
+    "type": "steps",
+    "start": 3,
+    "eyebrow": "Potem technika",
+    "h": "Na czym<br><g>rysuje projektant</g>",
+    "obj": "ikony/projekt.png",
+    "objcss": "right:80px;top:270px;width:230px;transform:rotate(6deg)",
+    "items": [
+     [
+      "Mapa do celów projektowych",
+      "przygotowuje ją geodeta, na niej powstaje projekt zagospodarowania"
+     ],
+     [
+      "Media przy działce",
+      "prąd, woda, kanalizacja albo szambo, dojazd do drogi"
+     ]
+    ],
+    "sub": "Brak przyłącza nie przekreśla działki. Zmienia za to kolejność prac i budżet.",
+    "subw": 620,
+    "foot": "KADA A→Z · kada-a-z.pl",
+    "top": 320,
+    "size": 112
+   },
+   {
+    "type": "compare",
+    "eyebrow": "Pomysł na dom",
+    "h": "Gotowy<br><g>czy własny?</g>",
+    "cols": [
+     {
+      "icon": "umowa",
+      "title": "Projekt gotowy",
+      "items": [
+       "Szybszy start",
+       "Adaptacja do działki przez architekta",
+       "Łatwiej porównać koszty"
+      ]
+     },
+     {
+      "icon": "fotel",
+      "title": "Projekt indywidualny",
+      "items": [
+       "Dom pod działkę i Twój sposób życia",
+       "Więcej decyzji po Twojej stronie",
+       "Dłuższy etap projektowania"
+      ]
+     }
+    ],
+    "sub": "Oba wybory są dobre, jeśli pasują do działki i budżetu.",
+    "subw": 860,
+    "foot": "KADA A→Z · kada-a-z.pl",
+    "top": 300
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Masz działkę?",
+    "h": "Zbudujemy<br><g>na niej dom</g>",
+    "sub": "Budujemy od A do Z, na Twojej działce. Opowiedz nam, co planujesz, a podpowiemy, od czego zacząć.",
+    "subw": 600,
+    "btn": "Zadzwoń: 798 840 959",
+    "contact": "kada-a-z.pl<br>biuro@kada-bud.pl",
+    "obj": "ikony/dzialka.png",
+    "objcss": "right:80px;bottom:230px;width:330px;transform:rotate(-4deg)",
+    "foot": "KADA A→Z · kada-a-z.pl"
+   }
+  ]
+ }
+]
