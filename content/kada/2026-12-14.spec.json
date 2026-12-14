@@ -1,0 +1,221 @@
+[
+ {
+  "id": "k1215",
+  "slides": [
+   {
+    "type": "photo",
+    "img": "foto/jach_z07_bl.jpg",
+    "pos": "38% center",
+    "tag": "OSIEDLE JACHRANKA",
+    "eyebrow": "Bliźniak · 121 m²",
+    "h": "Jedna ściana wspólna.<br><g>Reszta Twoja.</g>",
+    "size": 118,
+    "sub": "Co w bliźniaku w Jachrance dzielisz z sąsiadem, a co masz tylko dla siebie.",
+    "foot": "Osiedle Jachranka · gm. Serock"
+   },
+   {
+    "type": "compare",
+    "top": 350,
+    "eyebrow": "Bliźniak w praktyce",
+    "h": "Wspólne<br><g>czy Twoje?</g>",
+    "size": 96,
+    "cols": [
+     {
+      "icon": "cegly",
+      "title": "Wspólne",
+      "items": [
+       "Jedna ściana między domami",
+       "Spójna architektura osiedla"
+      ]
+     },
+     {
+      "icon": "klucz",
+      "title": "Tylko Twoje",
+      "items": [
+       "Wejście i podjazd",
+       "Garaż w bryle domu",
+       "Prywatny ogród",
+       "Pompa ciepła i podłogówka"
+      ]
+     }
+    ],
+    "sub": "Z sąsiadem dzielisz ścianę. Codzienność masz swoją.",
+    "subw": 860
+   },
+   {
+    "type": "features",
+    "top": 210,
+    "eyebrow": "Co z tego masz",
+    "h": "Mniej ścian,<br><g>więcej ogrodu</g>",
+    "size": 96,
+    "items": [
+     [
+      "termometr",
+      "Mniej ścian na mrozie",
+      "jedna ściana graniczy z ciepłym domem, nie z zimnym powietrzem"
+     ],
+     [
+      "drzewo",
+      "Prywatny ogród",
+      "działka około 330 m², tylko dla Ciebie"
+     ],
+     [
+      "garaz",
+      "Garaż w bryle domu",
+      "i drugie miejsce na podjeździe"
+     ],
+     [
+      "pompa",
+      "Własna pompa ciepła",
+      "z podłogówką, osobno w każdym domu"
+     ]
+    ]
+   },
+   {
+    "type": "steps",
+    "top": 360,
+    "eyebrow": "Zanim kupisz bliźniak",
+    "h": "Zapytaj<br><g>o trzy rzeczy</g>",
+    "size": 100,
+    "obj": "ikony/lupa.png",
+    "objcss": "right:90px;top:360px;width:230px;transform:rotate(8deg)",
+    "items": [
+     [
+      "Z czego jest ściana między domami",
+      "i jak tłumi dźwięki z drugiej strony"
+     ],
+     [
+      "Gdzie kończy się Twoja działka",
+      "granice ogrodu i podjazdu na mapie"
+     ],
+     [
+      "Co utrzymujecie wspólnie",
+      "na przykład ogrodzenie od strony sąsiada"
+     ]
+    ],
+    "sub": "Zadaj te pytania każdemu deweloperowi. Także nam.",
+    "subw": 860
+   },
+   {
+    "type": "cta",
+    "top": 600,
+    "eyebrow": "Osiedle Jachranka",
+    "h": "Stań przy <g>tej ścianie</g>",
+    "size": 88,
+    "sub": "Umów się z nami na miejscu i zadaj te pytania przy domu, a nie przez telefon.",
+    "subw": 912,
+    "btn": "Zadzwoń: 798 840 959",
+    "contact": "Osiedle Jachranka · gm. Serock · Ceny jawne na kada-bud.pl",
+    "nosave": true,
+    "obj": "o_blizniak.png",
+    "objcss": "left:90px;top:170px;width:900px"
+   }
+  ]
+ },
+ {
+  "id": "k1218",
+  "slides": [
+   {
+    "type": "cover",
+    "obj": "ikony/projekt.png",
+    "objcss": "left:250px;top:150px;width:580px;transform:rotate(-6deg)",
+    "tag": "KUPUJESZ DOM?",
+    "eyebrow": "Czytanie rzutu · poradnik",
+    "h": "Wizualizacja kusi.<br><g>Rzut mówi więcej.</g>",
+    "size": 112,
+    "sub": "6 rzeczy, które sprawdzisz na rzucie domu w 10 minut, zanim pojedziesz go oglądać.",
+    "foot": "Zapisz przed oglądaniem"
+   },
+   {
+    "type": "steps",
+    "top": 310,
+    "eyebrow": "Najpierw światło",
+    "h": "Gdzie<br><g>jest słońce?</g>",
+    "size": 104,
+    "obj": "ikony/slonce.png",
+    "objcss": "right:90px;top:320px;width:240px;transform:rotate(6deg)",
+    "items": [
+     [
+      "Strony świata",
+      "szukaj strzałki północy: od południa chcesz salon i ogród"
+     ],
+     [
+      "Okna w każdym pokoju",
+      "ile ich jest i na którą stronę wychodzą"
+     ],
+     [
+      "Wyjście do ogrodu",
+      "prosto z salonu czy przez korytarz"
+     ]
+    ],
+    "sub": "Światła nie dorobisz po przeprowadzce. Sprawdzisz je na rzucie."
+   },
+   {
+    "type": "steps",
+    "start": 4,
+    "top": 310,
+    "eyebrow": "Potem codzienność",
+    "h": "Przejdź dzień<br><g>palcem po rzucie</g>",
+    "size": 100,
+    "obj": "ikony/miarka.png",
+    "objcss": "right:90px;top:320px;width:240px;transform:rotate(-6deg)",
+    "items": [
+     [
+      "Miejsce na szafy",
+      "gdzie zmieścisz kurtki, buty i odkurzacz"
+     ],
+     [
+      "Łazienka przy sypialniach",
+      "ile kroków dzieli je w nocy"
+     ],
+     [
+      "Droga z zakupami",
+      "od garażu lub podjazdu do kuchni"
+     ]
+    ],
+    "sub": "Wymiary są na rzucie. Dopisz obok swoje meble i nawyki."
+   },
+   {
+    "type": "compare",
+    "top": 340,
+    "eyebrow": "Patrz na oba",
+    "h": "Co pokazuje<br><g>każdy z nich</g>",
+    "size": 96,
+    "cols": [
+     {
+      "icon": "okno",
+      "title": "Wizualizacja",
+      "items": [
+       "Nastrój i światło",
+       "Materiały i kolory",
+       "Dom w najlepszym ujęciu"
+      ]
+     },
+     {
+      "icon": "projekt",
+      "title": "Rzut",
+      "items": [
+       "Wymiary pomieszczeń",
+       "Układ i odległości",
+       "Miejsce na meble"
+      ]
+     }
+    ],
+    "sub": "Wizualizacja pomaga się zakochać. Rzut pomaga dobrze wybrać.",
+    "subw": 860
+   },
+   {
+    "type": "cta",
+    "top": 330,
+    "eyebrow": "Osiedle Jachranka",
+    "h": "Przynieś rzut.<br><g>Odpowiemy.</g>",
+    "sub": "Rzuty domów z Jachranki znajdziesz na kada-bud.pl. Zaznacz na nich pytania i umów się z nami na spotkanie.",
+    "subw": 600,
+    "btn": "Zadzwoń: 798 840 959",
+    "contact": "kada-bud.pl<br>biuro@kada-bud.pl",
+    "obj": "ikony/lupa.png",
+    "objcss": "right:90px;bottom:200px;width:280px;transform:rotate(-6deg)"
+   }
+  ]
+ }
+]
