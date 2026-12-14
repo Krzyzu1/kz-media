@@ -4,9 +4,9 @@
   "slides": [
    {
     "type": "cover",
-    "eyebrow": "Poradnik · Google lokalnie",
+    "eyebrow": "Poradnik",
     "h": "Warszawa<br>ma 18<br>dzielnic.<br><g>Google wie,<br>w których<br>pracujesz?</g>",
-    "size": 92,
+    "size": 86,
     "top": 230,
     "sub": "4 rzeczy, które mówią Google, gdzie pokazywać Twoją firmę.",
     "subw": 420,
@@ -32,7 +32,7 @@
     "h": "Jedna usługa,<br><g>jedna podstrona</g>",
     "size": 88,
     "body": "Kiedy wszystko stoi na jednej stronie, Google nie wie, z czego słyniesz. Osobna podstrona na każdą usługę to osobna szansa w wynikach.",
-    "pill": "/malowanie, /gladzie, /tapetowanie",
+    "pill": "/malowanie, /gladzie",
     "pillIcon": "lista",
     "portrait": "p_kciuk_bok.png",
     "bodyw": 470,
@@ -103,9 +103,18 @@
     "size": 100,
     "body": "Najpierw rozmowa i plan, potem teksty i zdjęcia, potem budowa i poprawki. Kto zaczyna w połowie stycznia, nową stronę ma zwykle dopiero, kiedy sezon już rusza.",
     "chips": [
-     ["dymek", "Rozmowa i plan"],
-     ["aparat", "Teksty i zdjęcia"],
-     ["kod", "Budowa i poprawki"]
+     [
+      "dymek",
+      "Rozmowa i plan"
+     ],
+     [
+      "aparat",
+      "Teksty i zdjęcia"
+     ],
+     [
+      "kod",
+      "Budowa i poprawki"
+     ]
     ],
     "icon": "o_kalendarz",
     "iconcss": "right:50px;bottom:200px;width:300px;transform:rotate(-8deg)"
@@ -117,10 +126,22 @@
     "size": 100,
     "icon": "prezent",
     "items": [
-     ["aparat", "Zdjęcia 5 najlepszych realizacji"],
-     ["dymek", "3 pytania, które klienci zadają najczęściej"],
-     ["lista", "Lista usług, od najważniejszej"],
-     ["mapa", "Miejscowości lub dzielnice, gdzie pracujesz"]
+     [
+      "aparat",
+      "Zdjęcia 5 najlepszych realizacji"
+     ],
+     [
+      "dymek",
+      "3 pytania, które klienci zadają najczęściej"
+     ],
+     [
+      "lista",
+      "Lista usług, od najważniejszej"
+     ],
+     [
+      "mapa",
+      "Miejscowości lub dzielnice, gdzie pracujesz"
+     ]
     ]
    },
    {
@@ -154,9 +175,9 @@
    {
     "type": "device",
     "image": "lap_proj.png",
-    "imgleft": 40,
-    "imgtop": 580,
-    "imgw": 1000,
+    "imgleft": 60,
+    "imgtop": 500,
+    "imgw": 960,
     "eyebrow": "01 · Projekty z adresem",
     "h": "Miejsce i typ<br><g>przy każdym</g>",
     "size": 88,
@@ -165,9 +186,9 @@
    {
     "type": "device",
     "image": "lap_szkic.png",
-    "imgleft": 40,
-    "imgtop": 580,
-    "imgw": 1000,
+    "imgleft": 60,
+    "imgtop": 470,
+    "imgw": 960,
     "eyebrow": "02 · Szkic obok efektu",
     "h": "Pokazuje<br><g>drogę, nie tylko metę</g>",
     "size": 84,
@@ -176,9 +197,9 @@
    {
     "type": "device",
     "image": "lap_clt.png",
-    "imgleft": 40,
-    "imgtop": 580,
-    "imgw": 1000,
+    "imgleft": 60,
+    "imgtop": 500,
+    "imgw": 960,
     "eyebrow": "03 · Odpowiedź na wątpliwość",
     "h": "CLT<br><g>kontra mur</g>",
     "size": 96,
@@ -186,9 +207,9 @@
    },
    {
     "type": "phone",
-    "eyebrow": "04 · Twarz pracowni",
+    "eyebrow": "04 · Twarz",
     "h": "Wiesz,<br><g>z kim<br>rozmawiasz</g>",
-    "size": 88,
+    "size": 76,
     "sub": "Zdjęcie, imię, rola i historia pracowni. Przy projekcie na lata to często ważniejsze niż kolejny render.",
     "shot": "m_studio.png"
    },
@@ -237,9 +258,18 @@
     "ptop": 320,
     "ph": 1020,
     "chips": [
-     ["kursor", "Więcej zapytań"],
-     ["stoper", "Mniej czasu na telefony"],
-     ["laptop", "Strona, której się nie wstydzę"]
+     [
+      "kursor",
+      "Więcej zapytań"
+     ],
+     [
+      "stoper",
+      "Mniej czasu na telefony"
+     ],
+     [
+      "laptop",
+      "Strona, której się nie wstydzę"
+     ]
     ]
    }
   ]
@@ -260,7 +290,7 @@
       "image": "mk_przed_c.png",
       "result": "Zadzwoń i zgaduj.",
       "rsize": 36,
-      "note": "Zero wskazówek, jeden szary przycisk."
+      "note": "Zero wskazówek."
      },
      {
       "label": "Po",
@@ -279,10 +309,22 @@
     "size": 96,
     "icon": "kalkulator",
     "items": [
-     ["lista", "3 rzeczy, które zmieniają cenę"],
-     ["aparat", "Co wysłać, żeby dostać wycenę"],
-     ["stoper", "Kiedy klient dostanie odpowiedź"],
-     ["kursor", "Jeden wyraźny przycisk"]
+     [
+      "lista",
+      "3 rzeczy, które zmieniają cenę"
+     ],
+     [
+      "aparat",
+      "Co wysłać, żeby dostać wycenę"
+     ],
+     [
+      "stoper",
+      "Kiedy klient dostanie odpowiedź"
+     ],
+     [
+      "kursor",
+      "Jeden wyraźny przycisk"
+     ]
     ]
    },
    {
@@ -311,15 +353,15 @@
   "slides": [
    {
     "type": "kulisy",
-    "h": "Ilu klientów<br>znajduje Cię<br><g>przez AI w Google?</g>",
+    "h": "Ile wejść<br>daje Ci<br><g>AI w Google?</g>",
     "size": 84,
     "sub": "Od grudnia Google zaczyna to pokazywać. Tak to sprawdzam.",
     "portrait": "p_pisze.png",
     "lines": [
-      "search console > skuteczność",
-      "kliknięcia z AI Overviews",
-      "kliknięcia z trybu AI",
-      "porównaj ze zwykłymi wynikami"
+     "search console > skuteczność",
+     "kliknięcia z AI Overviews",
+     "kliknięcia z trybu AI",
+     "porównaj ze zwykłymi wynikami"
     ],
     "termtop": 640,
     "termw": 580,
@@ -334,9 +376,18 @@
     "size": 100,
     "body": "Raport skuteczności w Search Console zaczyna osobno pokazywać kliknięcia z podsumowań AI i z trybu AI. Google udostępnia to stopniowo, więc nie każdy widzi to od razu.",
     "chips": [
-     ["chip-ai", "Podsumowania AI (AI Overviews)"],
-     ["rozdzka", "Tryb AI"],
-     ["wykres", "Te dane trafiają też do Google Analytics"]
+     [
+      "chip-ai",
+      "Podsumowania AI (AI Overviews)"
+     ],
+     [
+      "rozdzka",
+      "Tryb AI"
+     ],
+     [
+      "wykres",
+      "Te dane trafiają też do Google Analytics"
+     ]
     ],
     "icon": "o_wzrost",
     "iconcss": "right:40px;bottom:190px;width:300px;transform:rotate(-6deg)"
@@ -349,9 +400,18 @@
     "size": 100,
     "body": "Sama liczba mówi niewiele. Ważne, które podstrony dostają kliknięcia z AI, a które nie. Na tych drugich dopisuję jasne odpowiedzi: co robisz, gdzie i dla kogo.",
     "chips": [
-     ["lupa", "Które podstrony klikają z AI"],
-     ["notes", "Czego brakuje na pozostałych"],
-     ["zebatka", "Poprawki tam, gdzie warto"]
+     [
+      "lupa",
+      "Które podstrony klikają z AI"
+     ],
+     [
+      "notes",
+      "Czego brakuje na pozostałych"
+     ],
+     [
+      "zebatka",
+      "Poprawki tam, gdzie warto"
+     ]
     ],
     "icon": "lupa"
    },
