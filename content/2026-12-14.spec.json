@@ -1,0 +1,371 @@
+[
+ {
+  "id": "sr",
+  "slides": [
+   {
+    "type": "cover",
+    "eyebrow": "Poradnik · Google lokalnie",
+    "h": "Warszawa<br>ma 18<br>dzielnic.<br><g>Google wie,<br>w których<br>pracujesz?</g>",
+    "size": 92,
+    "top": 230,
+    "sub": "4 rzeczy, które mówią Google, gdzie pokazywać Twoją firmę.",
+    "subw": 420,
+    "portrait": "p_lupa.png"
+   },
+   {
+    "type": "point",
+    "eyebrow": "Google lokalnie",
+    "num": "01",
+    "h": "Dzielnice<br><g>czarno na białym</g>",
+    "size": 92,
+    "body": "Napisz na stronie wprost, gdzie jeździsz: Mokotów, Ursynów, Wilanów, Piaseczno. W tekście usługi i w stopce, nie tylko w Twojej głowie.",
+    "pill": "„Obsługujemy Mokotów i Ursynów”",
+    "pillIcon": "pinezka",
+    "icon": "mapa",
+    "iconcss": "right:40px;top:150px;width:360px;transform:rotate(6deg)",
+    "bodyw": 620
+   },
+   {
+    "type": "point",
+    "eyebrow": "Google lokalnie",
+    "num": "02",
+    "h": "Jedna usługa,<br><g>jedna podstrona</g>",
+    "size": 88,
+    "body": "Kiedy wszystko stoi na jednej stronie, Google nie wie, z czego słyniesz. Osobna podstrona na każdą usługę to osobna szansa w wynikach.",
+    "pill": "/malowanie, /gladzie, /tapetowanie",
+    "pillIcon": "lista",
+    "portrait": "p_kciuk_bok.png",
+    "bodyw": 470,
+    "pleft": 560,
+    "ptop": 420,
+    "ph": 930
+   },
+   {
+    "type": "point",
+    "eyebrow": "Google lokalnie",
+    "num": "03",
+    "h": "Te same dane<br><g>wszędzie</g>",
+    "size": 96,
+    "body": "Nazwa, adres i telefon identyczne na stronie, w Profilu Firmy w Google i w katalogach. Stary numer w jednym miejscu to sygnał, że coś się nie zgadza.",
+    "pill": "Nazwa · adres · telefon",
+    "pillIcon": "telefon",
+    "icon": "o_seo",
+    "iconcss": "right:20px;top:140px;width:400px;transform:rotate(4deg)",
+    "bodyw": 640
+   },
+   {
+    "type": "point",
+    "eyebrow": "Google lokalnie",
+    "num": "04",
+    "h": "Opinie<br><g>z konkretem</g>",
+    "size": 100,
+    "body": "Poproś klienta, żeby napisał, co zrobiłeś i gdzie. „Malowanie mieszkania na Ursynowie” mówi więcej niż „polecam”. I klientowi, i Google.",
+    "pill": "Co, gdzie, jak poszło",
+    "pillIcon": "gwiazda",
+    "icon": "o_opinie",
+    "iconcss": "right:30px;top:140px;width:380px;transform:rotate(8deg)",
+    "bodyw": 640
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Nie wiesz, jak widzi Cię Google?",
+    "h": "Sprawdzę<br><g>Twoją okolicę</g>",
+    "size": 92,
+    "body": "Wyślij link i napisz, w jakich dzielnicach pracujesz. Odpiszę, czego brakuje na stronie, żeby Google pokazywał Cię właśnie tam.",
+    "btn": "Napisz „DZIELNICA” w DM",
+    "icon": "pinezka",
+    "iconcss": "right:60px;top:60px;width:320px;transform:rotate(8deg)",
+    "top": 420
+   }
+  ]
+ },
+ {
+  "id": "czw",
+  "slides": [
+   {
+    "type": "problem",
+    "label": "Mit",
+    "h": "„Stroną<br>zajmę się<br><g>po Nowym<br>Roku.”</g>",
+    "size": 92,
+    "top": 290,
+    "sub": "Brzmi rozsądnie. Tylko że strona nie powstaje w jeden wieczór.",
+    "subw": 420,
+    "portrait": "p_wzruszenie.png",
+    "pleft": 480,
+    "ptop": 500,
+    "ph": 840
+   },
+   {
+    "type": "story",
+    "label": "Jak to wygląda",
+    "step": "02",
+    "h": "Styczeń<br><g>to dopiero start</g>",
+    "size": 100,
+    "body": "Najpierw rozmowa i plan, potem teksty i zdjęcia, potem budowa i poprawki. Kto zaczyna w połowie stycznia, nową stronę ma zwykle dopiero, kiedy sezon już rusza.",
+    "chips": [
+     ["dymek", "Rozmowa i plan"],
+     ["aparat", "Teksty i zdjęcia"],
+     ["kod", "Budowa i poprawki"]
+    ],
+    "icon": "o_kalendarz",
+    "iconcss": "right:50px;bottom:200px;width:300px;transform:rotate(-8deg)"
+   },
+   {
+    "type": "list",
+    "eyebrow": "Zrób w grudniu, za darmo",
+    "h": "Przygotuj<br><g>materiały</g>",
+    "size": 100,
+    "icon": "prezent",
+    "items": [
+     ["aparat", "Zdjęcia 5 najlepszych realizacji"],
+     ["dymek", "3 pytania, które klienci zadają najczęściej"],
+     ["lista", "Lista usług, od najważniejszej"],
+     ["mapa", "Miejscowości lub dzielnice, gdzie pracujesz"]
+    ]
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Chcesz wejść w sezon z nową stroną?",
+    "h": "Pogadajmy<br><g>przed świętami</g>",
+    "size": 92,
+    "body": "Krótka rozmowa teraz, plan i wycena indywidualna od razu po niej. W styczniu zaczynamy od konkretów, a nie od szukania zdjęć.",
+    "btn": "Napisz „STYCZEŃ” w DM",
+    "icon": "o_kalendarz",
+    "iconcss": "right:30px;top:60px;width:360px;transform:rotate(8deg)",
+    "top": 420
+   }
+  ]
+ },
+ {
+  "id": "pt",
+  "slides": [
+   {
+    "type": "realizacja",
+    "label": "Realizacja",
+    "image": "lap_home.png",
+    "imgleft": 60,
+    "imgtop": 150,
+    "imgw": 960,
+    "eyebrow": "Murii · architektura",
+    "h": "Portfolio,<br>które <g>sprzedaje</g>",
+    "size": 96,
+    "sub": "4 rzeczy na stronie pracowni architektonicznej, na przykładzie Murii."
+   },
+   {
+    "type": "device",
+    "image": "lap_proj.png",
+    "imgleft": 40,
+    "imgtop": 580,
+    "imgw": 1000,
+    "eyebrow": "01 · Projekty z adresem",
+    "h": "Miejsce i typ<br><g>przy każdym</g>",
+    "size": 88,
+    "sub": "Konstancin, dom jednorodzinny. Mokotowska, apartament. Klient od razu widzi, czy pracownia robiła coś podobnego do jego wnętrza."
+   },
+   {
+    "type": "device",
+    "image": "lap_szkic.png",
+    "imgleft": 40,
+    "imgtop": 580,
+    "imgw": 1000,
+    "eyebrow": "02 · Szkic obok efektu",
+    "h": "Pokazuje<br><g>drogę, nie tylko metę</g>",
+    "size": 84,
+    "sub": "Klient kupuje proces, którego jeszcze nie zna. Szkic obok gotowego wnętrza mówi: tu nic nie jest przypadkiem."
+   },
+   {
+    "type": "device",
+    "image": "lap_clt.png",
+    "imgleft": 40,
+    "imgtop": 580,
+    "imgw": 1000,
+    "eyebrow": "03 · Odpowiedź na wątpliwość",
+    "h": "CLT<br><g>kontra mur</g>",
+    "size": 96,
+    "sub": "Dom z drewna CLT budzi pytania. Porównanie z tradycyjną budową i FAQ (np. o ogień) odpowiadają, zanim ktoś zapyta."
+   },
+   {
+    "type": "phone",
+    "eyebrow": "04 · Twarz pracowni",
+    "h": "Wiesz,<br><g>z kim<br>rozmawiasz</g>",
+    "size": 88,
+    "sub": "Zdjęcie, imię, rola i historia pracowni. Przy projekcie na lata to często ważniejsze niż kolejny render.",
+    "shot": "m_studio.png"
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Projektujesz wnętrza albo domy?",
+    "h": "Sprawdzę<br><g>Twoje portfolio</g>",
+    "size": 92,
+    "body": "Wyślij link. Odpiszę, których z tych 4 rzeczy brakuje i od której zacząłbym u Ciebie. Wycenę robię indywidualnie, po krótkiej rozmowie.",
+    "btn": "Napisz „PORTFOLIO” w DM",
+    "icon": "paleta",
+    "iconcss": "right:50px;top:60px;width:330px;transform:rotate(-6deg)",
+    "top": 420
+   }
+  ]
+ },
+ {
+  "id": "sob",
+  "slides": [
+   {
+    "type": "opinia",
+    "eyebrow": "Opinia",
+    "h": "Nie<br>porównują Cię<br>z konkurencją.<br><g>Porównują<br>z aplikacjami.</g>",
+    "size": 104,
+    "top": 240,
+    "sub": "Klient rano zamawia jedzenie w trzy kliknięcia, a wieczorem trafia na Twój formularz z dziesięcioma polami. Poprzeczkę stawia mu telefon, nie firma z naprzeciwka.",
+    "subw": 860,
+    "icon": "telefon",
+    "iconcss": "right:50px;top:70px;width:260px;transform:rotate(10deg)"
+   }
+  ]
+ },
+ {
+  "id": "nd",
+  "slides": [
+   {
+    "type": "single",
+    "eyebrow": "Pytanie",
+    "h": "Co w 2027<br><g>ma działać<br>inaczej<br>w Twojej<br>firmie?</g>",
+    "size": 84,
+    "top": 150,
+    "sub": "Jedna rzecz. Ta, która w tym roku kosztowała Cię najwięcej nerwów.",
+    "subw": 430,
+    "portrait": "p_smiech.png",
+    "pleft": 500,
+    "ptop": 320,
+    "ph": 1020,
+    "chips": [
+     ["kursor", "Więcej zapytań"],
+     ["stoper", "Mniej czasu na telefony"],
+     ["laptop", "Strona, której się nie wstydzę"]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pon",
+  "slides": [
+   {
+    "type": "versus",
+    "eyebrow": "Przed i po · przykład",
+    "h": "„Cena<br><g>do ustalenia”?</g>",
+    "size": 84,
+    "colstop": 380,
+    "sides": [
+     {
+      "label": "Przed",
+      "kind": "r",
+      "image": "mk_przed_c.png",
+      "result": "Zadzwoń i zgaduj.",
+      "rsize": 36,
+      "note": "Zero wskazówek, jeden szary przycisk."
+     },
+     {
+      "label": "Po",
+      "kind": "b",
+      "image": "mk_po_c.png",
+      "result": "Wiem, od czego zależy.",
+      "rsize": 36,
+      "note": "3 czynniki i wycena bez wizyty."
+     }
+    ]
+   },
+   {
+    "type": "list",
+    "eyebrow": "Zamiast „do ustalenia”",
+    "h": "Napisz,<br><g>od czego zależy</g>",
+    "size": 96,
+    "icon": "kalkulator",
+    "items": [
+     ["lista", "3 rzeczy, które zmieniają cenę"],
+     ["aparat", "Co wysłać, żeby dostać wycenę"],
+     ["stoper", "Kiedy klient dostanie odpowiedź"],
+     ["kursor", "Jeden wyraźny przycisk"]
+    ]
+   },
+   {
+    "type": "phone",
+    "eyebrow": "Po · zbliżenie",
+    "h": "Klient<br>robi<br><g>pierwszy krok</g>",
+    "size": 88,
+    "sub": "Zamiast telefonu z pytaniem „ile to kosztuje” dostajesz zdjęcia i metraż. Rozmowa zaczyna się od konkretu.",
+    "shot": "mk_po.png"
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Masz na stronie „cena do ustalenia”?",
+    "h": "Przepiszę<br><g>Twój cennik</g>",
+    "size": 92,
+    "body": "Wyślij link do strony. Zaproponuję, jak opisać cenę bez podawania kwot, żeby klient wiedział, czego się spodziewać.",
+    "btn": "Napisz „CENNIK” w DM",
+    "icon": "metka",
+    "iconcss": "right:40px;top:80px;width:360px;transform:rotate(8deg)",
+    "top": 420
+   }
+  ]
+ },
+ {
+  "id": "wt",
+  "slides": [
+   {
+    "type": "kulisy",
+    "h": "Ilu klientów<br>znajduje Cię<br><g>przez AI w Google?</g>",
+    "size": 84,
+    "sub": "Od grudnia Google zaczyna to pokazywać. Tak to sprawdzam.",
+    "portrait": "p_pisze.png",
+    "lines": [
+      "search console > skuteczność",
+      "kliknięcia z AI Overviews",
+      "kliknięcia z trybu AI",
+      "porównaj ze zwykłymi wynikami"
+    ],
+    "termtop": 640,
+    "termw": 580,
+    "ptop": 520,
+    "ph": 800
+   },
+   {
+    "type": "story",
+    "label": "Co nowego",
+    "step": "02",
+    "h": "AI w Google<br><g>z liczbami</g>",
+    "size": 100,
+    "body": "Raport skuteczności w Search Console zaczyna osobno pokazywać kliknięcia z podsumowań AI i z trybu AI. Google udostępnia to stopniowo, więc nie każdy widzi to od razu.",
+    "chips": [
+     ["chip-ai", "Podsumowania AI (AI Overviews)"],
+     ["rozdzka", "Tryb AI"],
+     ["wykres", "Te dane trafiają też do Google Analytics"]
+    ],
+    "icon": "o_wzrost",
+    "iconcss": "right:40px;bottom:190px;width:300px;transform:rotate(-6deg)"
+   },
+   {
+    "type": "story",
+    "label": "Co z tym robię",
+    "step": "03",
+    "h": "Patrzę,<br><g>które strony</g>",
+    "size": 100,
+    "body": "Sama liczba mówi niewiele. Ważne, które podstrony dostają kliknięcia z AI, a które nie. Na tych drugich dopisuję jasne odpowiedzi: co robisz, gdzie i dla kogo.",
+    "chips": [
+     ["lupa", "Które podstrony klikają z AI"],
+     ["notes", "Czego brakuje na pozostałych"],
+     ["zebatka", "Poprawki tam, gdzie warto"]
+    ],
+    "icon": "lupa"
+   },
+   {
+    "type": "cta",
+    "eyebrow": "Nie masz Search Console?",
+    "h": "Podepnę<br><g>i powiem, co widać</g>",
+    "size": 88,
+    "body": "Bez Search Console nie widzisz, jak Google pokazuje Twoją stronę. Napisz, sprawdzę, czy masz ją podpiętą i co da się z niej wyczytać.",
+    "btn": "Napisz „GOOGLE” w DM",
+    "icon": "o_seo",
+    "iconcss": "right:20px;top:60px;width:380px;transform:rotate(6deg)",
+    "top": 420
+   }
+  ]
+ }
+]
