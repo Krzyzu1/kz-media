@@ -1,40 +1,297 @@
 [
- {"id": "r1", "slides": [
-  {"type": "reelcover", "label": "Test · 10 sekund", "h": "Test<br>jednego<br><g>kciuka</g>", "size": 150, "portrait": "p_wskazuje.png", "pleft": 330, "ptop": 840, "ph": 900}
- ]},
- {"id": "czw", "slides": [
-  {"type": "quote", "label": "Opinia", "h": "Strona, której<br>wstydzisz się<br>wysłać klientowi,<br><g>jest tylko<br>kosztem.</g>", "size": 98, "top": 250, "sub": "Płacisz za domenę i hosting, a klientom i tak wysyłasz zdjęcia z telefonu. <m>Dobra strona przekonuje, zanim oddzwonisz.</m>", "subw": 900, "icon": "link", "iconcss": "right:70px;top:150px;width:230px;transform:rotate(12deg)"}
- ]},
- {"id": "k1", "slides": [
-  {"type": "cover", "label": "Checklista · 10 minut", "h": "1 stycznia<br>Twoja strona<br><g>zestarzeje się<br>o rok.</g>", "size": 104, "top": 190, "sub": "5 miejsc, po których klient pozna, że nikt jej nie pilnuje.", "subw": 440, "portrait": "p_rece.png", "pleft": 430, "ptop": 560, "ph": 860},
-  {"type": "point", "label": "Przegląd na nowy rok", "num": "01", "h": "Rok<br>w stopce", "size": 124, "body": "„© 2023” na dole strony mówi klientowi: <m>tu nikt nie zagląda.</m>", "tip": "Ustaw rok, który zmienia się sam", "icon": "kalendarz"},
-  {"type": "point", "label": "Przegląd na nowy rok", "num": "02", "h": "Ostatnia<br>realizacja", "size": 112, "body": "Najnowsza praca sprzed dwóch lat budzi pytanie: <m>czy oni jeszcze działają?</m>", "tip": "Dodaj 2 lub 3 prace z 2026", "icon": "aparat"},
-  {"type": "point", "label": "Przegląd na nowy rok", "num": "03", "h": "Godziny<br>i terminy", "size": 112, "body": "„Zapisy na sezon 2026” w styczniu 2027 to <m>zaproszenie do konkurencji.</m>", "tip": "Sprawdź też przerwę świąteczną", "icon": "klepsydra"},
-  {"type": "point", "label": "Przegląd na nowy rok", "num": "04", "h": "Świeże<br>opinie", "size": 112, "body": "Ostatnia opinia sprzed dwóch lat wygląda tak, <m>jakby klienci przestali przychodzić.</m>", "tip": "Poproś 3 ostatnich klientów", "icon": "gwiazda"},
-  {"type": "point", "label": "Przegląd na nowy rok", "num": "05", "h": "Telefon<br>i formularz", "size": 112, "body": "Kliknij numer i wyślij sobie wiadomość. <m>O zepsutym formularzu dowiesz się ostatni.</m>", "tip": "Test: 2 kliknięcia, 1 minuta", "icon": "telefon"},
-  {"type": "cta", "label": "Zapisz na styczeń", "h": "Zrobię ten<br>przegląd<br><g>za Ciebie</g>", "size": 104, "top": 300, "body": "Wyślij link. Odpiszę, które z tych 5 rzeczy wymagają poprawki.", "btn": "Napisz „PRZEGLĄD” w DM", "send": "Znasz kogoś, kto ma w stopce 2023? Wyślij mu tę karuzelę.", "icon": "lista"}
- ]},
- {"id": "r2", "slides": [
-  {"type": "reelcover", "label": "Meta Ads · liczby", "h": "Klik za<br>16 groszy<br>czy za<br><g>2,55 zł?</g>", "size": 140, "portrait": "p_mysli.png", "pleft": 380, "ptop": 900, "ph": 860}
- ]},
- {"id": "k2", "slides": [
-  {"type": "cover", "label": "Przed i po · przykład", "h": "„Czy jesteście<br>profesjonalni?”<br><g>„Tak.”</g>", "size": 104, "top": 200, "sub": "Takie FAQ nie odpowiada na nic, o co klient naprawdę pyta.", "subw": 560, "icon": "dymek", "iconcss": "right:70px;bottom:200px;width:400px;transform:rotate(8deg)"},
-  {"type": "versus", "label": "Firma wymyślona", "h": "To samo FAQ,<br><g>inne pytania</g>", "size": 80, "colstop": 400, "sides": [
-   {"label": "Przed", "kind": "red", "image": "mk_faq_przed_c.png", "result": "Tak, tak, tak.", "note": "Pytania, których nikt nie zadaje."},
-   {"label": "Po", "kind": "blue", "image": "mk_faq_po_c.png", "result": "<g>Obawy z głowy.</g>", "note": "Pytania, które padają przez telefon."}]},
-  {"type": "list", "label": "Skąd brać pytania", "h": "Spisz to,<br>o co <g>pytają</g>", "size": 100, "icon": "notes", "items": [["telefon", "O co pytają w pierwszej minucie rozmowy"], ["ostrzezenie", "Czego się boją: bałagan, czas, koszt"], ["klepsydra", "Ile to trwa i kiedy możesz zacząć"], ["tarcza", "Co, jeśli coś pójdzie nie tak"]], "note": "Zapisuj je przez tydzień. To jest Twoje FAQ."},
-  {"type": "phone", "label": "Po zmianie", "h": "Odpowiada,<br><g>zanim<br>zadzwonią</g>", "size": 76, "sub": "Każda odpowiedź zdejmuje jedną obawę. Na końcu jeden przycisk.", "shot": "mk_faq_po.png"},
-  {"type": "cta", "label": "Twoja kolej", "h": "Przepiszę<br><g>Twoje FAQ</g>", "size": 108, "top": 330, "body": "Wyślij link i 3 pytania, które słyszysz najczęściej.", "btn": "Napisz „FAQ” w DM", "send": "Masz znajomego z takim FAQ na stronie? Wyślij mu to.", "icon": "dymek"}
- ]},
- {"id": "r3", "slides": [
-  {"type": "reelcover", "label": "Google · grudzień", "h": "Spadłeś<br>w Google?<br><g>Nie ruszaj<br>strony.</g>", "size": 128, "portrait": "p_stop.png", "pleft": 360, "ptop": 900, "ph": 860}
- ]},
- {"id": "k3", "slides": [
-  {"type": "cover", "label": "Mit", "h": "„Robimy<br>wszystko”<br><g>to najsłabsza<br>oferta.</g>", "size": 112, "top": 200, "sub": "Przy 24 usługach w jednej kolumnie klient nie wybiera. Wraca do Google.", "subw": 470, "portrait": "p_facepalm.png", "pleft": 450, "ptop": 600, "ph": 820},
-  {"type": "versus", "label": "Firma wymyślona", "h": "Co widzi klient<br><g>w 3 sekundy</g>", "size": 80, "colstop": 400, "sides": [
-   {"label": "Lista", "kind": "red", "image": "mk_of_przed_c.png", "result": "W czym są dobrzy?", "note": "24 pozycje, każda tak samo ważna."},
-   {"label": "Oferta", "kind": "blue", "image": "mk_of_po_c.png", "result": "<g>To jest dla mnie.</g>", "note": "3 główne usługi, reszta niżej."}]},
-  {"type": "list", "label": "Zrób to dziś", "h": "3 kroki<br>do <g>oferty</g>", "size": 100, "icon": "puchar", "items": [["puchar", "Wybierz 3 usługi, na których zarabiasz najlepiej"], ["dymek", "Do każdej jedno zdanie: dla kogo i co dostaje"], ["kursor", "Pod każdą jeden przycisk do zapytania"], ["lista", "Resztę zbierz niżej w „Robimy też”"]]},
-  {"type": "cta", "label": "Twoja kolej", "h": "Wybiorę<br>Twoje <g>3 główne</g>", "size": 104, "top": 330, "body": "Wyślij link albo listę usług. Odpiszę, które dałbym na górę.", "btn": "Napisz „OFERTA” w DM", "send": "Wyślij to wspólnikowi, zanim dopisze 25. usługę.", "icon": "puchar"}
- ]}
+ {
+  "id": "r1",
+  "slides": [
+   {
+    "type": "reelcover",
+    "label": "Test · 10 sekund",
+    "h": "Test<br>jednego<br><g>kciuka</g>",
+    "size": 150,
+    "portrait": "p_wskazuje.png",
+    "pleft": 300
+   }
+  ]
+ },
+ {
+  "id": "czw",
+  "slides": [
+   {
+    "type": "quote",
+    "label": "Opinia",
+    "h": "Strona, której<br>wstydzisz się<br>wysłać klientowi,<br><g>jest tylko<br>kosztem.</g>",
+    "size": 98,
+    "top": 250,
+    "sub": "Płacisz za domenę i hosting, a klientom i tak wysyłasz zdjęcia z telefonu. <m>Dobra strona przekonuje, zanim oddzwonisz.</m>",
+    "subw": 900,
+    "icon": "link",
+    "iconcss": "right:70px;top:150px;width:230px;transform:rotate(12deg)"
+   }
+  ]
+ },
+ {
+  "id": "k1",
+  "slides": [
+   {
+    "type": "cover",
+    "label": "Checklista · 10 minut",
+    "h": "1 stycznia<br>Twoja strona<br><g>zestarzeje się<br>o rok.</g>",
+    "size": 104,
+    "top": 190,
+    "sub": "5 miejsc, po których klient pozna, że nikt jej nie pilnuje.",
+    "subw": 440,
+    "portrait": "p_rece.png",
+    "pleft": 430,
+    "ptop": 560,
+    "ph": 860
+   },
+   {
+    "type": "point",
+    "label": "Przegląd na nowy rok",
+    "num": "01",
+    "h": "Rok<br>w stopce",
+    "size": 124,
+    "body": "„© 2023” na dole strony mówi klientowi: <m>tu nikt nie zagląda.</m>",
+    "tip": "Ustaw rok, który zmienia się sam",
+    "icon": "kalendarz"
+   },
+   {
+    "type": "point",
+    "label": "Przegląd na nowy rok",
+    "num": "02",
+    "h": "Ostatnia<br>realizacja",
+    "size": 112,
+    "body": "Najnowsza praca sprzed dwóch lat budzi pytanie: <m>czy oni jeszcze działają?</m>",
+    "tip": "Dodaj 2 lub 3 prace z 2026",
+    "icon": "aparat"
+   },
+   {
+    "type": "point",
+    "label": "Przegląd na nowy rok",
+    "num": "03",
+    "h": "Godziny<br>i terminy",
+    "size": 112,
+    "body": "„Zapisy na sezon 2026” w styczniu 2027 to <m>zaproszenie do konkurencji.</m>",
+    "tip": "Sprawdź też przerwę świąteczną",
+    "icon": "klepsydra"
+   },
+   {
+    "type": "point",
+    "label": "Przegląd na nowy rok",
+    "num": "04",
+    "h": "Świeże<br>opinie",
+    "size": 112,
+    "body": "Ostatnia opinia sprzed dwóch lat wygląda tak, <m>jakby klienci przestali przychodzić.</m>",
+    "tip": "Poproś 3 ostatnich klientów",
+    "icon": "gwiazda"
+   },
+   {
+    "type": "point",
+    "label": "Przegląd na nowy rok",
+    "num": "05",
+    "h": "Telefon<br>i formularz",
+    "size": 112,
+    "body": "Kliknij numer i wyślij sobie wiadomość. <m>O zepsutym formularzu dowiesz się ostatni.</m>",
+    "tip": "Test: 2 kliknięcia, 1 minuta",
+    "icon": "telefon"
+   },
+   {
+    "type": "cta",
+    "label": "Zapisz na styczeń",
+    "h": "Zrobię ten<br>przegląd<br><g>za Ciebie</g>",
+    "size": 104,
+    "top": 300,
+    "body": "Wyślij link. Odpiszę, które z tych 5 rzeczy wymagają poprawki.",
+    "btn": "Napisz „PRZEGLĄD” w DM",
+    "send": "Znasz kogoś, kto ma w stopce 2023? Wyślij mu tę karuzelę.",
+    "icon": "lista"
+   }
+  ]
+ },
+ {
+  "id": "r2",
+  "slides": [
+   {
+    "type": "reelcover",
+    "label": "Meta Ads · liczby",
+    "h": "Klik za<br>16 groszy<br>czy za<br><g>2,55 zł?</g>",
+    "size": 140,
+    "portrait": "p_mysli.png",
+    "pleft": 340
+   }
+  ]
+ },
+ {
+  "id": "k2",
+  "slides": [
+   {
+    "type": "cover",
+    "label": "Przed i po · przykład",
+    "h": "„Czy jesteście<br>profesjonalni?”<br><g>„Tak.”</g>",
+    "size": 104,
+    "top": 200,
+    "sub": "Takie FAQ nie odpowiada na nic, o co klient naprawdę pyta.",
+    "subw": 560,
+    "icon": "dymek",
+    "iconcss": "right:70px;bottom:200px;width:400px;transform:rotate(8deg)"
+   },
+   {
+    "type": "versus",
+    "label": "Firma wymyślona",
+    "h": "To samo FAQ,<br><g>inne pytania</g>",
+    "size": 80,
+    "colstop": 400,
+    "sides": [
+     {
+      "label": "Przed",
+      "kind": "red",
+      "image": "mk_faq_przed_c.png",
+      "result": "Tak, tak, tak.",
+      "note": "Pytania, których nikt nie zadaje."
+     },
+     {
+      "label": "Po",
+      "kind": "blue",
+      "image": "mk_faq_po_c.png",
+      "result": "<g>Obawy z głowy.</g>",
+      "note": "Pytania, które padają przez telefon."
+     }
+    ]
+   },
+   {
+    "type": "list",
+    "label": "Skąd brać pytania",
+    "h": "Spisz to,<br>o co <g>pytają</g>",
+    "size": 100,
+    "icon": "notes",
+    "items": [
+     [
+      "telefon",
+      "O co pytają w pierwszej minucie rozmowy"
+     ],
+     [
+      "ostrzezenie",
+      "Czego się boją: bałagan, czas, koszt"
+     ],
+     [
+      "klepsydra",
+      "Ile to trwa i kiedy możesz zacząć"
+     ],
+     [
+      "tarcza",
+      "Co, jeśli coś pójdzie nie tak"
+     ]
+    ],
+    "note": "Zapisuj je przez tydzień. To jest Twoje FAQ."
+   },
+   {
+    "type": "phone",
+    "label": "Po zmianie",
+    "h": "Odpowiada,<br><g>zanim<br>zadzwonią</g>",
+    "size": 76,
+    "sub": "Każda odpowiedź zdejmuje jedną obawę. Na końcu jeden przycisk.",
+    "shot": "mk_faq_po.png"
+   },
+   {
+    "type": "cta",
+    "label": "Twoja kolej",
+    "h": "Przepiszę<br><g>Twoje FAQ</g>",
+    "size": 108,
+    "top": 330,
+    "body": "Wyślij link i 3 pytania, które słyszysz najczęściej.",
+    "btn": "Napisz „FAQ” w DM",
+    "send": "Masz znajomego z takim FAQ na stronie? Wyślij mu to.",
+    "icon": "dymek"
+   }
+  ]
+ },
+ {
+  "id": "r3",
+  "slides": [
+   {
+    "type": "reelcover",
+    "label": "Google · grudzień",
+    "h": "Spadłeś<br>w Google?<br><g>Nie ruszaj<br>strony.</g>",
+    "size": 128,
+    "portrait": "p_stop.png",
+    "pleft": 330
+   }
+  ]
+ },
+ {
+  "id": "k3",
+  "slides": [
+   {
+    "type": "cover",
+    "label": "Mit",
+    "h": "„Robimy<br>wszystko”<br><g>to najsłabsza<br>oferta.</g>",
+    "size": 112,
+    "top": 200,
+    "sub": "Przy 24 usługach w jednej kolumnie klient nie wybiera. Wraca do Google.",
+    "subw": 470,
+    "portrait": "p_facepalm.png",
+    "pleft": 450,
+    "ptop": 600,
+    "ph": 820
+   },
+   {
+    "type": "versus",
+    "label": "Firma wymyślona",
+    "h": "Co widzi klient<br><g>w 3 sekundy</g>",
+    "size": 80,
+    "colstop": 400,
+    "sides": [
+     {
+      "label": "Lista",
+      "kind": "red",
+      "image": "mk_of_przed_c.png",
+      "result": "W czym są dobrzy?",
+      "note": "24 pozycje, każda tak samo ważna."
+     },
+     {
+      "label": "Oferta",
+      "kind": "blue",
+      "image": "mk_of_po_c.png",
+      "result": "<g>To jest dla mnie.</g>",
+      "note": "3 główne usługi, reszta niżej."
+     }
+    ]
+   },
+   {
+    "type": "list",
+    "label": "Zrób to dziś",
+    "h": "3 kroki<br>do <g>oferty</g>",
+    "size": 100,
+    "icon": "puchar",
+    "items": [
+     [
+      "puchar",
+      "Wybierz 3 usługi, na których zarabiasz najlepiej"
+     ],
+     [
+      "dymek",
+      "Do każdej jedno zdanie: dla kogo i co dostaje"
+     ],
+     [
+      "kursor",
+      "Pod każdą jeden przycisk do zapytania"
+     ],
+     [
+      "lista",
+      "Resztę zbierz niżej w „Robimy też”"
+     ]
+    ]
+   },
+   {
+    "type": "cta",
+    "label": "Twoja kolej",
+    "h": "Wybiorę<br>Twoje <g>3 główne</g>",
+    "size": 104,
+    "top": 330,
+    "body": "Wyślij link albo listę usług. Odpiszę, które dałbym na górę.",
+    "btn": "Napisz „OFERTA” w DM",
+    "send": "Wyślij to wspólnikowi, zanim dopisze 25. usługę.",
+    "icon": "puchar"
+   }
+  ]
+ }
 ]

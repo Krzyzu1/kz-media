@@ -40,6 +40,7 @@ p.b{{font-size:38px;line-height:1.38;color:#515668}}
 .dark .logo{{background:transparent;padding:0}}.dark .logo img{{height:44px}}
 .next{{font-family:Sora;font-weight:700;font-size:28px}}
 .next span{{color:#6758E8}}
+.next.pill{{background:#fff;color:#171925;border:2px solid #171925;border-radius:999px;padding:14px 26px;box-shadow:5px 5px 0 #171925}}
 .stk{{filter:drop-shadow(10px 0 0 #fff) drop-shadow(-10px 0 0 #fff) drop-shadow(0 10px 0 #fff) drop-shadow(0 -10px 0 #fff) drop-shadow(6px 8px 0 rgba(23,25,37,.9))}}
 .shot{{border:2px solid #171925;border-radius:22px;overflow:hidden;box-shadow:8px 8px 0 #171925;background:#fff}}
 .shot img{{display:block;width:100%}}
@@ -64,7 +65,7 @@ def head(s, n, N):
 
 def foot(s, n, N):
     if N > 1 and n < N:
-        right = f'<div class=next>{s.get("next", "Dalej")} <span>→</span></div>'
+        right = f'<div class="next {"pill" if s.get("type") == "cover" else ""}">{s.get("next", "Dalej")} <span>→</span></div>'
     else:
         right = '<div class=mono style="color:#777C8E">@krzyzu.studio</div>'
     return f'<div class=foot><div class=logo><img src="logo.png"></div>{right}</div>'
@@ -82,7 +83,7 @@ def slide(s, n, N):
     if ty == 'cover':
         if s.get('portrait'):
             o.append(f'<div style="position:absolute;right:-120px;bottom:-40px;width:760px;height:760px;border-radius:50%;background:{GRAD};opacity:.9"></div>')
-            o.append(f'<img class=stk src="{s["portrait"]}" style="position:absolute;left:{s.get("pleft", 470)}px;top:{s.get("ptop", 500)}px;height:{s.get("ph", 900)}px;-webkit-mask-image:linear-gradient(180deg,#000 86%,transparent 100%)">')
+            o.append(f'<img class=stk src="{s["portrait"]}" style="position:absolute;left:{s.get("pleft", 470)}px;top:{s.get("ptop", 500)}px;height:{s.get("ph", 900)}px">')
         if s.get('icon'):
             o.append(ico(s['icon'], s.get('iconcss', 'right:60px;bottom:210px;width:380px;transform:rotate(8deg)')))
         o.append(head(s, n, N))
@@ -148,7 +149,7 @@ def slide(s, n, N):
         # 1080x1920; srodek 1080x1350 (od 285 do 1635) widac w siatce profilu
         o.append(f'<div style="position:absolute;right:-160px;top:860px;width:820px;height:820px;border-radius:50%;background:{GRAD};opacity:.9"></div>')
         if s.get('portrait'):
-            o.append(f'<img class=stk src="{s["portrait"]}" style="position:absolute;left:{s.get("pleft", 420)}px;top:{s.get("ptop", 800)}px;height:{s.get("ph", 900)}px;-webkit-mask-image:linear-gradient(180deg,#000 86%,transparent 100%)">')
+            o.append(f'<img class=stk src="{s["portrait"]}" style="position:absolute;left:{s.get("pleft", 420)}px;top:{s.get("ptop", 900)}px;height:{s.get("ph", 1020)}px">')
         if s.get('icon'):
             o.append(ico(s['icon'], s.get('iconcss', 'left:72px;top:1250px;width:260px;transform:rotate(-8deg)')))
         o.append(f'<div class=pad style="top:340px"><div class="mono lbl">{s.get("label", "Rolka")}</div>'
