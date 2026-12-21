@@ -190,5 +190,5 @@ Zgoda KADA na liczby i kreacje: TAK (24.10). Nie pokazujemy spraw wewnętrznych 
 | 2026-12-18 18:00 | Dowód: portfolio, które sprzedaje (Murii) | karuzela 6 (realizacja, laptopy + telefon) |
 | 2026-12-19 18:00 | Opinia: porównują Cię z aplikacjami | post (opinia + telefon) |
 | 2026-12-20 18:00 | Pytanie: co w 2027 ma działać inaczej? | post (pytanie, p_smiech) |
-| 2026-12-21 18:00 | Przed i po: „cena do ustalenia” (przykład, wymyślona firma Ściany od nowa) | karuzela 4 (versus + zrzuty mobilne) |
+| 2026-12-21 | „Cena do ustalenia”. Klient czyta: drogo (przykład, wymyślona firma Ściany od nowa) | rolka 27 s (awatar HeyGen, styl v3, publikacja ręczna; karuzela z tego dnia została szkicem w Metricool) |
 | 2026-12-22 18:00 | Kulisy/AI: ile wejść daje AI w Google (szkic, ręczna publikacja) | karuzela 4 (kulisy, p_pisze) |
