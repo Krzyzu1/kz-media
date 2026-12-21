@@ -1,152 +1,124 @@
 [
  {
-  "id": "sr",
-  "date": "2026-12-23T18:00:00",
+  "id": "r1",
   "day": "śr 23.12",
-  "topic": "Poradnik: 1 stycznia Twoja strona zestarzeje się o rok",
-  "format": "karuzela 7 (poradnik, okładka p_rece, p_kciuk w punkcie, o_kalendarz, klepsydra, o_opinie, o_dymki, o_ksztalty)",
-  "hook": "Klient nie sprawdza, czy masz ładną stronę. Sprawdza, czy ktoś jej jeszcze pilnuje.",
-  "text": "Klient nie sprawdza, czy masz ładną stronę. Sprawdza, czy ktoś jej jeszcze pilnuje.\n\nWystarczy jeden drobiazg: „© 2023” w stopce, ostatnia realizacja sprzed dwóch lat albo „zapisy na sezon 2026” w styczniu. Każdy z nich mówi to samo: tu nikt nie zagląda. A skoro nikt nie zagląda na stronę, to czy ktoś odbierze telefon?\n\nMiędzy świętami a Nowym Rokiem masz chwilę. Zacznij od punktu 1, to pięć minut.\n\nZapisz na później 🔖 Ile z tych 5 rzeczy masz aktualnych? Napisz WSZYSTKIE, POŁOWĘ albo ŻADNĄ.",
-  "tags": "#stronainternetowa #stronawww #webdesign #nowyrok #małafirma #przedsiębiorca #firmausługowa #marketinglokalny #krzyzustudio #płońsk",
-  "alt": [
-   "Krzyżu z założonymi rękami. Napis: Poradnik. 1 stycznia Twoja strona zestarzeje się o rok. 5 miejsc, w których klient pierwszy zauważy, że nikt jej nie pilnuje.",
-   "Punkt 01: Rok w stopce. Napis © 2023 mówi klientowi, że nikt nie zagląda na stronę. Ikona kalendarza.",
-   "Punkt 02: Realizacje z tego roku. Dodaj 2 lub 3 świeże prace: zdjęcie, miejsce, zakres. Krzyżu z kciukiem w górę.",
-   "Punkt 03: Godziny i terminy. Zapisy na sezon 2026 w styczniu 2027 to zaproszenie do konkurencji. Ikona klepsydry.",
-   "Punkt 04: Opinie z ostatniego roku. Poproś o opinię 3 ostatnich klientów. Karta opinii z pięcioma gwiazdkami.",
-   "Punkt 05: Telefon i mail naprawdę działają? Kliknij numer i wyślij sobie wiadomość z formularza. Dymki czatu.",
-   "Zrobię przegląd za Ciebie. Wyślij link, odpiszę, od czego zacząć w styczniu. Przycisk: Napisz PRZEGLĄD w DM."
+  "kind": "rolka",
+  "topic": "Rolka: test jednego kciuka (kontakt na pierwszym ekranie)",
+  "format": "rolka HeyGen ok. 25 s + okładka + b-roll KADA i Murii",
+  "script": "Weź telefon i otwórz stronę swojej firmy. Masz dziesięć sekund i jeden kciuk. Znajdź przycisk, którym klient może się z Tobą skontaktować. Bez przewijania. Jest „zadzwoń” albo „napisz”? Dobrze. Nie ma? Klient też go nie znalazł, a szukał krócej niż Ty. Na stronach, które robię, pierwszy krok do kontaktu jest na pierwszym ekranie. Zrób ten test teraz i napisz w komentarzu: JEST albo NIE MA.",
+  "screen": [
+   "0 do 3 s: TEST: 10 sekund, 1 kciuk",
+   "3 do 10 s: Znajdź kontakt. Bez przewijania.",
+   "10 do 16 s: Nie ma? Klient też nie znalazł.",
+   "16 do 22 s (b-roll KADA, potem Murii): Kontakt na pierwszym ekranie",
+   "22 do 25 s: Komentarz: JEST albo NIE MA"
   ],
-  "media": [
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/487591a0-129b-414c-97b5-830b6bf83884.png",
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/b8daa91e-0c02-4bf1-bb96-d1c4b826a76b.png",
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/1cc3b4ed-0f31-4429-903e-c04ee3d55b1a.png",
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/abbe0ba4-513c-42fc-8b07-30e68247ea28.png",
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/20f36e9c-6e5b-4785-9322-cf2d3a385b64.png",
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/8c00e55c-dfa2-47d7-b870-a0378d61ebd5.png",
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/03633dbc-8b4e-4a0b-b3fd-ee2bd1c624de.png"
+  "text": "Dziesięć sekund i jeden kciuk. Tyle ma klient, który wszedł na Twoją stronę z telefonu.\n\nJeśli w tym czasie nie zobaczy, jak do Ciebie zadzwonić albo napisać, odkłada to na później. Sprawdziłem to na trzech stronach, które zrobiłem (KADA, Murii, krzyzu.studio): na każdej pierwszy krok do kontaktu jest na pierwszym ekranie.\n\nZrób test na swojej stronie i napisz w komentarzu: JEST albo NIE MA. A jeśli znasz kogoś, kto ma kontakt schowany w menu, wyślij mu tę rolkę 📩",
+  "tags": "#stronainternetowa #stronawww #małafirma #krzyzustudio #warszawa",
+  "alt": [
+   "Okładka rolki: Test jednego kciuka. Krzyżu wskazuje palcem na widza."
   ]
  },
  {
   "id": "czw",
-  "date": "2026-12-24T18:00:00",
   "day": "czw 24.12",
-  "topic": "Mit: wypiszę wszystko, co robię, ktoś coś wybierze",
-  "format": "karuzela 4 (problem, p_facepalm, lista, puchar, o_wzrost)",
-  "hook": "Im dłuższa lista usług, tym mniej telefonów. Brzmi odwrotnie, ale tak to działa.",
-  "text": "Im dłuższa lista usług, tym mniej telefonów. Brzmi odwrotnie, ale tak to działa.\n\nKlient przychodzi z jednym problemem: okno do wymiany, łazienka, cieknący kran. Widzi 24 pozycje w jednej kolumnie i musi sam zgadnąć, co jest Twoją specjalnością, a co dopiskiem „bo czasem też robimy”. Zamiast zgadywać, wraca do Google.\n\nWybierz 3 usługi, na których najbardziej Ci zależy, i daj je na górę. Przy każdej jedno zdanie: dla kogo i co dostaje. Resztę zostaw niżej.\n\nIle usług masz teraz na stronie? Napisz TRZY, DZIESIĘĆ albo WIĘCEJ.",
-  "tags": "#stronainternetowa #oferta #copywriting #webdesign #ux #małafirma #przedsiębiorca #firmausługowa #krzyzustudio #płońsk",
+  "kind": "post",
+  "topic": "Opinia: strona, której wstydzisz się wysłać klientowi, jest tylko kosztem",
+  "format": "post (opinia, ikona link)",
+  "text": "Masz stronę, a klientom wysyłasz zdjęcia z telefonu. Znam ten ruch.\n\nCoś Ci w niej nie pasuje: stare zdjęcia, nieaktualna oferta, wygląd sprzed lat. Tylko że klient i tak ją znajdzie, w Google albo w stopce Twojego maila. Zobaczy to samo, co Ty, tylko bez Twoich wyjaśnień.\n\nStronę, którą wysyłasz bez wahania, klient ogląda, zanim oddzwonisz: realizacje, odpowiedzi na pytania, pierwszy krok.\n\nWysyłasz klientom link do swojej strony? Napisz ZAWSZE, CZASEM albo NIGDY.",
+  "tags": "#stronainternetowa #małafirma #przedsiębiorca #krzyzustudio #warszawa",
   "alt": [
-   "Krzyżu łapie się za czoło. Napis: Mit. Wypiszę wszystko, co robię. Ktoś coś wybierze. Przy liście 24 usług klient się gubi.",
-   "Lista to nie oferta. Klient szuka jednej rzeczy, widzi 24 naraz i wraca do Google. Ikona listy.",
-   "3 główne na górze: 3 usługi, na których zależy Ci najbardziej, przy każdej jedno zdanie i jeden przycisk, reszta niżej w Robimy też. Ikona pucharu.",
-   "Ułożę Twoją ofertę. Wyślij link albo listę usług. Przycisk: Napisz OFERTA w DM."
-  ],
-  "media": [
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/5efc25b9-e557-4284-92d7-45c0733b03b2.png",
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/6f07adeb-3569-4a5c-bd7c-44303e23e627.png",
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/ea0b1127-6831-4ab7-943e-b30504b2eddf.png",
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/3d1eb7a2-b154-4367-aa90-58ef34852068.png"
+   "Opinia Krzyżu na jasnym tle: Strona, której wstydzisz się wysłać klientowi, jest tylko kosztem. Dobra strona przekonuje, zanim oddzwonisz. Naklejka z ogniwami łańcucha."
   ]
  },
  {
-  "id": "pt",
-  "date": "2026-12-25T18:00:00",
+  "id": "k1",
   "day": "pt 25.12",
-  "topic": "Przed i po: FAQ, które nic nie mówi (przykład, wymyślona firma Okna Prosto)",
-  "format": "karuzela 4 (versus + zrzuty mobilne, o_dymki, telefon, tarcza-ok)",
-  "hook": "„Czy jesteście profesjonalni? Tak.” Takie FAQ nie odpowiada na nic, o co klient naprawdę pyta.",
-  "text": "„Czy jesteście profesjonalni? Tak.” Takie FAQ nie odpowiada na nic, o co klient naprawdę pyta.\n\nPrawdziwe pytania słyszysz przez telefon: ile to potrwa, czy będzie bałagan, co, jeśli coś pójdzie nie tak. Kiedy strona odpowie na nie wcześniej, klient dzwoni spokojniejszy i bardziej zdecydowany. A Ty nie tłumaczysz tego samego po raz setny.\n\nFirma w karuzeli jest wymyślona. Pytania do swojego FAQ zbierzesz sam: przez tydzień zapisuj, o co klienci pytają w pierwszej minucie rozmowy.\n\nO co pytają Cię najczęściej? Napisz CENA, TERMIN albo BAŁAGAN.",
-  "tags": "#stronainternetowa #faq #copywriting #ux #webdesign #obsługaklienta #małafirma #firmausługowa #krzyzustudio #płońsk",
+  "kind": "karuzela",
+  "topic": "Checklista: 1 stycznia Twoja strona zestarzeje się o rok (5 miejsc)",
+  "format": "karuzela 7 (okładka p_rece, 5 punktów z naklejkami, CTA)",
+  "text": "Klient nie sprawdza, czy masz ładną stronę. Sprawdza, czy ktoś jej jeszcze pilnuje.\n\nWystarczy drobiazg: „© 2023” w stopce, ostatnia realizacja sprzed dwóch lat albo „zapisy na sezon 2026” w styczniu. Każdy mówi klientowi to samo: tu nikt nie zagląda. A skoro nikt nie zagląda na stronę, to czy ktoś odbierze telefon?\n\nMiędzy świętami a Nowym Rokiem masz chwilę. Punkt 1 zajmuje pięć minut.\n\nZapisz na styczeń 🔖 i wyślij wspólnikowi, jeśli to on pilnuje strony. Ile z tych 5 rzeczy masz aktualnych? Napisz liczbę.",
+  "tags": "#stronainternetowa #stronawww #małafirma #krzyzustudio #warszawa",
   "alt": [
-   "Przed i po, przykład wymyślonej firmy okiennej. Przed: FAQ z pytaniami Czy macie doświadczenie, Czy jesteście profesjonalni. Po: Ile trwa wymiana okna, Będzie pył i bałagan.",
-   "Spisz to, o co pytają: pytania z pierwszej minuty rozmowy, obawy o bałagan, czas i koszt, termin, co jeśli coś pójdzie nie tak. Dymki czatu.",
-   "Telefon z FAQ po zmianie i przyciskiem Wyślij wymiary, oddzwonimy z terminem. Napis: Odpowiada, zanim zadzwonią.",
-   "Przepiszę Twoje FAQ. Wyślij link i 3 najczęstsze pytania. Przycisk: Napisz FAQ w DM."
-  ],
-  "media": [
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/b645d311-7062-4894-b1b3-6faa7432e9e0.png",
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/a2f5f883-6c83-4da5-bc87-cc3cdd2f21df.png",
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/00bdd9f0-65af-4c96-97b5-c1c08ad9cf1e.png",
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/13164a37-1265-454a-b2e7-de555ea2e6ff.png"
+   "Krzyżu z założonymi rękami na jasnym tle. Napis: 1 stycznia Twoja strona zestarzeje się o rok. 5 miejsc, po których klient pozna, że nikt jej nie pilnuje.",
+   "01 Rok w stopce. Napis © 2023 mówi klientowi, że tu nikt nie zagląda. Naklejka kalendarza.",
+   "02 Ostatnia realizacja. Praca sprzed dwóch lat budzi pytanie, czy firma jeszcze działa. Naklejka aparatu.",
+   "03 Godziny i terminy. Zapisy na sezon 2026 w styczniu 2027 to zaproszenie do konkurencji. Naklejka klepsydry.",
+   "04 Świeże opinie. Poproś 3 ostatnich klientów. Naklejka gwiazdy.",
+   "05 Telefon i formularz. Kliknij numer i wyślij sobie wiadomość. Naklejka telefonu.",
+   "Zrobię ten przegląd za Ciebie. Przycisk: Napisz PRZEGLĄD w DM. Znasz kogoś, kto ma w stopce 2023? Wyślij mu tę karuzelę."
   ]
  },
  {
-  "id": "sob",
-  "date": "2026-12-26T18:00:00",
+  "id": "r2",
   "day": "sob 26.12",
-  "topic": "Kulisy/AI: Google skończył aktualizację, ja czekam tydzień (grudniowa aktualizacja 2.12 do 18.12)",
-  "format": "karuzela 4 (kulisy, p_notes, o_seo, o_wzrost, lupa)",
-  "hook": "Po aktualizacji Google pierwsze, co robię, to nic. Przez tydzień.",
-  "text": "Po aktualizacji Google pierwsze, co robię, to nic. Przez tydzień.\n\nGrudniowa aktualizacja Google trwała od 2 do 18 grudnia. W tym czasie pozycje mogą się wahać z dnia na dzień, więc łatwo wyciągnąć wnioski za szybko. Do tego święta: w tym tygodniu ruch wygląda inaczej niezależnie od Google.\n\nPotem porównuję spokojnie: które podstrony zyskały, które straciły i na jakie pytania strona się pokazuje. Google pisze, że zmiany dotyczą też dłuższych, bardziej złożonych pytań. Tam, gdzie strona na nie nie odpowiada, dopisuję konkret.\n\nZaglądałeś po aktualizacji do Search Console? Napisz TAK, NIE albo PÓŹNIEJ.",
-  "tags": "#seo #google #pozycjonowanie #googlesearchconsole #aktualizacjagoogle #stronainternetowa #małafirma #przedsiębiorca #krzyzustudio #płońsk",
-  "alt": [
-   "Krzyżu z notesem. Napis: Kulisy. Google skończył aktualizację. Ja czekam tydzień. Okno terminala: start 2 grudnia, koniec 18 grudnia, cel dłuższe pytania.",
-   "Dłuższe pytania. Google pisze, że aktualizacja poprawia ocenę treści także przy dłuższych pytaniach. Przykład: okna Płońsk kontra ile trwa wymiana okien w bloku. Lupa nad wynikami.",
-   "Porównuję, nie zgaduję: ruch przed i po z poprawką na święta, które podstrony zyskały, na jakie pytania strona się pokazuje, dopisuję odpowiedzi. Wykres wzrostu.",
-   "Sprawdzę, co się stało. Wyślij link do strony. Przycisk: Napisz GOOGLE w DM."
+  "kind": "rolka",
+  "topic": "Rolka: klik za 16 groszy czy za 2,55 zł? (kampania KADA, stan na 24.10.2026)",
+  "format": "rolka HeyGen ok. 30 s + okładka",
+  "script": "Kliknięcie za szesnaście groszy czy za dwa pięćdziesiąt pięć? Którą reklamę byś zostawił? To dwie prawdziwe kampanie dla tego samego osiedla domów. Tania zbierała wejścia na stronę. Droga prowadziła do formularza. Po czterech dniach droga miała dziewięć wypełnionych formularzy. Jeden kontakt kosztował dwanaście złotych czterdzieści sześć groszy. Tanie kliknięcie ładnie wygląda w raporcie. Rozmowę z klientem zaczyna dopiero kontakt. Jak mierzysz swoje reklamy? Napisz KLIK albo KONTAKT.",
+  "screen": [
+   "0 do 3 s: 0,16 zł czy 2,55 zł za kliknięcie?",
+   "3 do 9 s: 2 kampanie, to samo osiedle domów",
+   "9 do 15 s: Tania: wejścia na stronę. Droga: formularz.",
+   "15 do 23 s: 4 dni: 9 kontaktów, 12,46 zł za kontakt",
+   "cały czas małym drukiem na dole: Kampania KADA, stan na 24.10.2026",
+   "23 do 30 s: Komentarz: KLIK albo KONTAKT"
   ],
-  "media": [
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/a9f7fb48-2bcd-471d-baf1-6bcbd3d2e637.png",
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/9336843f-f499-444f-abea-8c1b8e32fec3.png",
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/e743db3c-3caf-41ab-9135-dce33fcef4a3.png",
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/765b90e9-da0e-4739-ab0a-6074fa58b0bf.png"
+  "text": "Raport z reklam potrafi wyglądać świetnie i nie przynieść ani jednej rozmowy.\n\nLiczby z rolki są z kampanii Meta Ads dla KADA (osiedle domów pod Warszawą), stan na 24.10.2026, pierwsze 4 dni. Kampania nastawiona na ruch: kliknięcie po 0,16 zł. Kampania z formularzem: kliknięcie po 2,55 zł, ale 9 kontaktów po 12,46 zł. Kontakt to jeszcze nie sprzedaż, ale z kontaktem da się porozmawiać. Z kliknięciem nie.\n\nJak mierzysz swoje reklamy? Napisz KLIK albo KONTAKT. Wyślij tę rolkę osobie, która prowadzi Ci reklamy 📩",
+  "tags": "#metaads #reklamanafacebooku #małafirma #krzyzustudio #warszawa",
+  "alt": [
+   "Okładka rolki: Klik za 16 groszy czy za 2,55 zł? Zamyślony Krzyżu z ręką przy brodzie."
   ]
  },
  {
-  "id": "nd",
-  "date": "2026-12-27T18:00:00",
+  "id": "k2",
   "day": "nd 27.12",
-  "topic": "Dowód: 1 dotknięcie do kontaktu (KADA, Murii, krzyzu.studio na telefonie)",
-  "format": "karuzela 5 (case, 3 telefony ze zrzutami z 21.12, kursor)",
-  "hook": "Klient chce do Ciebie napisać. Ile razy musi przewinąć, zanim znajdzie jak?",
-  "text": "Klient chce do Ciebie napisać. Ile razy musi przewinąć, zanim znajdzie jak?\n\nSprawdziłem to na telefonie na trzech stronach, które zrobiłem: KADA, Murii i krzyzu.studio. Na każdej pierwszy krok do kontaktu jest na pierwszym ekranie. Na KADA przycisk konsultacji pod obietnicą, na Murii „Kontakt” w nagłówku, u mnie „Wyceń projekt”.\n\nTo nie jest detal. Kto musi szukać kontaktu, odkłada go na później. A „później” łatwo zamienia się w „nigdy”.\n\nSprawdź u siebie i napisz: ZERO, JEDNO albo KILKA przewinięć 📩",
-  "tags": "#stronainternetowa #realizacja #webdesign #ux #mobile #stronawww #małafirma #przedsiębiorca #krzyzustudio #płońsk",
+  "kind": "karuzela",
+  "topic": "Przed i po: FAQ, które nic nie mówi (przykład, wymyślona firma Okna Prosto)",
+  "format": "karuzela 5 (okładka z cytatem, przed i po, lista, telefon, CTA)",
+  "text": "„Czy jesteście profesjonalni? Tak.” Tego pytania nie zadał Ci jeszcze żaden klient.\n\nPrawdziwe pytania słyszysz przez telefon: ile to potrwa, czy będzie bałagan, co, jeśli coś pójdzie nie tak. Kiedy strona odpowie na nie wcześniej, klient dzwoni spokojniejszy i bardziej zdecydowany. A Ty nie tłumaczysz tego samego po raz setny.\n\nFirma w karuzeli jest wymyślona. Swoje pytania zbierzesz w tydzień: zapisuj, o co klienci pytają w pierwszej minucie rozmowy.\n\nO co pytają Cię najczęściej? Napisz CENA, TERMIN albo BAŁAGAN.",
+  "tags": "#stronainternetowa #copywriting #firmausługowa #krzyzustudio #warszawa",
   "alt": [
-   "Case study Murii, KADA, krzyzu.studio. Duża jedynka: 1 dotknięcie do kontaktu. Obok zrzut strony KADA na telefonie.",
-   "Telefon ze stroną KADA: Twój dom. Od A do Z. i przycisk Umów bezpłatną konsultację. Napis: pierwszy ekran, jeden wyraźny przycisk.",
-   "Telefon ze stroną Murii: dwa kierunki, Wnętrza i Domy CLT, link Kontakt w nagłówku. Napis: Kontakt w nagłówku.",
-   "Telefon ze stroną krzyzu.studio: Strony, które zamieniają odwiedzających w klientów i przycisk Wyceń projekt.",
-   "Policzę na Twojej stronie, ile kroków dzieli klienta od kontaktu. Przycisk: Napisz KONTAKT w DM."
-  ],
-  "media": [
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/850c996f-dd7d-4542-ba8a-ac6904997b0d.png",
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/32d164bf-c237-4c42-92e9-c1daa777610c.png",
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/d5370a6d-8217-4f14-a8ca-7122dab670ad.png",
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/8843a8cd-dd71-414e-9f2d-f82086aa1bb8.png",
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/defb9313-dae6-4ae6-83c2-6abf83fdbc86.png"
+   "Okładka na jasnym tle: Czy jesteście profesjonalni? Tak. Takie FAQ nie odpowiada na nic, o co klient naprawdę pyta. Naklejka dymka.",
+   "Przed i po, firma wymyślona. Przed: FAQ z pytaniami Czy macie doświadczenie. Po: Ile trwa wymiana okna, Będzie pył i bałagan.",
+   "Spisz to, o co pytają: pytania z pierwszej minuty rozmowy, obawy, czas, co jeśli coś pójdzie nie tak.",
+   "Telefon z FAQ po zmianie i przyciskiem Wyślij wymiary. Napis: Odpowiada, zanim zadzwonią.",
+   "Przepiszę Twoje FAQ. Przycisk: Napisz FAQ w DM. Masz znajomego z takim FAQ? Wyślij mu to."
   ]
  },
  {
-  "id": "pon",
-  "date": "2026-12-28T18:00:00",
+  "id": "r3",
   "day": "pon 28.12",
-  "topic": "Opinia: wstydzisz się wysłać link do strony? To nie strona, to wydatek",
-  "format": "post (opinia + link 3D)",
-  "hook": "Masz stronę, a klientom wysyłasz numer telefonu i zdjęcia z galerii. Dlaczego?",
-  "text": "Masz stronę, a klientom wysyłasz numer telefonu i zdjęcia z galerii. Dlaczego?\n\nBo coś w tej stronie Ci nie pasuje. Stare zdjęcia, nieaktualna oferta, wygląd sprzed lat. Rozumiem. Tylko że klient i tak ją znajdzie, w Google albo w stopce Twojego maila. Widzi to samo, co Ty, tylko bez Twoich wyjaśnień.\n\nStrona, którą wysyłasz bez wahania, pracuje, zanim oddzwonisz: pokazuje realizacje, odpowiada na pytania, mówi, jak zacząć. Taka, której się wstydzisz, tylko kosztuje: domenę, hosting i nerwy.\n\nWysyłasz klientom link do swojej strony? Napisz ZAWSZE, CZASEM albo NIGDY.",
-  "tags": "#stronainternetowa #webdesign #branding #wizerunek #małafirma #przedsiębiorca #biznes #firmausługowa #krzyzustudio #płońsk",
-  "alt": [
-   "Opinia Krzyżu: Wstydzisz się wysłać link do strony? To nie strona. To wydatek. Strona, którą wysyłasz bez zastanowienia, przekonuje za Ciebie. Ikona ogniw łańcucha."
+  "kind": "rolka",
+  "topic": "Rolka: Google skończył aktualizację 18.12, nie ruszaj strony przez tydzień",
+  "format": "rolka HeyGen ok. 28 s + okładka",
+  "script": "Google osiemnastego grudnia skończył dużą aktualizację wyszukiwarki. Jeśli Twoja strona spadła albo nagle skoczyła, przez tydzień nic na niej nie zmieniaj. Pozycje jeszcze się układają, a w święta ruch i tak wygląda inaczej. Po Nowym Roku otwórz Search Console i sprawdź dwie rzeczy: które podstrony straciły i na jakie pytania się pokazujesz. Google pisze, że poprawiał wyniki dla dłuższych, bardziej złożonych pytań. Dopisz na stronie odpowiedzi na to, o co klienci pytają Cię przez telefon. Zapisz tę rolkę na styczeń.",
+  "screen": [
+   "0 do 3 s: Spadłeś w Google? Nie ruszaj strony.",
+   "3 do 8 s: Aktualizacja Google: 2 do 18 grudnia",
+   "8 do 14 s: Przez tydzień nic nie zmieniaj",
+   "14 do 21 s: Styczeń: Search Console. Które podstrony? Jakie pytania?",
+   "21 do 28 s: Dopisz odpowiedzi na pytania klientów. Zapisz na styczeń."
   ],
-  "media": [
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/85023137-a58e-478e-9727-ddb355d9a14d.png"
+  "text": "Po aktualizacji Google pierwsze, co robię, to nic. Przez tydzień.\n\nGrudniowa aktualizacja trwała od 2 do 18 grudnia. Tuż po niej pozycje potrafią się jeszcze wahać, a do tego święta zmieniają ruch niezależnie od Google. Kto poprawia stronę w panice, nie wie potem, co zadziałało.\n\nW styczniu porównaj spokojnie: które podstrony straciły i na jakie pytania strona się pokazuje. Google pisze, że zmiany dotyczą też dłuższych, bardziej złożonych pytań.\n\nZapisz na styczeń 🔖 Zaglądałeś już do Search Console? Napisz TAK, NIE albo CO TO.",
+  "tags": "#seo #pozycjonowanie #stronainternetowa #krzyzustudio #warszawa",
+  "alt": [
+   "Okładka rolki: Spadłeś w Google? Nie ruszaj strony. Krzyżu pokazuje dłonią stop."
   ]
  },
  {
-  "id": "wt",
-  "date": "2026-12-29T18:00:00",
+  "id": "k3",
   "day": "wt 29.12",
-  "topic": "Pytanie: ile zapytań dała Ci strona w 2026?",
-  "format": "post (pytanie, p_mysli)",
-  "hook": "Ilu klientów przyszło do Ciebie w tym roku przez stronę? Nie „sporo”. Liczba.",
-  "text": "Ilu klientów przyszło do Ciebie w tym roku przez stronę? Nie „sporo”. Liczba.\n\nJeśli nie wiesz, to nic wstydliwego, tylko sygnał na styczeń. Wystarczy jedno pytanie przy każdym nowym kliencie: skąd o nas wiesz? Zeszyt albo arkusz i jedna kolumna. Po kilku miesiącach widać, co naprawdę przyprowadza klientów, a co tylko ładnie wygląda.\n\nJak jest u Ciebie? Napisz WIEM, SZACUJĘ albo NIE.",
-  "tags": "#przedsiębiorca #małafirma #biznes #stronainternetowa #marketing #podsumowanieroku #klienci #firmausługowa #krzyzustudio #płońsk",
+  "kind": "karuzela",
+  "topic": "Mit: „Robimy wszystko” to najsłabsza oferta (przykład, wymyślona firma Remont Plus)",
+  "format": "karuzela 4 (okładka p_facepalm, lista kontra oferta, 4 kroki, CTA)",
+  "text": "Im dłuższa lista usług, tym mniej zapytań. Brzmi odwrotnie, a tak to działa.\n\nKlient przychodzi z jednym problemem: łazienka do remontu, okno do wymiany. Widzi 24 pozycje w jednej kolumnie i sam musi zgadnąć, co jest Twoją specjalnością, a co dopiskiem „bo czasem też robimy”. Łatwiej mu wrócić do Google.\n\nWybierz 3 usługi, na których zarabiasz najlepiej, i daj je na górę. Resztę zostaw niżej. Firma w karuzeli jest wymyślona, ale układ przeniesiesz do siebie od razu.\n\nIle usług masz teraz na stronie? Napisz liczbę. I wyślij to wspólnikowi, zanim dopisze kolejną.",
+  "tags": "#stronainternetowa #oferta #firmausługowa #krzyzustudio #warszawa",
   "alt": [
-   "Zamyślony Krzyżu z ręką przy brodzie. Pytanie: Ile zapytań dała Ci strona w 2026? Do wyboru: wiem co do sztuki, mniej więcej, nie mam pojęcia."
-  ],
-  "media": [
-   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/4ceda02f-6341-4741-8635-073fd7b2e5e4.png"
+   "Krzyżu łapie się za czoło. Napis: Robimy wszystko to najsłabsza oferta. Przy 24 usługach w jednej kolumnie klient nie wybiera.",
+   "Lista kontra oferta, firma wymyślona. Lista: 24 usługi jedna pod drugą. Oferta: 3 główne usługi z opisem i przyciskiem.",
+   "4 kroki do oferty: wybierz 3 usługi, do każdej jedno zdanie, jeden przycisk, resztę zbierz w Robimy też.",
+   "Wybiorę Twoje 3 główne. Przycisk: Napisz OFERTA w DM. Wyślij to wspólnikowi, zanim dopisze 25. usługę."
   ]
  }
 ]

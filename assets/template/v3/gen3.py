@@ -92,7 +92,7 @@ def slide(s, n, N):
         s = dict(s, next=s.get('next', 'Przesuń'))
     elif ty == 'point':
         o.append(head(s, n, N))
-        o.append(f'<div style="position:absolute;left:60px;top:150px;font-family:Sora;font-weight:800;font-size:400px;line-height:1;letter-spacing:-.06em" class=gr>{s["num"]}</div>')
+        o.append(f'<div style="position:absolute;left:60px;top:150px;font-family:Sora;font-weight:800;font-size:400px;line-height:1;letter-spacing:-.06em;padding-right:.1em" class=gr>{s["num"]}</div>')
         if s.get('icon'):
             o.append(ico(s['icon'], s.get('iconcss', 'right:60px;top:230px;width:400px;transform:rotate(7deg)')))
         o.append(f'<div class=pad style="top:{s.get("top", 620)}px"><h1 style="font-size:{s.get("size", 112)}px">{t(s["h"])}</h1>'
@@ -126,7 +126,7 @@ def slide(s, n, N):
         o.append(head(s, n, N))
         if s.get('icon'):
             o.append(ico(s['icon'], s.get('iconcss', 'right:60px;top:200px;width:330px;transform:rotate(8deg)')))
-        o.append(f'<div class=pad style="top:{s.get("top", 190)}px"><div class=gr style="font-family:Sora;font-weight:800;font-size:{s.get("numsize", 340)}px;line-height:.95;letter-spacing:-.06em;display:inline-block">{s["num"]}</div>'
+        o.append(f'<div class=pad style="top:{s.get("top", 190)}px"><div class=gr style="font-family:Sora;font-weight:800;font-size:{s.get("numsize", 340)}px;line-height:.95;letter-spacing:-.06em;display:inline-block;padding-right:.1em">{s["num"]}</div>'
                  f'<h1 style="font-size:{s.get("size", 84)}px;margin-top:10px;width:{s.get("hw", 900)}px">{t(s["h"])}</h1>'
                  f'<p class=b style="margin-top:30px;width:{s.get("subw", 860)}px">{t(s.get("sub", ""))}</p></div>')
     elif ty == 'quote':
