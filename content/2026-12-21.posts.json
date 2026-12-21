@@ -1,5 +1,45 @@
 [
  {
+  "id": "r0a",
+  "day": "pon 21.12",
+  "kind": "rolka",
+  "topic": "Rolka: „Cena do ustalenia”, klient czyta: drogo (zamiast karuzeli w starym stylu)",
+  "format": "rolka HeyGen ok. 28 s + okładka",
+  "script": "„Cena do ustalenia”. Wiesz, co klient czyta w tym miejscu? Drogo i nie wiadomo, ile. Często nie zadzwoni zapytać. Zamknie kartę i poszuka firmy, która powie cokolwiek więcej. Nie musisz podawać kwot. Napisz trzy rzeczy: od czego zależy cena, co klient ma Ci wysłać do wyceny i kiedy dostanie odpowiedź. Na przykład: metraż, stan ścian, zdjęcia, odpowiedź w jeden dzień. Jak jest u Ciebie? Napisz w komentarzu CENNIK, WIDEŁKI albo NIC.",
+  "screen": [
+   "0 do 3 s: „Cena do ustalenia” = drogo i nie wiadomo, ile",
+   "3 do 10 s: Klient zamyka kartę",
+   "10 do 14 s: Nie musisz podawać kwot",
+   "14 do 23 s: 1. Od czego zależy cena  2. Co wysłać do wyceny  3. Kiedy odpowiedź",
+   "23 do 28 s: Komentarz: CENNIK, WIDEŁKI albo NIC"
+  ],
+  "text": "„Cena do ustalenia” brzmi bezpiecznie. Klient czyta w tym miejscu: drogo i nie wiadomo, ile.\n\nKto nie widzi żadnej wskazówki, często nie dzwoni z pytaniem. Zamyka kartę i szuka firmy, która powie więcej. Żeby to zmienić, nie musisz podawać kwot. Wystarczą trzy rzeczy: od czego zależy cena, co wysłać do wyceny i kiedy przyjdzie odpowiedź.\n\nJak jest u Ciebie? Napisz CENNIK, WIDEŁKI albo NIC. Znasz firmę z „ceną do ustalenia” na stronie? Wyślij jej tę rolkę 📩",
+  "tags": "#stronainternetowa #wycena #firmausługowa #krzyzustudio #warszawa",
+  "alt": [
+   "Okładka rolki: Cena do ustalenia. Klient czyta: drogo. Krzyżu rozkłada ręce."
+  ]
+ },
+ {
+  "id": "r0b",
+  "day": "wt 22.12",
+  "kind": "rolka",
+  "topic": "Rolka: ile wejść daje Ci AI w Google (nowe dane w Search Console; zamiast karuzeli w starym stylu)",
+  "format": "rolka HeyGen ok. 28 s + okładka",
+  "script": "Google zaczyna pokazywać, ile kliknięć Twoja strona dostaje z odpowiedzi AI. Do tej pory tego nie było widać. W Search Console pojawiają się osobno kliknięcia z podsumowań AI i z trybu AI. Google włącza to stopniowo, więc możesz jeszcze tego nie mieć. Ja nie patrzę na samą liczbę. Sprawdzam, które podstrony dostają te wejścia, a które nie. Na tych drugich dopisuję jasne odpowiedzi: co robisz, gdzie i dla kogo. Masz podpiętą Search Console? Napisz TAK, NIE albo CO TO.",
+  "screen": [
+   "0 do 3 s: Ile wejść daje Ci AI w Google?",
+   "3 do 10 s: Search Console: kliknięcia z podsumowań AI i trybu AI",
+   "10 do 14 s: Włączane stopniowo",
+   "14 do 23 s: Które podstrony dostają wejścia z AI? Które nie?",
+   "23 do 28 s: Komentarz: TAK, NIE albo CO TO"
+  ],
+  "text": "Google pierwszy raz pokazuje w liczbach, ile kliknięć przychodzi z odpowiedzi AI. Sprawdziłeś już swoje?\n\nSearch Console zaczyna pokazywać te kliknięcia osobno. Google udostępnia to stopniowo, więc nie każdy zobaczy to od razu. Nie patrzę na samą liczbę. Patrzę, które podstrony dostają te wejścia, a które nie, i na tych drugich dopisuję jasne odpowiedzi: co robisz, gdzie i dla kogo.\n\nMasz podpiętą Search Console? Napisz TAK, NIE albo CO TO. Wyślij to osobie, która zajmuje się Twoją stroną 📩",
+  "tags": "#seo #googlesearchconsole #stronainternetowa #krzyzustudio #warszawa",
+  "alt": [
+   "Okładka rolki: Ile wejść daje Ci AI w Google? Krzyżu patrzy przez lupę."
+  ]
+ },
+ {
   "id": "r1",
   "day": "śr 23.12",
   "kind": "rolka",

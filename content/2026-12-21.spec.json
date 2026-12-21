@@ -1,5 +1,31 @@
 [
  {
+  "id": "r0a",
+  "slides": [
+   {
+    "type": "reelcover",
+    "label": "Cennik · błąd",
+    "h": "„Cena do<br>ustalenia”<br><g>Klient czyta:<br>drogo.</g>",
+    "size": 124,
+    "portrait": "p_wzruszenie.png",
+    "pleft": 300
+   }
+  ]
+ },
+ {
+  "id": "r0b",
+  "slides": [
+   {
+    "type": "reelcover",
+    "label": "Google · AI",
+    "h": "Ile wejść<br>daje Ci<br><g>AI w Google?</g>",
+    "size": 132,
+    "portrait": "p_lupa.png",
+    "pleft": 330
+   }
+  ]
+ },
+ {
   "id": "r1",
   "slides": [
    {
