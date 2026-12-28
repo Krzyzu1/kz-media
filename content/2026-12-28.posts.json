@@ -1,0 +1,163 @@
+[
+ {
+  "id": "sr",
+  "day": "śr 30.12",
+  "date": "2026-12-30T18:00:00",
+  "mode": "szkic (limit grudnia, publikacja ręczna)",
+  "topic": "Przed i po: strona „Dziękujemy za wiadomość” (przykład, wymyślona firma Dach Pewny)",
+  "format": "karuzela 4 (okładka z ikoną, przed i po na telefonie, lista, CTA)",
+  "hook": "Najbardziej nerwowe 10 sekund w kontakcie z firmą? Te zaraz po kliknięciu „Wyślij”.",
+  "text": "Najbardziej nerwowe 10 sekund w kontakcie z firmą? Te zaraz po kliknięciu „Wyślij”.\n\nKlient właśnie opisał swój dach, zostawił numer i dostał „Dziękujemy za wiadomość”. Nie wie, czy ktoś to przeczyta dziś, czy za tydzień. Więc robi to, co zrobiłby każdy: wysyła to samo zapytanie do dwóch kolejnych firm. Wygrywa ta, która odezwie się pierwsza, a Ty nawet nie wiesz, że brałeś udział w wyścigu.\n\nStrona po wysłaniu formularza może pracować za Ciebie: powiedzieć, kiedy oddzwonisz, co będzie dalej i co warto przygotować. Firma w karuzeli jest wymyślona, a tekst przeniesiesz do siebie w kwadrans.\n\nCo widzi Twój klient po wysłaniu formularza? Napisz DZIĘKUJEMY, NIC albo PLAN. Znasz kogoś, kto ma formularz na stronie? Wyślij mu tę karuzelę 📩",
+  "first": "#stronainternetowa #formularzkontaktowy #firmausługowa #krzyzustudio #warszawa",
+  "alt": [
+   "Okładka: cytat „Dziękujemy za wiadomość.” i pytanie „I co teraz?”, obok ikona formularza.",
+   "Porównanie dwóch ekranów telefonu wymyślonej firmy dekarskiej Dach Pewny: przed, samo „Dziękujemy za wiadomość”; po, informacja o telefonie do 16:00, kroki i lista rzeczy do przygotowania.",
+   "Lista 4 rzeczy na stronie po wysłaniu formularza: kiedy się odezwiesz, co dalej, co przygotować, numer na pilne sprawy.",
+   "Zaproszenie: napisz PO w wiadomości prywatnej, a Krzyżu przygotuje tekst strony po wysłaniu formularza."
+  ],
+  "media": [
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/fc6ada28-2e91-4cfc-9b09-dd9364a27da7.png",
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/63f73b43-d463-4733-a6e0-31961e736b87.png",
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/2ca2a0ce-e7c7-4151-aab9-0d1666a70fe7.png",
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/b18f7b29-32f8-4769-9931-1e126741a93f.png"
+  ]
+ },
+ {
+  "id": "czw",
+  "day": "czw 31.12",
+  "date": "2026-12-31T18:00:00",
+  "mode": "szkic (limit grudnia, publikacja ręczna)",
+  "topic": "Kulisy: 4 testy, zanim oddam klientowi stronę",
+  "format": "karuzela 6 (okładka p_notes, 4 punkty z ikonami, CTA)",
+  "hook": "Link do gotowej strony wysyłam klientowi dopiero wtedy, kiedy spróbuję ją zepsuć.",
+  "text": "Link do gotowej strony wysyłam klientowi dopiero wtedy, kiedy spróbuję ją zepsuć.\n\nNa moim laptopie każda strona wygląda dobrze. Problem w tym, że klient ogląda ją na swoim telefonie, z włączonym trybem ciemnym, w innej przeglądarce i wpisuje adres po swojemu. Dlatego przed oddaniem robię zawsze te same 4 testy: tryb ciemny, prawdziwa wiadomość z formularza, każdy wariant adresu i każda sekcja na szerokości telefonu.\n\nTest z formularzem zrobisz sam w minutę: wyślij sobie zapytanie ze swojej strony i sprawdź, gdzie wylądowało. Zapisz na później 🔖\n\nDoszło do skrzynki czy do spamu? Napisz SKRZYNKA, SPAM albo NIE DOSZŁO.",
+  "first": "#stronawww #webdesign #małafirma #krzyzustudio #warszawa",
+  "alt": [
+   "Okładka: „Strona gotowa? Jeszcze nie.” i podpis o 4 testach przed oddaniem strony, obok Krzyżu z notesem.",
+   "Test 01: tryb ciemny w telefonie potrafi przyciemnić jasną stronę, ikona telefonu.",
+   "Test 02: formularz na serio, prawdziwa wiadomość i sprawdzenie, czy nie wpadła do spamu, ikona formularza.",
+   "Test 03: każdy wariant adresu prowadzi do bezpiecznej wersji strony, ikona kłódki.",
+   "Test 04: każda sekcja sprawdzona osobno na szerokości telefonu, ikona lupy.",
+   "Zaproszenie: napisz TEST w wiadomości prywatnej, a Krzyżu zrobi te 4 testy na Twojej stronie."
+  ],
+  "media": [
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/923975dc-cabe-4a0e-a292-4e679b69f397.png",
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/62a68ed2-2bbd-48c3-be0a-fb3acfba2009.png",
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/a17057ef-7861-4dfa-a33d-4b4f2f5d49fb.png",
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/0dbf18b0-d8ec-4ef5-9f2c-0a3ff41dfb30.png",
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/19fc1f3e-179e-4e1a-8808-cb5ac0024a7f.png",
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/2fd4ee6b-fe99-4260-a1d7-005733512041.png"
+  ]
+ },
+ {
+  "id": "pt",
+  "day": "pt 1.01",
+  "date": "2027-01-01T18:00:00",
+  "mode": "automatycznie",
+  "topic": "Dowód: pierwszy ekran na moich stronach (KADA, Murii, krzyzu.studio), kto, co, co dalej",
+  "format": "karuzela 5 (okładka p_zaprasza, 3 zrzuty na telefonie, CTA)",
+  "hook": "1 stycznia ktoś w końcu otworzy Twoją stronę z postanowieniem „w tym roku to załatwię”. Masz 3 sekundy.",
+  "text": "1 stycznia ktoś w końcu otworzy Twoją stronę z postanowieniem „w tym roku to załatwię”. Masz 3 sekundy.\n\nW tym czasie klient szuka trzech odpowiedzi: czy to dla mnie, co dokładnie dostanę i co mam teraz kliknąć. Na KADA to „Twój dom. Od A do Z.” i bezpłatna konsultacja. Na Murii dwa wejścia, bo wnętrz i domów szukają różni klienci. U mnie obietnica i jeden przycisk: „Wyceń projekt”.\n\nOtwórz swoją stronę na telefonie i sprawdź, czy bez przewijania odpowiada na wszystkie trzy pytania.\n\nNa ile z 3 pytań odpowiada Twój pierwszy ekran? Napisz liczbę. A jeśli ktoś z Twoich znajomych planuje nową stronę w 2027, wyślij mu tę karuzelę 📩",
+  "first": "#stronainternetowa #webdesign #realizacja #krzyzustudio #warszawa",
+  "alt": [
+   "Okładka: „Kto? Co? Co dalej?” i zdanie o 3 sekundach na pierwszym ekranie, obok Krzyżu z otwartymi dłońmi.",
+   "Strona KADA na telefonie: nagłówek „Twój dom. Od A do Z.” i przycisk „Umów bezpłatną konsultację”.",
+   "Strona Murii na telefonie: dwa wejścia, Wnętrza i Domy CLT.",
+   "Strona krzyzu.studio na telefonie: nagłówek o stronach, które zamieniają odwiedzających w klientów, i przycisk „Wyceń projekt”.",
+   "Zaproszenie: napisz EKRAN w wiadomości prywatnej, a Krzyżu sprawdzi Twój pierwszy ekran."
+  ],
+  "media": [
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/edf84dc9-3ed8-46a6-b68c-bc423dc49e62.png",
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/95698101-a884-411f-9864-50af844e5b1e.png",
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/b0557412-85c4-47ce-8b3d-c27179cc4627.png",
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/7d6d54bd-aa17-4967-807d-22ee366490ec.png",
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/8b30c92e-e7a7-4fc5-9995-81329971e2d4.png"
+  ]
+ },
+ {
+  "id": "sob",
+  "day": "sob 2.01",
+  "date": "2027-01-02T18:00:00",
+  "mode": "automatycznie",
+  "topic": "Opinia: strona małej firmy bez twarzy właściciela to strona nikogo",
+  "format": "post (opinia, ikona aparatu)",
+  "hook": "Ładne logo, zdjęcia ze stocka, a klient dzwoni i nie wie, z kim rozmawia.",
+  "text": "Ładne logo, zdjęcia ze stocka, a klient dzwoni i nie wie, z kim rozmawia.\n\nW małej firmie klient kupuje człowieka: tego, kto przyjedzie na budowę, zrobi zabieg albo poprowadzi projekt. Kiedy strona go ukrywa, klient porównuje Cię z każdym innym logo w Google. Kiedy widzi twarz, imię i dwa zdania o tym, jak pracujesz, wie, do kogo dzwoni, zanim wybierze numer.\n\nNie potrzebujesz sesji zdjęciowej. Na start wystarczy dobre zdjęcie telefonem, przy oknie, w miejscu pracy.\n\nTwoja twarz jest na Twojej stronie? Napisz JEST, NIE MA albo WSTYDZĘ SIĘ. Wyślij to wspólnikowi, który zawsze chowa się za logo 📩",
+  "first": "#stronainternetowa #marka #małafirma #krzyzustudio #warszawa",
+  "alt": [
+   "Tekst opinii: „Strona małej firmy bez twarzy właściciela to strona nikogo.” Pod spodem: klient wybiera wykonawcę, nie logo. Ikona aparatu."
+  ],
+  "media": [
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/02e4b769-a9ff-4526-ae91-08012e433dcc.png"
+  ]
+ },
+ {
+  "id": "nd",
+  "day": "nd 3.01",
+  "date": "2027-01-03T18:00:00",
+  "mode": "automatycznie",
+  "topic": "Pytanie: ile zapytań dała Ci strona w grudniu?",
+  "format": "post (pytanie, portret p_kawa)",
+  "hook": "Liczbę obserwujących widzisz w aplikacji od razu. Liczby zapytań ze strony nikt Ci nie pokaże.",
+  "text": "Liczbę obserwujących widzisz w aplikacji od razu. Liczby zapytań ze strony nikt Ci nie pokaże, jeśli sam jej nie policzysz.\n\nA to ona mówi, czy strona na siebie zarabia. Grudzień to dobry miesiąc na test: spokojniej, łatwiej przejrzeć skrzynkę i telefon. Policz maile z formularza i telefony od osób, które powiedziały „znalazłem was w internecie”.\n\nW poniedziałek pokażę, jak liczyć to na bieżąco, bez programisty.\n\nIle zapytań dała Ci strona w grudniu? Napisz liczbę albo NIE WIEM.",
+  "first": "#małafirma #przedsiębiorca #stronainternetowa #krzyzustudio #warszawa",
+  "alt": [
+   "Pytanie: „Ile zapytań dała Ci strona w grudniu?” i zachęta: napisz liczbę albo NIE WIEM. Obok Krzyżu z kubkiem kawy."
+  ],
+  "media": [
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/3d5ab415-3d02-454e-8c4f-77e0df0c14a4.png"
+  ]
+ },
+ {
+  "id": "pon",
+  "day": "pon 4.01",
+  "date": "2027-01-04T18:00:00",
+  "mode": "automatycznie",
+  "topic": "Poradnik: ile klientów dała Ci strona? 5 sposobów, żeby to wiedzieć",
+  "format": "karuzela 7 (okładka p_palec_gora, 5 punktów z ikonami, CTA)",
+  "hook": "„Strona nic nie daje.” Skąd wiesz?",
+  "text": "„Strona nic nie daje.” Skąd wiesz?\n\nNajczęściej to nie wniosek, tylko przeczucie. Klient dzwoni, mówi „dzień dobry, chciałbym wycenę” i nikt nie pyta, skąd się wziął. Po roku nie wiadomo, czy przyszedł z polecenia, z Google czy ze strony, a decyzja o pieniądzach na marketing zapada na wyczucie.\n\nZacznij od punktu 1 jeszcze dziś: jedno pytanie przy każdym telefonie. Reszta to pół godziny ustawień, raz.\n\nZapisz na styczeń 🔖 Liczysz dziś, skąd przychodzą klienci? Napisz TAK, CZASEM albo NIE.",
+  "first": "#marketinglokalny #stronainternetowa #małafirma #krzyzustudio #warszawa",
+  "alt": [
+   "Okładka: „Ile klientów dała Ci strona? 5 sposobów, żeby to wiedzieć”, bez programisty i bez drogich narzędzi. Obok Krzyżu z palcem w górę.",
+   "Sposób 01: pytaj każdego nowego klienta, skąd o Tobie wie, i zapisuj odpowiedź od razu.",
+   "Sposób 02: ustaw stały temat maila z formularza, na przykład „Zapytanie ze strony”.",
+   "Sposób 03: sprawdzaj w Profilu Firmy w Google połączenia i kliknięcia w stronę raz w miesiącu.",
+   "Sposób 04: Search Console pokazuje, ile osób weszło z wyszukiwarki i po jakich słowach.",
+   "Sposób 05: jedna tabelka z czterema kolumnami: miesiąc, zapytania ze strony, z polecenia, z Instagrama.",
+   "Zaproszenie: napisz LICZĘ w wiadomości prywatnej, a Krzyżu podpowie, co włączyć od ręki."
+  ],
+  "media": [
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/490bd64c-8932-4416-8c80-cf0311ba8331.png",
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/54fe3b6d-99fb-4592-8a53-8df2aac82a43.png",
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/6924051d-c828-4e35-922b-7f765b4749b7.png",
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/3149e3f2-a9b9-4d1a-b791-240d33dd3873.png",
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/5c4c49c4-91ff-49eb-a90e-5164011cb0c7.png",
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/8635165e-5f5f-4c7b-9efd-5b81ed0f20c5.png",
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/88721e8f-9ae6-4fc6-8eb4-38afc1e62eed.png"
+  ]
+ },
+ {
+  "id": "wt",
+  "day": "wt 5.01",
+  "date": "2027-01-05T18:00:00",
+  "mode": "automatycznie",
+  "topic": "Mit: „Wrzucę ofertę w PDF i po sprawie” (przykład, wymyślona firma Fizjo Pion)",
+  "format": "karuzela 4 (okładka p_wow, PDF kontra sekcja na telefonie, lista, CTA)",
+  "hook": "Plik „oferta_2024_final2.pdf” na telefonie klienta to nie oferta. To zadanie domowe.",
+  "text": "Plik „oferta_2024_final2.pdf” na telefonie klienta to nie oferta. To zadanie domowe.\n\nKlient kliknął, plik się pobrał i otworzył w innej aplikacji. Tekst ma rozmiar mrówki, więc klient powiększa palcami, przesuwa w bok i gubi wiersz. A kiedy w końcu znajdzie usługę, nie ma przy niej przycisku, więc wraca na stronę szukać kontaktu. Po drodze łatwo odpuścić.\n\nTa sama treść jako sekcja na stronie czyta się bez powiększania, a przy każdej usłudze jest jeden przycisk. Firma w karuzeli jest wymyślona, układ przeniesiesz do siebie.\n\nMasz ofertę albo cennik w PDF? Napisz MAM albo NIE MAM. Wyślij to komuś, kto co roku robi nowy plik 📩",
+  "first": "#stronainternetowa #ux #firmausługowa #krzyzustudio #warszawa",
+  "alt": [
+   "Okładka: cytat „Wrzucę ofertę w PDF i po sprawie.” i zdanie o kartce A4 do powiększania na telefonie. Obok zaskoczony Krzyżu.",
+   "Porównanie na telefonie dla wymyślonej firmy Fizjo Pion: oferta w PDF z drobnym tekstem kontra sekcja z zabiegami i przyciskami „Umów”.",
+   "Lista: każda usługa osobno, przycisk przy każdej, czytelne na telefonie, jedna zawsze aktualna wersja.",
+   "Zaproszenie: napisz PDF w wiadomości prywatnej, a Krzyżu podpowie, jak ułożyć ofertę na telefonie."
+  ],
+  "media": [
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/14e495de-cf00-4aca-b515-547e126135c0.png",
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/67be8a1c-23cc-4993-979d-146d9284a8a9.png",
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/a761d352-5f9f-4faa-a1a7-03666c7f353d.png",
+   "https://d2ol7oe51mr4n9.cloudfront.net/user_3FWzvcvRGVAXn9M6g4SysHxgxs3/844c292d-1ab3-430b-8c82-6cc886d03545.png"
+  ]
+ }
+]
