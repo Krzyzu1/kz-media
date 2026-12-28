@@ -66,6 +66,8 @@ def head(s, n, N):
 def foot(s, n, N):
     if N > 1 and n < N:
         right = f'<div class="next {"pill" if s.get("type") == "cover" else ""}">{s.get("next", "Dalej")} <span>→</span></div>'
+    elif N == 1 and s.get('portrait'):
+        right = ''  # pojedynczy post z portretem: podpis konta jest juz w naglowku, tu wchodzilby na portret
     else:
         right = '<div class=mono style="color:#777C8E">@krzyzu.studio</div>'
     return f'<div class=foot><div class=logo><img src="logo.png"></div>{right}</div>'

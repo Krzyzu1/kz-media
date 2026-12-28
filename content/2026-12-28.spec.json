@@ -1,57 +1,394 @@
 [
- {"id": "sr", "slides": [
-  {"type": "cover", "label": "Przed i po · przykład", "h": "„Dziękujemy<br>za wiadomość.”<br><g>I co teraz?</g>", "size": 108, "top": 200, "sub": "Klient wysłał zapytanie. Twoja strona właśnie zostawiła go w ciszy.", "subw": 520, "icon": "formularz", "iconcss": "right:70px;bottom:200px;width:380px;transform:rotate(8deg)"},
-  {"type": "versus", "label": "Firma wymyślona", "h": "Ten sam formularz,<br><g>inne „po wysłaniu”</g>", "size": 76, "colstop": 400, "sides": [
-   {"label": "Przed", "kind": "red", "image": "mk_dz_przed_c.png", "result": "I czekam…", "note": "Nie wie, kiedy ani kto się odezwie."},
-   {"label": "Po", "kind": "blue", "image": "mk_dz_po_c.png", "result": "<g>Wiem, co dalej.</g>", "note": "Termin telefonu i co przygotować."}]},
-  {"type": "list", "label": "Zrób to dziś", "h": "4 rzeczy<br>po <g>wysłaniu</g>", "size": 100, "icon": "dzwonek", "items": [
-   ["klepsydra", "Kiedy się odezwiesz: „oddzwonimy dziś do 16:00”"],
-   ["lista", "Co będzie dalej: telefon, oględziny, wycena"],
-   ["aparat", "Co klient może przygotować: zdjęcia, wymiary"],
-   ["telefon", "Numer na pilne sprawy, jeśli nie chce czekać"]],
-   "note": "Klient, który wie, co dalej, ma mniej powodów, żeby pisać do kolejnej firmy."},
-  {"type": "cta", "label": "Twoja kolej", "h": "Napiszę Twoje<br><g>„po wysłaniu”</g>", "size": 100, "top": 330, "body": "Wyślij link do strony z formularzem. Odpiszę z gotowym tekstem do wklejenia.", "btn": "Napisz „PO” w DM", "send": "Znasz kogoś, kto ma formularz na stronie? Wyślij mu tę karuzelę.", "icon": "koperta"}
- ]},
- {"id": "czw", "slides": [
-  {"type": "cover", "label": "Kulisy · przed oddaniem", "h": "Strona gotowa?<br><g>Jeszcze nie.</g>", "size": 112, "top": 200, "sub": "4 testy, które robię, zanim wyślę klientowi link.", "subw": 440, "portrait": "p_notes.png", "pleft": 430, "ptop": 560, "ph": 860},
-  {"type": "point", "label": "Test przed oddaniem", "num": "01", "h": "Tryb ciemny<br>w telefonie", "size": 108, "body": "Niektóre telefony same przyciemniają jasne strony. <m>Biel robi się szara, a logo znika.</m>", "tip": "Wymuszam jasny wygląd w kodzie", "icon": "telefon"},
-  {"type": "point", "label": "Test przed oddaniem", "num": "02", "h": "Formularz<br>na serio", "size": 108, "body": "Wysyłam prawdziwą wiadomość i sprawdzam, <m>czy doszła, a nie wpadła do spamu.</m>", "tip": "Do tego zgoda RODO i ochrona przed botami", "icon": "formularz"},
-  {"type": "point", "label": "Test przed oddaniem", "num": "03", "h": "Każdy adres<br>w jedno miejsce", "size": 100, "body": "Z www i bez, z http i bez: <m>klient zawsze trafia na bezpieczną wersję strony.</m>", "tip": "Kłódka w przeglądarce, zero ostrzeżeń", "icon": "klodka"},
-  {"type": "point", "label": "Test przed oddaniem", "num": "04", "h": "Telefon<br>osobno", "size": 112, "body": "Nie zmniejszam strony z laptopa. <m>Oglądam każdą sekcję na szerokości telefonu.</m>", "tip": "Laptop i telefon, sekcja po sekcji", "icon": "lupa"},
-  {"type": "cta", "label": "Twoja kolej", "h": "Sprawdzę<br><g>Twoją stronę</g>", "size": 108, "top": 330, "body": "Wyślij link. Zrobię te 4 testy i odpiszę, co wyszło.", "btn": "Napisz „TEST” w DM", "send": "Ktoś z Twoich znajomych odebrał właśnie nową stronę? Wyślij mu to.", "icon": "lista"}
- ]},
- {"id": "pt", "slides": [
-  {"type": "cover", "label": "Realizacje · pierwszy ekran", "h": "Kto? Co?<br><g>Co dalej?</g>", "size": 124, "top": 200, "sub": "Pierwszy ekran ma 3 sekundy na 3 odpowiedzi. Tak to wygląda na moich stronach.", "subw": 440, "portrait": "p_zaprasza.png", "pleft": 430, "ptop": 560, "ph": 860},
-  {"type": "phone", "label": "KADA · domy pod klucz", "h": "„Twój dom.<br><g>Od A do Z.”</g>", "size": 72, "sub": "<m>Kto:</m> ktoś z działką. <m>Co:</m> dom pod klucz. <m>Dalej:</m> bezpłatna konsultacja.", "shot": "s_kada_m.png"},
-  {"type": "phone", "label": "Murii · architektura", "h": "Dwa kierunki,<br><g>dwa wejścia</g>", "size": 72, "sub": "Wnętrz i domów szukają różni klienci. <m>Każdy od razu klika w swoje.</m>", "shot": "s_murii_m.png", "rot": -4},
-  {"type": "phone", "label": "krzyzu.studio", "h": "Obietnica<br>i <g>jeden<br>przycisk</g>", "size": 72, "sub": "<m>Co:</m> strony, które zamieniają odwiedzających w klientów. <m>Dalej:</m> „Wyceń projekt”.", "shot": "s_kz_m.png"},
-  {"type": "cta", "label": "Twoja kolej", "h": "Twój pierwszy<br>ekran <g>w 3 pytaniach</g>", "size": 96, "top": 330, "body": "Wyślij link. Odpiszę, na które z 3 pytań Twoja strona jeszcze nie odpowiada.", "btn": "Napisz „EKRAN” w DM", "send": "Znasz kogoś, kto w 2027 zmienia stronę? Wyślij mu tę karuzelę.", "icon": "kursor"}
- ]},
- {"id": "sob", "slides": [
-  {"type": "quote", "label": "Opinia", "h": "Strona małej firmy<br>bez twarzy<br>właściciela<br><g>to strona nikogo.</g>", "size": 92, "top": 260, "sub": "Klient wybiera wykonawcę, nie logo. <m>Pokaż, kto odbierze telefon i kto przyjedzie.</m>", "subw": 900, "icon": "aparat", "iconcss": "right:70px;top:150px;width:240px;transform:rotate(12deg)"}
- ]},
- {"id": "nd", "slides": [
-  {"type": "cover", "label": "Pytanie", "h": "Ile zapytań<br>dała Ci strona<br><g>w grudniu?</g>", "size": 104, "top": 200, "sub": "Napisz liczbę. Albo uczciwie: NIE WIEM.", "subw": 420, "portrait": "p_kawa.png", "pleft": 420, "ptop": 560, "ph": 860}
- ]},
- {"id": "pon", "slides": [
-  {"type": "cover", "label": "Poradnik · 2027", "h": "Ile klientów<br>dała Ci strona?<br><g>5 sposobów,<br>żeby to wiedzieć</g>", "size": 96, "top": 190, "sub": "Bez programisty i bez drogich narzędzi.", "subw": 400, "portrait": "p_palec_gora.png", "pleft": 450, "ptop": 620, "ph": 800},
-  {"type": "point", "label": "Licz klientów", "num": "01", "h": "Pytaj<br>każdego", "size": 120, "body": "„Skąd Pan o nas wie?” przy pierwszym telefonie. <m>Odpowiedź zapisz od razu, nie po tygodniu.</m>", "tip": "Jedno pytanie, 5 sekund", "icon": "dymek"},
-  {"type": "point", "label": "Licz klientów", "num": "02", "h": "Podpisz<br>formularz", "size": 120, "body": "Ustaw temat maila z formularza: „Zapytanie ze strony”. <m>Policzysz je jednym wyszukaniem w skrzynce.</m>", "tip": "Ustawienie na 2 minuty", "icon": "koperta"},
-  {"type": "point", "label": "Licz klientów", "num": "03", "h": "Profil<br>w Google", "size": 120, "body": "Profil Firmy w Google pokazuje połączenia i kliknięcia w stronę. <m>Zajrzyj tam raz w miesiącu.</m>", "tip": "Statystyki profilu, miesiąc do miesiąca", "icon": "pinezka"},
-  {"type": "point", "label": "Licz klientów", "num": "04", "h": "Search<br>Console", "size": 120, "body": "Darmowe narzędzie Google pokazuje, <m>ile osób weszło z wyszukiwarki i po jakich słowach.</m>", "tip": "Porównuj miesiąc do miesiąca", "icon": "lupa"},
-  {"type": "point", "label": "Licz klientów", "num": "05", "h": "Jedna<br>tabelka", "size": 120, "body": "Miesiąc, zapytania ze strony, z polecenia, z Instagrama. <m>Po kwartale widzisz, co naprawdę działa.</m>", "tip": "4 kolumny, 10 minut w miesiącu", "icon": "wykres"},
-  {"type": "cta", "label": "Zapisz na styczeń", "h": "Ustawię to<br><g>z Tobą</g>", "size": 112, "top": 330, "body": "Wyślij link do strony. Odpiszę, które z tych 5 rzeczy włączysz od ręki.", "btn": "Napisz „LICZĘ” w DM", "send": "Wyślij to wspólnikowi, który mówi, że strona i tak nic nie daje.", "icon": "kalkulator"}
- ]},
- {"id": "wt", "slides": [
-  {"type": "cover", "label": "Mit", "h": "„Wrzucę ofertę<br>w PDF<br><g>i po sprawie.”</g>", "size": 104, "top": 200, "sub": "Na telefonie klient dostaje kartkę A4 do powiększania palcami.", "subw": 440, "portrait": "p_wow.png", "pleft": 440, "ptop": 580, "ph": 840},
-  {"type": "versus", "label": "Firma wymyślona", "h": "Ta sama oferta<br><g>na telefonie</g>", "size": 80, "colstop": 400, "sides": [
-   {"label": "PDF", "kind": "red", "image": "mk_pdf_przed_c.png", "result": "Powiększ, przewiń…", "rsize": 32, "note": "Plik się pobiera, tekst jak mrówki."},
-   {"label": "Sekcja", "kind": "blue", "image": "mk_pdf_po_c.png", "result": "<g>Czytam i klikam.</g>", "rsize": 32, "note": "Przy każdej usłudze przycisk „Umów”."}]},
-  {"type": "list", "label": "Zrób to dziś", "h": "PDF<br>na <g>sekcję</g>", "size": 100, "icon": "laptop", "items": [
-   ["lista", "Każda usługa osobno: nazwa, czas, dla kogo"],
-   ["kursor", "Przy każdej przycisk: umów albo zapytaj"],
-   ["telefon", "Czytelne na telefonie bez powiększania"],
-   ["kalendarz", "Jedna wersja, zawsze aktualna. Koniec z „final2.pdf”"]]},
-  {"type": "cta", "label": "Twoja kolej", "h": "Zamienię<br>Twój PDF<br><g>na sekcję</g>", "size": 100, "top": 300, "body": "Wyślij link albo plik. Odpiszę, jak ułożyłbym to na telefonie.", "btn": "Napisz „PDF” w DM", "send": "Znasz firmę z ofertą w PDF? Wyślij jej tę karuzelę.", "icon": "link"}
- ]}
+ {
+  "id": "sr",
+  "slides": [
+   {
+    "type": "cover",
+    "label": "Przed i po · przykład",
+    "h": "„Dziękujemy<br>za wiadomość.”<br><g>I co teraz?</g>",
+    "size": 108,
+    "top": 200,
+    "sub": "Klient wysłał zapytanie. Twoja strona właśnie zostawiła go w ciszy.",
+    "subw": 520,
+    "icon": "formularz",
+    "iconcss": "right:70px;bottom:200px;width:380px;transform:rotate(8deg)"
+   },
+   {
+    "type": "versus",
+    "label": "Firma wymyślona",
+    "h": "Ten sam formularz,<br><g>inne „po wysłaniu”</g>",
+    "size": 76,
+    "colstop": 400,
+    "sides": [
+     {
+      "label": "Przed",
+      "kind": "red",
+      "image": "mk_dz_przed_c.png",
+      "result": "I czekam…",
+      "note": "Nie wie, kiedy ani kto się odezwie."
+     },
+     {
+      "label": "Po",
+      "kind": "blue",
+      "image": "mk_dz_po_c.png",
+      "result": "<g>Wiem, co dalej.</g>",
+      "note": "Termin telefonu i co przygotować."
+     }
+    ]
+   },
+   {
+    "type": "list",
+    "label": "Zrób to dziś",
+    "h": "4 rzeczy<br>po <g>wysłaniu</g>",
+    "size": 100,
+    "icon": "dzwonek",
+    "items": [
+     [
+      "klepsydra",
+      "Kiedy się odezwiesz: „oddzwonimy dziś do 16:00”"
+     ],
+     [
+      "lista",
+      "Co będzie dalej: telefon, oględziny, wycena"
+     ],
+     [
+      "aparat",
+      "Co klient może przygotować: zdjęcia, wymiary"
+     ],
+     [
+      "telefon",
+      "Numer na pilne sprawy, jeśli nie chce czekać"
+     ]
+    ],
+    "note": "Klient, który wie, co dalej, ma mniej powodów, żeby pisać do kolejnej firmy."
+   },
+   {
+    "type": "cta",
+    "label": "Twoja kolej",
+    "h": "Napiszę Twoje<br><g>„po wysłaniu”</g>",
+    "size": 100,
+    "top": 380,
+    "body": "Wyślij link do strony z formularzem. Odpiszę z gotowym tekstem do wklejenia.",
+    "btn": "Napisz „PO” w DM",
+    "send": "Znasz kogoś, kto ma formularz na stronie? Wyślij mu tę karuzelę.",
+    "icon": "koperta",
+    "iconcss": "right:60px;top:150px;width:230px;transform:rotate(8deg)"
+   }
+  ]
+ },
+ {
+  "id": "czw",
+  "slides": [
+   {
+    "type": "cover",
+    "label": "Kulisy · przed oddaniem",
+    "h": "Strona gotowa?<br><g>Jeszcze nie.</g>",
+    "size": 112,
+    "top": 200,
+    "sub": "4 testy, które robię, zanim wyślę klientowi link.",
+    "subw": 440,
+    "portrait": "p_notes.png",
+    "pleft": 430,
+    "ptop": 560,
+    "ph": 860
+   },
+   {
+    "type": "point",
+    "label": "Test przed oddaniem",
+    "num": "01",
+    "h": "Tryb ciemny<br>w telefonie",
+    "size": 108,
+    "body": "Niektóre telefony same przyciemniają jasne strony. <m>Biel robi się szara, a logo znika.</m>",
+    "tip": "Wymuszam jasny wygląd w kodzie",
+    "icon": "telefon"
+   },
+   {
+    "type": "point",
+    "label": "Test przed oddaniem",
+    "num": "02",
+    "h": "Formularz<br>na serio",
+    "size": 108,
+    "body": "Wysyłam prawdziwą wiadomość i sprawdzam, <m>czy doszła, a nie wpadła do spamu.</m>",
+    "tip": "Do tego zgoda RODO i ochrona przed botami",
+    "icon": "formularz"
+   },
+   {
+    "type": "point",
+    "label": "Test przed oddaniem",
+    "num": "03",
+    "h": "Każdy adres<br>w jedno miejsce",
+    "size": 100,
+    "body": "Z www i bez, z http i bez: <m>klient zawsze trafia na bezpieczną wersję strony.</m>",
+    "tip": "Kłódka w przeglądarce, zero ostrzeżeń",
+    "icon": "klodka"
+   },
+   {
+    "type": "point",
+    "label": "Test przed oddaniem",
+    "num": "04",
+    "h": "Telefon<br>osobno",
+    "size": 112,
+    "body": "Nie zmniejszam strony z laptopa. <m>Oglądam każdą sekcję na szerokości telefonu.</m>",
+    "tip": "Laptop i telefon, sekcja po sekcji",
+    "icon": "lupa"
+   },
+   {
+    "type": "cta",
+    "label": "Twoja kolej",
+    "h": "Sprawdzę<br><g>Twoją stronę</g>",
+    "size": 108,
+    "top": 330,
+    "body": "Wyślij link. Zrobię te 4 testy i odpiszę, co wyszło.",
+    "btn": "Napisz „TEST” w DM",
+    "send": "Ktoś z Twoich znajomych odebrał właśnie nową stronę? Wyślij mu to.",
+    "icon": "lista"
+   }
+  ]
+ },
+ {
+  "id": "pt",
+  "slides": [
+   {
+    "type": "cover",
+    "label": "Realizacje · pierwszy ekran",
+    "h": "Kto? Co?<br><g>Co dalej?</g>",
+    "size": 124,
+    "top": 200,
+    "sub": "Pierwszy ekran ma 3 sekundy na 3 odpowiedzi. Tak to wygląda na moich stronach.",
+    "subw": 440,
+    "portrait": "p_zaprasza.png",
+    "pleft": 430,
+    "ptop": 560,
+    "ph": 860
+   },
+   {
+    "type": "phone",
+    "label": "KADA · domy pod klucz",
+    "h": "„Twój dom.<br><g>Od A do Z.”</g>",
+    "size": 72,
+    "sub": "<m>Kto:</m> ktoś z działką. <m>Co:</m> dom pod klucz. <m>Dalej:</m> bezpłatna konsultacja.",
+    "shot": "s_kada_m.png"
+   },
+   {
+    "type": "phone",
+    "label": "Murii · architektura",
+    "h": "Dwa kierunki,<br><g>dwa wejścia</g>",
+    "size": 72,
+    "sub": "Wnętrz i domów szukają różni klienci. <m>Każdy od razu klika w swoje.</m>",
+    "shot": "s_murii_m.png",
+    "rot": -4
+   },
+   {
+    "type": "phone",
+    "label": "krzyzu.studio",
+    "h": "Obietnica<br>i <g>jeden<br>przycisk</g>",
+    "size": 72,
+    "sub": "<m>Co:</m> strony, które zamieniają odwiedzających w klientów. <m>Dalej:</m> „Wyceń projekt”.",
+    "shot": "s_kz_m.png"
+   },
+   {
+    "type": "cta",
+    "label": "Twoja kolej",
+    "h": "Twój pierwszy<br>ekran <g>w 3 pytaniach</g>",
+    "size": 96,
+    "top": 330,
+    "body": "Wyślij link. Odpiszę, na które z 3 pytań Twoja strona jeszcze nie odpowiada.",
+    "btn": "Napisz „EKRAN” w DM",
+    "send": "Znasz kogoś, kto w 2027 zmienia stronę? Wyślij mu tę karuzelę.",
+    "icon": "kursor"
+   }
+  ]
+ },
+ {
+  "id": "sob",
+  "slides": [
+   {
+    "type": "quote",
+    "label": "Opinia",
+    "h": "Strona małej firmy<br>bez twarzy<br>właściciela<br><g>to strona nikogo.</g>",
+    "size": 92,
+    "top": 260,
+    "sub": "Klient wybiera wykonawcę, nie logo. <m>Pokaż, kto odbierze telefon i kto przyjedzie.</m>",
+    "subw": 900,
+    "icon": "aparat",
+    "iconcss": "right:80px;top:960px;width:250px;transform:rotate(10deg)"
+   }
+  ]
+ },
+ {
+  "id": "nd",
+  "slides": [
+   {
+    "type": "cover",
+    "label": "Pytanie",
+    "h": "Ile zapytań<br>dała Ci strona<br><g>w grudniu?</g>",
+    "size": 104,
+    "top": 200,
+    "sub": "Napisz liczbę. Albo uczciwie: NIE WIEM.",
+    "subw": 420,
+    "portrait": "p_kawa.png",
+    "pleft": 420,
+    "ptop": 560,
+    "ph": 860
+   }
+  ]
+ },
+ {
+  "id": "pon",
+  "slides": [
+   {
+    "type": "cover",
+    "label": "Poradnik · 2027",
+    "h": "Ile klientów<br>dała Ci strona?<br><g>5 sposobów,<br>żeby to wiedzieć</g>",
+    "size": 96,
+    "top": 190,
+    "sub": "Bez programisty i bez drogich narzędzi.",
+    "subw": 400,
+    "portrait": "p_palec_gora.png",
+    "pleft": 450,
+    "ptop": 620,
+    "ph": 800
+   },
+   {
+    "type": "point",
+    "label": "Licz klientów",
+    "num": "01",
+    "h": "Pytaj<br>każdego",
+    "size": 120,
+    "body": "„Skąd Pan o nas wie?” przy pierwszym telefonie. <m>Odpowiedź zapisz od razu, nie po tygodniu.</m>",
+    "tip": "Jedno pytanie, 5 sekund",
+    "icon": "dymek"
+   },
+   {
+    "type": "point",
+    "label": "Licz klientów",
+    "num": "02",
+    "h": "Podpisz<br>formularz",
+    "size": 120,
+    "body": "Ustaw temat maila z formularza: „Zapytanie ze strony”. <m>Policzysz je jednym wyszukaniem w skrzynce.</m>",
+    "tip": "Ustawienie na 2 minuty",
+    "icon": "koperta"
+   },
+   {
+    "type": "point",
+    "label": "Licz klientów",
+    "num": "03",
+    "h": "Profil<br>w Google",
+    "size": 120,
+    "body": "Profil Firmy w Google pokazuje połączenia i kliknięcia w stronę. <m>Zajrzyj tam raz w miesiącu.</m>",
+    "tip": "Statystyki profilu, miesiąc do miesiąca",
+    "icon": "pinezka"
+   },
+   {
+    "type": "point",
+    "label": "Licz klientów",
+    "num": "04",
+    "h": "Search<br>Console",
+    "size": 120,
+    "body": "Darmowe narzędzie Google pokazuje, <m>ile osób weszło z wyszukiwarki i po jakich słowach.</m>",
+    "tip": "Porównuj miesiąc do miesiąca",
+    "icon": "lupa"
+   },
+   {
+    "type": "point",
+    "label": "Licz klientów",
+    "num": "05",
+    "h": "Jedna<br>tabelka",
+    "size": 120,
+    "body": "Miesiąc, zapytania ze strony, z polecenia, z Instagrama. <m>Po kwartale widzisz, co naprawdę działa.</m>",
+    "tip": "4 kolumny, 10 minut w miesiącu",
+    "icon": "wykres"
+   },
+   {
+    "type": "cta",
+    "label": "Zapisz na styczeń",
+    "h": "Ustawię to<br><g>z Tobą</g>",
+    "size": 112,
+    "top": 330,
+    "body": "Wyślij link do strony. Odpiszę, które z tych 5 rzeczy włączysz od ręki.",
+    "btn": "Napisz „LICZĘ” w DM",
+    "send": "Wyślij to wspólnikowi, który mówi, że strona i tak nic nie daje.",
+    "icon": "kalkulator"
+   }
+  ]
+ },
+ {
+  "id": "wt",
+  "slides": [
+   {
+    "type": "cover",
+    "label": "Mit",
+    "h": "„Wrzucę ofertę<br>w PDF<br><g>i po sprawie.”</g>",
+    "size": 104,
+    "top": 200,
+    "sub": "Na telefonie klient dostaje kartkę A4 do powiększania palcami.",
+    "subw": 440,
+    "portrait": "p_wow.png",
+    "pleft": 440,
+    "ptop": 580,
+    "ph": 840
+   },
+   {
+    "type": "versus",
+    "label": "Firma wymyślona",
+    "h": "Ta sama oferta<br><g>na telefonie</g>",
+    "size": 80,
+    "colstop": 400,
+    "sides": [
+     {
+      "label": "PDF",
+      "kind": "red",
+      "image": "mk_pdf_przed_c.png",
+      "result": "Powiększ, przewiń…",
+      "rsize": 32,
+      "note": "Plik się pobiera, tekst jak mrówki."
+     },
+     {
+      "label": "Sekcja",
+      "kind": "blue",
+      "image": "mk_pdf_po_c.png",
+      "result": "<g>Czytam i klikam.</g>",
+      "rsize": 32,
+      "note": "Przy każdej usłudze przycisk „Umów”."
+     }
+    ]
+   },
+   {
+    "type": "list",
+    "label": "Zrób to dziś",
+    "h": "PDF<br>na <g>sekcję</g>",
+    "size": 100,
+    "icon": "laptop",
+    "items": [
+     [
+      "lista",
+      "Każda usługa osobno: nazwa, czas, dla kogo"
+     ],
+     [
+      "kursor",
+      "Przy każdej przycisk: umów albo zapytaj"
+     ],
+     [
+      "telefon",
+      "Czytelne na telefonie bez powiększania"
+     ],
+     [
+      "kalendarz",
+      "Jedna wersja, zawsze aktualna. Koniec z „final2.pdf”"
+     ]
+    ]
+   },
+   {
+    "type": "cta",
+    "label": "Twoja kolej",
+    "h": "Zamienię<br>Twój PDF<br><g>na sekcję</g>",
+    "size": 100,
+    "top": 300,
+    "body": "Wyślij link albo plik. Odpiszę, jak ułożyłbym to na telefonie.",
+    "btn": "Napisz „PDF” w DM",
+    "send": "Znasz firmę z ofertą w PDF? Wyślij jej tę karuzelę.",
+    "icon": "link"
+   }
+  ]
+ }
 ]
